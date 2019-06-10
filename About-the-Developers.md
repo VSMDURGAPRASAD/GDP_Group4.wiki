@@ -15,7 +15,7 @@ Strengths: Interest in learning, exploring new things.
 Weakness: Has the ability to mess up any situation easily.
 
 
-#Name: Mallikarjuna Bodepudi
+# Mallikarjuna Bodepudi
 
 Github Username: malli9999
 
