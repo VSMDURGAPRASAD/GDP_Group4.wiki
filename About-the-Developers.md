@@ -1,11 +1,15 @@
- ### Project Team Information  
+#  Sai Manikanta Durga Prasad Vinukonda
+Github Username: VSMDURGAPRASAD
 
-***
- 
-1. **Name:** ****Sai Manikanta Durga Prasad Vinukonda****   
-2. **Github Username:** VSMDURGAPRASAD  
-3. **Link to Github:** https://github.com/VSMDURGAPRASAD  
-4. **Strengths and Interests :** I have a programming Knowledge in Java and c# and html ,java script.
+Link to Github: https://github.com/VSMDURGAPRASAD
 
-***
+Strengths and Weakness: I have a programming Knowledge in Java and c# and html, javascript.
 
+# Vamshi Krishna Nuka
+GitHub Username: VamshiKrishnaNuka
+
+Link to Github: https://github.com/VamshiKrishnaNuka
+
+Strengths: Interest in learning, exploring new things.
+
+Weakness: Has the ability to mess up any situation easily.
