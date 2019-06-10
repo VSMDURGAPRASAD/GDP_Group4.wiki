@@ -27,5 +27,6 @@ Strength and weakness: I am a hard worker with never give up attitude. I have pr
 Name: Sneha Madhavaram
 Username: Sneharao0806
 Link to Github: https://github.com/sneharao0806
-Strengths and Weaknes: I Have knowledge in java, html.
-I am intertersted in learing more about java,database. I want to Explore even in usability testing.
+Strengths and Weakness: I Have knowledge in java, html.
+I am intertersted in learing more about java,database.
+I want to Explore even in usability testing.
