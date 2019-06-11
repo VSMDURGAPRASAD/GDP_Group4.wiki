@@ -38,7 +38,7 @@ Link to Github: https://github.com/VamshiKrishnaNuka
 
 Strengths: Interest in learning, exploring new things.
 
-Weakness: Has the ability to mess up any situation easily.
+Interests: Messing up with things and learning out from my mistakes. A strong believer of negative feedback as it improves the performance of the system.
 
 
 #  Sai Manikanta Durga Prasad Vinukonda
