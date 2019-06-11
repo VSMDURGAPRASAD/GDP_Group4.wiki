@@ -4,7 +4,7 @@ Github Username: malli9999
 
 Link to Github: https://github.com/malli9999
 
-Strength and weakness: I am a hard worker with never give up attitude. I have prior experiences in a programming language like java,  javascript, and SQL and overthinking about any situation is my weakness.
+Strength and Interests: I am a hard worker with never give up attitude. I have prior experiences in a programming language like java,  javascript, and SQL and interested in exploring new things around me.
 
 # Swathi Challagundla     
 
