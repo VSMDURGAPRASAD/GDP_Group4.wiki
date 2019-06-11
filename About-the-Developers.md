@@ -18,12 +18,14 @@ Strength and Interests: I am a hard worker with never give up attitude. I have p
 
 # Sneha Madhavaram
 
-Username: Sneharao0806      
+Username: Sneharao0806
 
 Link to Github: https://github.com/sneharao0806  
 
-Strengths and Weakness: I Have knowledge in java, html.
+Strengths and Interests: I Have knowledge in java, html.
+
 I am intertersted in learing more about java,database.
+
 I want to Explore even in usability testing.
 
 
