@@ -46,4 +46,4 @@ Github Username: VSMDURGAPRASAD
 
 Link to Github: https://github.com/VSMDURGAPRASAD
 
-Strengths and Interests: I have a programming Knowledge in Java and c# and HTML, javascript.I am interested to develop a good web application .
+Strengths and Interests in Computing: I have a programming Knowledge in Java and c# and HTML, javascript.I am interested to develop a good web application .
