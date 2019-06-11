@@ -24,7 +24,7 @@ Link to Github: https://github.com/malli9999
 Strength and weakness: I am a hard worker with never give up attitude. I have prior experiences in a programming language like java,  javascript, and SQL and overthinking about any situation is my weakness.
 
 
-Name: Sneha Madhavaram
+# Sneha Madhavaram
 Username: Sneharao0806
 Link to Github: https://github.com/sneharao0806
 Strengths and Weakness: I Have knowledge in java, html.
