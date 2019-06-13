@@ -3,7 +3,7 @@
 
 **Time: 10:20 AM**
 
-**Attendees:**Mallikarjuna Bodepudi, 
+**Attendees:** Mallikarjuna Bodepudi, 
 Swathi Challagundla, 
 Sneha Madhavaram, 
 Vamshi Krishna Nuka, 
