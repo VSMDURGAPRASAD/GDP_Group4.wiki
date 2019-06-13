@@ -10,5 +10,7 @@ Vamshi Krishna Nuka,
 Sai Manikanta Durga Prasad Vinukonda, and
 Dr. Charles Hoot Jr.
 
+**Agenda 
+project kick off meeting
 
 
