@@ -6,4 +6,6 @@ We can define success or failure for each task based on efficiency and user effe
 
 What are the Roles?
 
-Roles include Admin, Instructors, and Students.
+
+What are the identified roles in the system?
+The roles identified in the system is Student ,Teacher ,Admin .They are the important part in the system.
