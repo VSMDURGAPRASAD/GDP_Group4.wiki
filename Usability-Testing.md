@@ -35,7 +35,7 @@ We need to do testing in phases like:
 * We can add the courses .
 * We can able generate the large set of code words.
 
-**********This list of success and failure will not be able to be exhaustive; what I want you to consider when coming up with these tests are questions like "how easy is this task to accomplish?".**********
+
 
  
 
