@@ -16,10 +16,10 @@ project kick off meeting
 **Questions asked and answers provided**
 
 Q)what are the things that lead to failure in the previous project?
-A)*  a lot of usability test to happen, but was not.\n
+A)*  a lot of usability test to happen, but was not.
 *   Usage of the same codeword.
 *   lack of consistency.  
-Q)how the login functionality schould be?
+Q)how the login functionality should be?
 A)* never use the SID
 *   For Primary key use the email
 *   The password should be strong
@@ -27,13 +27,13 @@ A)* never use the SID
 *   Don't store the password as the plaintext in the DB.
 Q)Creation of codeword?
  A) * codeword set must be as big as it can
-*   The instructor should not know, who codeword picked by student 
-Q)What log in page of the student should look like?
+*   The instructor should not know, who codeword picked by the student 
+Q)What login page of the student should look like?
 A)*  it must contain the courses registered, and a clickable button to pick a codeword 
-Q)What istructor log in page must contain?
+Q)What instructor log in the page must contain?
 A) * To create the course 
 *    add students, remove students one at a time
-*    and schould show details like no.of students of a course has picked the keyword
+*    and should show details like no.of students of a course has picked the keyword
 
 **content of discussions**
 *  The primary consideration of the mobile application:
@@ -41,7 +41,7 @@ A) * To create the course
 *  Things to be done by the end of this term:
 *  Look at what prototypes
 *  Determining whether the existing document is ok or not
-*  The date to be default.
+*  The date to be the default.
 
 **Assigned tasks, action items, and due dates**
 Working on it 
