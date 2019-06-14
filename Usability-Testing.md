@@ -23,9 +23,9 @@ Need to test the overall functionality of a page.
 
 ##### For each task, define success and failure in testing the prototype. This goes beyond just the functionality working in the prototype; you've been asked by the client to consider things like
 
- In every phase we need to check the code generation to be unique. Most of the cases it can be failure. We need to focus on more on the generation.
+In every phase we need to check the code generation to be unique. Most of the cases it can be failure. We need to focus on more on the generation.
 
- E-mail verification should be done and there should be unique email when you register every time.
+E-mail verification should be done and there should be unique email when you register every time.
 
 It has a good Logout Signifier. Which shows to logout.
 
@@ -44,6 +44,10 @@ We can able to add Instructor to add classes and students in course.
 We can add the courses 
 
 We can able generate the large set of code words.
+
+This list of success and failure will not be able to be exhaustive; what I want you to consider when coming up with these tests are questions like "how easy is this task to accomplish?".
+
+ 
 
 
 
