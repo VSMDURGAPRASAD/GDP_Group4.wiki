@@ -37,7 +37,6 @@ It has given hints like if you entered a existing email that you already registe
 
 If user enter wrong credentials. It shows User invalid It is good hint.
 
-
 Instructor can choose codeword as their need.
 
 
