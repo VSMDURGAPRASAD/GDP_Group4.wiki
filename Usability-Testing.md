@@ -39,6 +39,14 @@ If user enter wrong credentials. It shows User invalid It is good hint.
 
 Instructor can choose codeword as their need.
 
+We can able to add Instructor to add classes and students in course.
+
+We can add the courses 
+
+We can able generate the large set of code words.
+
+
+
 
 
 
