@@ -29,7 +29,11 @@ Q)Creation of codeword?
  A) * codeword set must be as big as it can
 *   The instructor should not know, who codeword picked by the student 
 Q)What login page of the student should look like?
-A)*  it must contain the courses registered, and a clickable button to pick a codeword 
+A)*  it must contain the courses registered, and a clickable button to pick a code-word 
+Q) After Login the page what should be their in the page ?
+A) In that page their must be drop down button .In that drop down button their must have a Student ,Teacher,Admin buttons.After selecting those roles the functionality of a particular page should displays.
+Q) Code words must be unique?
+A) Code words to be unique and the length can be 5 letters and they can be either lowercase or uppercase .
 Q)What instructor log in the page must contain?
 A) * To create the course 
 *    add students, remove students one at a time
