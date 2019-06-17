@@ -5,4 +5,9 @@
 
  Another Problem we are facing while generating the code word is the limitation of the codeword set and also there is no way to ensure that the code word is generated to the student.
 
+ Another problems That  client has faced that  no idea that codewords are generated randomly.
+
+ In the previous project there is no Strong Password provided to students and instructor.
+
+
 
