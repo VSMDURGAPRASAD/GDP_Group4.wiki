@@ -3,6 +3,8 @@
  
  The main problem with the current project is that while distributing the codeword through paper to students is that there are many chances that a student can lose the code word and also cannot retrieve the code word or memorize when it is needed.
 
+ When students are instructed to email themselves their code word, at the end of the course they may not be able to find the email which consists the code word.
+
  Few more problems with the existing project is while generating the code words, there is the limitation of the code word set and also there is no way to ensure that the code word is generated to the student and the client has no idea that codewords are generated randomly or in any other way.Also, client has no idea that how strong the created password is. Another problem with the current project is that the instructor is not able to add or delete classes and to add students for a particular course.
 
 
