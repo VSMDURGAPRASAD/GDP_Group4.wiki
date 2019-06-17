@@ -3,9 +3,7 @@
  
  The main problem with the current project is that while distributing the codeword through paper to students is that there are many chances that a student can lose the code word and also cannot retrieve the code word or memorize when it is needed.
 
- Few more problems with the existing project is while generating the code words, there is the limitation of the code word set and also there is no way to ensure that the code word is generated to the student and the client has no idea that codewords are generated randomly or in any other way.
-
- In the previous project there is no strong password provided to the students and instructor.
+ Few more problems with the existing project is while generating the code words, there is the limitation of the code word set and also there is no way to ensure that the code word is generated to the student and the client has no idea that codewords are generated randomly or in any other way.Also, client has no idea that how strong the created password is. 
 
 
 
