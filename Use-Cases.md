@@ -15,11 +15,11 @@ Use cases are identifying roles and different tasks that each role can do for ac
 4. If the credentials are not applicable, then the admin should sign up again for the page.    
 
 #### Use Case -3
-**Title:** Login Use case
-**Story** This use case shows the outline of how a user login into the System
-**Primary Actor:** Admin
-**Scope:** System
-**Normal Sequence**
+**Title:** Login Use case  
+**Story** This use case shows the outline of how a user login into the System  
+**Primary Actor:** Admin  
+**Scope:** System  
+**Normal Sequence**  
 1. Every user enters the login credentials.
 2. After entering Login credentials, validation is done for the credentials entered.
 3. If the validation succeeds, then the user allowed to enter the home page.
