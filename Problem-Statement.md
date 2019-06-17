@@ -3,6 +3,6 @@
  
  The main problem we are faced while distributing the codeword by paper to students is that there are many chances that a student can lose the code word and also caannot rretreive the code word or memeorize when it needed.
 
-Another Problem we are facing while generating the code word is the limitation of the codeword set and also there is no way to ensure that the code word is generated to the student.
+ Another Problem we are facing while generating the code word is the limitation of the codeword set and also there is no way to ensure that the code word is generated to the student.
 
 
