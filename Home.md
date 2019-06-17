@@ -3,10 +3,10 @@
 #### **Project Information** ####  
 
 - [About the Developers](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/About-the-Developers)   
-- [Problem Statement](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Problem-Statement)  
+- [Problem Statement (Draft 1)](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Problem-Statement)  
 #### **Design** ###  
-- [Use Cases](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Use-Cases)
-- [Functional Requirements](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Functional-Requirements)
+- [Use Cases (Iteration 1)](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Use-Cases)
+- [Functional Requirements List (Iteration 1)](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Functional-Requirements-List)
 #### **Client Meeting** ####  
 - [Client Meeting](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Client-Meeting-Minutes)  
 #### **Usability Testing** ####
