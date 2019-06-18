@@ -76,8 +76,8 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Level:** User Goal  
 **Scope:** System  
 **Story:** Instructor has to log in with his/her credentials. After authentication, 
-the instructor can get directed to the home page in which he can find the students tab.
-By selecting a delete button on a particular student from that student's tab, he can 
+the instructor can get directed to the home page in which he can find the courses tab.
+By selecting a particular course tab, you can find student tab in which you can find all the students registered for that course. By clicking the delete button on a particular student email id from that student's tab, the instructor can 
 remove the student from that course.
 
 
