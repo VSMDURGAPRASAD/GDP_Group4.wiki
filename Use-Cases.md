@@ -31,7 +31,10 @@ Use cases are identifying roles and different tasks that each role can do for ac
 2. Should confirm the password.       
 2. After login the credentials, validation must be done for the credentials.     
 3. If the authentication is valid it is stored in the scheme or database.    
-4. If the credentials are not applicable, then the admin should sign up again for the page.    
+4. If the credentials are not applicable, then the admin should sign up again for the page.  
+**Use Case Diagram**     
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/UseCase2.JPG)  
+    
 
 
 #### Use Case - 3 
