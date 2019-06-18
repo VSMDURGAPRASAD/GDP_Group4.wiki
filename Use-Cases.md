@@ -87,8 +87,12 @@ remove the student from that course.
  
 ### Use Case - 10 
 
-**Title(Goal):**  Instructor to Add/Delete Course
-**Primary Actor:** Instructor
-**Level:** User Goal
-**Scope:** System
-**Story:** Instructor has to login with his/her credentials.Then instructor will directed to the home page their you wil find a add Course button and delete Course Button. If you click on add Course then you can enter the Subject name, then you nedd to conform the message,your Course will add. If you click on delete Course then you can enter the Subject name, then you nedd to conform the message,your Course will delete.
+**Title(Goal)**:  Instructor to Add/Delete Course
+
+**Primary Actor**: Instructor
+
+**Level**: User Goal
+
+**Scope**: System
+
+**Story**: Instructor has to login with his/her credentials.Then instructor will directed to the home page their you wil find a add Course button and delete Course Button. If you click on add Course then you can enter the Subject name, then you nedd to conform the message,your Course will add. If you click on delete Course then you can enter the Subject name, then you nedd to conform the message,your Course will delete.
