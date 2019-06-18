@@ -11,15 +11,19 @@ A  functional requirement defines a function of a system or its component. Funct
 |**2.**   |**Login functional requirements for Member**                       |                      |                   |  
 |**3.**   |**Admin functional requirements**                                  |                      |                   |
 |**4.**   |**Instructor functional requirements**   
-|  4.1    | The system SHALL allow Instructor to register                     |
-|  4.2    | The system SHALL store the email Id in the database if it is valid|                      |                   |
-|  4.3    | The system SHALL store the password in the database if it is valid|
+|  4.1    | The System SHALL allow Instructor to register                     |
+|  4.2    | The System SHALL store the email Id in the database if it is valid|                      |                   |
+|  4.3    | The System SHALL store the password in the database if it is valid|
+|  4.4    | The System SHOULD Provide a link to reset the Password. 
 |  4.4    | The System SHALL allow Instructor to add  Course in the dashbord. |
 |  4.5    | The System SHALL allow Instructor to delete  Course in the dashbord|
 |  4.6    | The System SHALL Not allow Instructor to view Codewords of the Students
 |  4.7    | The System SHALL allow Instructor to view the Usernames of Students, Who has Registred in that Course.
-| 4.8     | The System SHALL allow Instructor to add the Students.
+|  4.8    | The System SHALL allow Instructor to add the Students.
 |  4.9    | The System SHALL allow Instructor to delete the Students.
+|  4.10   | The System SHALL allow Instructor to view the list of Students enrolled in the course    |                   |
+|  4.11   | The System SHALL allow Instructor to Create a CodeWord Set.       |                      |                   |
+|  4.12   | 
 |**5.**   |**Student functional requirements**                                |                      |                   |
 |  5.1    |The system SHALL allow Student to register                         |                      |                   |
 |  5.2    |The system SHALL store the email Id in the database if it is valid.|                      |                   |
