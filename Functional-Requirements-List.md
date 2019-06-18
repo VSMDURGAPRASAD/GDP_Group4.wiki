@@ -18,17 +18,17 @@ A  functional requirement defines a function of a system or its component. Funct
 |  4.2    | The System SHALL store the email Id in the database if it is valid|                      |                   |
 |  4.3    | The System SHALL store the password in the database if it is valid|
 |  4.4    | The System SHOULD Provide a link to reset the Password. 
-|  4.4    | The System SHALL allow Instructor to add  Course in the dashbord. |
-|  4.5    | The System SHALL allow Instructor to delete  Course in the dashbord|
-|  4.6    | The System SHALL Not allow Instructor to view Codewords of the Students
-|  4.7    | The System SHALL allow Instructor to view the Usernames of Students, Who has Registred in that Course.
+|  4.4    | The System SHALL allow Instructor to add  Course in the dashboard. |
+|  4.5    | The System SHALL allow Instructor to delete  Course in the dashboard|
+|  4.6    | The System SHALL Not allow Instructor to view Code words of the Students
+|  4.7    | The System SHALL allow Instructor to view the Usernames of Students, Who has Registered in that Course.
 |  4.8    | The System SHALL allow Instructor to add the Students.
 |  4.9    | The System SHALL allow Instructor to delete the Students.
 |  4.10   | The System SHALL allow Instructor to view the list of Students enrolled in the course    |                   |
-|  4.11   | The System SHALL allow Instructor to Create a CodeWord Set.       |                      |                   |
-|  4.12   | The System SHOULD allow Instructor to delete a codeword once it is used.
-|  4.13   | The Sytem SHALL allow to store a credentials to the database.
-| 4.14    | 
+|  4.11   | The System SHALL allow Instructor to Create a Code Word Set.       |                      |                   |
+|  4.12   | The System SHOULD allow Instructor to delete a code word once it is used.
+|  4.13   | The System SHALL allow to store a credentials to the database.
+|  4.14    | 
 |**5.**   |**Student functional requirements**                                |                      |                   |
 |  5.1    |The system SHALL allow Student to register                         |                      |                   |
 |  5.2    |The system SHALL store the email Id in the database if it is valid.|                      |                   |
