@@ -70,6 +70,16 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/student.png)  
 
+### Use Case - 9  
+**Title(Goal):** Remove the student from the course  
+**Primary Actor:** Instructor     
+**Level:** User Goal  
+**Scope:** System  
+**Story:** Instructor has to log in with his/her credentials. After authentication, 
+the instructor can get directed to the home page in which he can find the students tab.
+By selecting a delete button on a particular student from that student's tab, he can 
+remove the student from that course.
+
 
 
 
