@@ -21,8 +21,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 
 ### Use Case - 2 
-**Title(Goal):**    
-**Story**  This use case shows the outline of how admin can Add or Delete or  Edit the codewords.    
+**Title(Goal):**   This use case shows the outline of how admin can Add or Delete or  Edit the codewords.      
 **Primary Actor:** Admin   
 **Level:** Admin   
 **Scope:** System  
@@ -63,6 +62,16 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Scope** : System        
 **Level** : Primary  
 **Story** :  Student or Instructor or Admin be able to logout of the system after they are ended with their work  
+
+### Use Case - 7     
+**Title(Goal)** : This use case shows the outline of how a  Admin can remove the invalid accounts in a system.       
+**Primary Actor** :  Admin        
+**Scope** : System            
+**Level** : Primary    
+**Story** :   Admin will remove the invalid and inactive accounts from a database. So that only usable accounts are available in the system.  
+  
+
+
 
 
  
