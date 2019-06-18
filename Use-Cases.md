@@ -1,7 +1,7 @@
 # Use cases      
 Use cases are identifying roles and different tasks that each role can do for achieving a goal. Use cases are important because we can know all the interactions between the users and systems.
 
-## Use Case - 1 
+### Use Case - 1  
 
 **Title(Goal)**: Signup(User must Register with credentials to login into the system)    
 **Primary Actors**: Roles(Students, Instructors, Admin)     
@@ -20,15 +20,14 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 
 
-## Use Case - 2 
+### Use Case - 2 
 **Title(Goal):**    
 **Story**  This use case shows the outline of how admin can Add or Delete or  Edit the codewords.    
 **Primary Actor:** Admin   
 **Level:** Admin   
 **Scope:** System  
 **Story:**    Administrator of the site can make the codeword and erase the codeword and edit the codeword.
-
-#### Use Case - 3 
+### Use Case - 3   
 **Title:** Login   
 **Story** This use case shows the outline of how a user login into the System  
 **Primary Actor:** Admin  
@@ -41,7 +40,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 5. If the user forgot the password, there a forgot password option then the user can set a new password.
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Login%20use%20case.jpeg)
-## Use case : 4 
+### Use Case - 4
 
 **Title(Goal)** :  Providing privileges to instructor   
 **Primary Actor** : Instructor  
@@ -49,7 +48,15 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Level** : User Goals   
 **Story** : The instructor is provided the usernames of the students who have registered in their course. The instructor can create a class for the registered students. By having these usernames, an instructor can perform CRUD operations on students or classes.
 
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Privilege%20to%20instructor.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Privilege%20to%20instructor.PNG)  
+
+### Use Case - 5   
+**Title(Goal)** :  Students be able to outlook the code word.   
+**Primary Actor** : Student  
+**Scope** : System      
+**Level** : Primary  
+**Story** :  Student be able to outlook the code word in the site for a particular course.  Different code word for a different course   
+
 
 
  
