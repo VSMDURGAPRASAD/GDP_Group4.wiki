@@ -80,6 +80,7 @@ the instructor can get directed to the home page in which he can find the course
 By selecting a particular course tab, you can find student tab in which you can find all the students registered for that course. By clicking the delete button on a particular student email id from that student's tab, the instructor can 
 remove the student from that course.
 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/removestudent.PNG)  
 
 
 
