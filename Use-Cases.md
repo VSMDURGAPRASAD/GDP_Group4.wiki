@@ -11,17 +11,10 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 **Level**: Primary Function
 
-**Story**: Every member should should register to with thier credentials to access this functionality in the system.
+**Story**: User must sign up to access this functionality. User must enter a username which is an email address and if it is a valid email address, then it stores to database.If it is not a valid email address,then warning message will be displayed as” Enter a valid email address.After entering a valid email address, the next step is that the user must enter a password and if it satisfies the rules, then it stores in database.If the password is not valid then it will display a warning message as” Enter a valid password”.Conformation of password should be done. If you enter both passwords as same then it will create a password.If the login is successful, then it will direct to next page.
 
-**Normal Sequence**:
 
-1. User must sign up to access this functionality. 
-2. User must enter a username which is an email address and if it is a valid email address, then it stores to database.
-3.If it is not a valid email address, then warning message will be displayed as” Enter a valid email address”.
-4. After entering a valid email address, the next step is that the user must enter a password and if it satisfies the rules, then it stores in database.
-5. If the password is not valid then it will display a warning message as” Enter a valid password”.
-6.  Verification of password will be done through email.
-7. If the login is successful, then it will direct to next page.
+
 
 
 
@@ -40,6 +33,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 3. If the authentication is valid it is stored in the scheme or database.    
 4. If the credentials are not applicable, then the admin should sign up again for the page.    
 
+
 #### Use Case -3
 **Title:** Login Use case  
 **Story** This use case shows the outline of how a user login into the System  
@@ -51,6 +45,9 @@ Use cases are identifying roles and different tasks that each role can do for ac
 3. If the validation succeeds, then the user allowed to enter the home page.
 4. If the validation fails, then the user allowed to enter the credentials again.
 5. If the user forgot the password, there a forgot password option then the user can set a new password.
+
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Login%20use%20case.jpeg)
+
 
 ## Use case: 3 
 
