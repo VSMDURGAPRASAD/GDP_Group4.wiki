@@ -68,7 +68,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Level:** User Goals         
 **Story:** The student can log in to the system using their registered email and password. The student can see his/her registered courses and also the corresponding codewords. The student can copy the codewords if needed. The student can be able to log out.         
 
-  
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/student.png)  
 
 
 
