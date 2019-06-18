@@ -85,4 +85,9 @@ remove the student from that course.
 
 
  
-
+### Use Case - 10 
+**Title(Goal):**  Instructor to Add/Delete Course
+**Primary Actor:** Instructor
+**Level:** User Goal
+**Scope:** System
+**Story:** 
