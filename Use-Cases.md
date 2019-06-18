@@ -57,6 +57,12 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Level** : Primary  
 **Story** :  Student be able to outlook the code word in the site for a particular course.  Different code word for a different course   
 
+### Use Case - 6     
+**Title(Goal)** : This use case shows the outline of how a Student or Instructor or Admin can Logout of the system.   
+**Primary Actor** : Student or Instructor or Admin    
+**Scope** : System        
+**Level** : Primary  
+**Story** :  Student or Instructor or Admin be able to logout of the system after they are ended with their work  
 
 
  
