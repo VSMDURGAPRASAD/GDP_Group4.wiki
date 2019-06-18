@@ -12,4 +12,5 @@ A  functional requirement defines a function of a system or its component. Funct
 |  5.2    |The system SHALL store the email Id in the database if it is valid.|                      |                     |
 |  5.3    |The system SHALL store the password in the database if it is valid.|                      |                     |
 |  5.4    |The system SHALL NOT store the password in the database as plain text.|                      |                  |
-|  5.5    |The system SHALL give a feedback to the user about successful registeration.|                      |                  |
+|  5.5    |The system SHALL give feedback to the user about successful registration.|                      |                  |
+|  5.6    |The system SHALL allow Student to Sign In.                         |                      |                  |
