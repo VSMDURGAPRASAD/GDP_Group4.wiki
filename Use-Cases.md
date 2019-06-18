@@ -1,4 +1,3 @@
-# Use cases      
 Use cases are identifying roles and different tasks that each role can do for achieving a goal. Use cases are important because we can know all the interactions between the users and systems.
 
 ### Use Case - 1  
@@ -11,21 +10,13 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Capture.JPG)
 
-
-
-
-
-
-
-
-
-
 ### Use Case - 2 
 **Title(Goal):**   This use case shows the outline of how admin can Add or Delete or  Edit the codewords.      
 **Primary Actor:** Admin   
 **Level:** Admin   
 **Scope:** System  
 **Story:**    Administrator of the site can make the codeword and erase the codeword and edit the codeword.
+
 ### Use Case - 3   
 **Title:** Login   
 **Story** This use case shows the outline of how a user login into the System  
@@ -39,8 +30,8 @@ Use cases are identifying roles and different tasks that each role can do for ac
 5. If the user forgot the password, there a forgot password option then the user can set a new password.
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Login%20use%20case.jpeg)
-### Use Case - 4
 
+### Use Case - 4
 **Title(Goal)** :  Providing privileges to instructor   
 **Primary Actor** : Instructor  
 **Scope** : System  
@@ -69,6 +60,14 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Scope** : System            
 **Level** : Primary    
 **Story** :   Admin will remove the invalid and inactive accounts from a database. So that only usable accounts are available in the system.  
+
+### Use Case - 8
+**Title(Goal):** Student Login         
+**Primary Actor:** Student         
+**Scope:** System         
+**Level:** User Goals         
+**Story:** The student can log in to the system using their registered email and password. The student can see his/her registered courses and also the corresponding codewords. The student can copy the codewords if needed. The student can be able to log out.         
+
   
 
 
