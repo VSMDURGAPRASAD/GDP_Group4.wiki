@@ -50,5 +50,5 @@ Use cases are identifying roles and different tasks that each role can do for ac
 4. If the validation fails, then the user allowed to enter the credentials again.
 5. If the user forgot the password, there a forgot password option then the user can set a new password.
  
-
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Login%20use%20case.jpeg)
+
