@@ -7,6 +7,7 @@ A  functional requirement defines a function of a system or its component. Funct
 |  1.1    |The system SHALL allow the users to sign up                        |                      |                   |
 |  1.2    |The system SHALL accept the users credentials                      |                      |                   |
 |  1.3    |The system SHALL allow instructors to do CRUD operations on classes|                      |                   |
+|  1.4    |The system SHALL allow the instructors to do CRUD operations on students                  |                   |
 |**2.**   |**Login functional requirements for Member**                       |                      |                   |  
 |**3.**   |**Admin functional requirements**                                  |                      |                   |
 |**4.**   |**Instructor functional requirements**   
@@ -16,8 +17,7 @@ A  functional requirement defines a function of a system or its component. Funct
 |  4.4    | The System SHALL allow Instructor to add  Course in the dashbord. |
 |  4.5    | The System SHALL allow Instructor to delete  Course in the dashbord|
 |  4.6    | The System SHALL Not allow Instructor to view Codewords of the Students
-|  4.7    | The System SHALL allow Instructor to view the Usernames of Students,
-            Who has Registred in that Course.
+|  4.7    | The System SHALL allow Instructor to view the Usernames of Students, Who has Registred in that Course.
 | 4.8     | The System SHALL allow Instructor to add the Students.
 |  4.9    | The System SHALL allow Instructor to delete the Students.
 |**5.**   |**Student functional requirements**                                |                      |                   |
