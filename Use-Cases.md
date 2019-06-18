@@ -64,15 +64,15 @@ Use cases are identifying roles and different tasks that each role can do for ac
 ### Use Case - 8
 **Title(Goal):** Student Login         
 **Primary Actor:** Student         
-**Scope:** System         
-**Level:** User Goals         
+**Scope:** System
+**Level:** User Goals
 **Story:** The student can log in to the system using their registered email and password. The student can see his/her registered courses and also the corresponding codewords. The student can copy the codewords if needed. The student can be able to log out.         
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/student.png)  
 
 ### Use Case - 9  
 **Title(Goal):** Remove the student from the course  
-**Primary Actor:** Instructor     
+**Primary Actor:** Instructor
 **Level:** User Goal  
 **Scope:** System  
 **Story:** Instructor has to log in with his/her credentials. After authentication, 
@@ -86,8 +86,9 @@ remove the student from that course.
 
  
 ### Use Case - 10 
+
 **Title(Goal):**  Instructor to Add/Delete Course
 **Primary Actor:** Instructor
 **Level:** User Goal
 **Scope:** System
-**Story:** 
+**Story:** Instructor has to login with his/her credentials.Then instructor will directed to the home page their you wil find a add Course button and delete Course Button. If you click on add Course then you can enter the Subject name, then you nedd to conform the message,your Course will add. If you click on delete Course then you can enter the Subject name, then you nedd to conform the message,your Course will delete.
