@@ -26,7 +26,7 @@ A  functional requirement defines a function of a system or its component. Funct
 |  4.7    | The System SHALL allow Instructor to add  Course in the dashboard. |
 |  4.8    | The System SHALL allow Instructor to delete  Course in the dashboard|
 |  4.9    | The System SHALL Not allow Instructor to view Code words of the Students
-|  4.10   | The System SHALL allow Instructor to view the Usernames of Students, Who has Registered in that Course.
+|  4.10   | The System SHALL allow Instructor to view the email Id's of Students, Who has Registered in that Course.
 |  4.11   | The System SHALL allow Instructor to add the Students.
 |  4.12   | The System SHALL allow Instructor to delete the Students.
 |  4.13   | The System SHALL allow Instructor to view the list of Students enrolled in the course    |                   |
