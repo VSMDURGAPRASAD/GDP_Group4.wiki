@@ -21,6 +21,10 @@ A  functional requirement defines a function of a system or its component. Funct
 | 2.7     |The system SHALL show an error message if the user entered invalid credentials|           |                   |
 | 2.8     |The system SHALL provide forgot password option to set new password   |                   |                   |
 |**3.**   |**Admin functional requirements**                                  |                      |                   |
+|  3.1    |The System SHALL allow admin to login                             |                      |                   |  
+|  3.2    |The System SHALL allow a Admin to Add the codeword                |                      |                   |
+|  3.3    | The System SHALL allow a Admin to Delete the codeword            |                      |                   |
+|  3.4    |The System SHALL allow the admin to Edit the codeword             |                      |                   |
 |**4.**   |**Instructor functional requirements**   
 |  4.1    | The System SHALL allow Instructor to register                    |
 |  4.2    | The System SHALL accept the Instructor credentials.
