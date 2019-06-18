@@ -5,6 +5,8 @@
 
  Instructor wants to conduct two anonymous surveys for each student at the beginning and end of the semester. The instructor doesn't know how to make sure that the two surveys are from the same student.
 
+ In the Existing System the verification of email can't be done and Not able to send Notification to the mail to reset the password.It is not tested fully.
+
  Few more problems with the existing project is while generating the code words, there is the limitation of the code word set and also there is no way to ensure that the code word is generated to the student and the client has no idea that codewords are generated randomly or in any other way. Moreover, client has no idea that how strong the created password is. Another problem with the current project is that the instructor is not able to add or delete classes and to add students for a particular course. The instructor doesn't know the count of the  students who have picked up the code word. 
  
 
