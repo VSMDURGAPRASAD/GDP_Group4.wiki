@@ -53,12 +53,16 @@ Use cases are identifying roles and different tasks that each role can do for ac
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Login%20use%20case.jpeg)
 
 
-## Use case: 3 
+## Use case: 4 
 
 **Title(Goal)** :  Providing privileges to instructor   
 **Primary Actor** : Instructor  
 **Scope** : System  
 **Level** : User Goals   
 **Story** : The instructor is provided the usernames of the students who have registered in their course. The instructor can create a class for the registered students. By having these usernames, an instructor can perform CRUD operations on students or classes.
+
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Privilege%20to%20instructor.PNG)
+
+
  
 
