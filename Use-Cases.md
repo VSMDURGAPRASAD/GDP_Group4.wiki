@@ -1,6 +1,18 @@
 #Use cases      
 Use cases are identifying roles and different tasks that each role can do for achieving a goal. Use cases are important because we can know all the interactions between the users and systems.
 
+#### Use Case1: Signup
+
+**Goal**: User must Register with credentials to login into the system
+
+**Primary Actors**: Organization Members (Students, Instructors, Admin)
+
+**Scope**: System
+
+**Level**: Primary Function
+
+
+
 #### Use Case -2
 **Title:** Admin Sign Up Use Case  
 **Story**  This use case shows the outline of how admin signup to the codeword site.     
