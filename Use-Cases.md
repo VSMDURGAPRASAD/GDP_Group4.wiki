@@ -1,7 +1,7 @@
-#Use cases      
+# Use cases      
 Use cases are identifying roles and different tasks that each role can do for achieving a goal. Use cases are important because we can know all the interactions between the users and systems.
 
-#### Use Case1: Signup
+### Use Case1: Signup
 
 **Goal**: User must Register with credentials to login into the system
 
@@ -11,6 +11,8 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 **Level**: Primary Function
 
+**Story**: Every member should should register to with thier credentials to access this functionality in the system.
+
 **Normal Sequence**:
 
 1. User must sign up to access this functionality. 
@@ -18,10 +20,8 @@ Use cases are identifying roles and different tasks that each role can do for ac
 3.If it is not a valid email address, then warning message will be displayed as” Enter a valid email address”.
 4. After entering a valid email address, the next step is that the user must enter a password and if it satisfies the rules, then it stores in database.
 5. If the password is not valid then it will display a warning message as” Enter a valid password”.
-6. Conformation of password should be done. If you enter both passwords as same then it will create a password.
+6.  Verification of password will be done through email.
 7. If the login is successful, then it will direct to next page.
-
-
 
 
 
@@ -51,6 +51,13 @@ Use cases are identifying roles and different tasks that each role can do for ac
 3. If the validation succeeds, then the user allowed to enter the home page.
 4. If the validation fails, then the user allowed to enter the credentials again.
 5. If the user forgot the password, there a forgot password option then the user can set a new password.
+
+## Use case: 3 
+
+**Title(Goal)** :  Providing privileges to instructor   
+**Primary Actor** : Instructor  
+**Scope** : System  
+**Level** : User Goals   
+**Story** : The instructor is provided the usernames of the students who have registered in their course. The instructor can create a class for the registered students. By having these usernames, an instructor can perform CRUD operations on students or classes.
  
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Login%20use%20case.jpeg)
 
