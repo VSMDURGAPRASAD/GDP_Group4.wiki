@@ -5,6 +5,8 @@ A  functional requirement defines a function of a system or its component. Funct
 | ------- |-------------------------------------------------------------------| ---------------------|-------------------| 
 |**1.**   |**Sing up functional requirements for Member**                     |                      |                   |
 |  1.1    |The system SHALL allow the users to sign up                        |                      |                   |
+|  1.2    |The system SHALL accept the users credentials                      |                      |                   |
+|  1.3    |The system SHALL allow instructors to do CRUD operations on classes|                      |                   |
 |**2.**   |**Login functional requirements for Member**                       |                      |                   |  
 |**3.**   |**Admin functional requirements**                                  |                      |                   |
 |**4.**   |**Instructor functional requirements**   
