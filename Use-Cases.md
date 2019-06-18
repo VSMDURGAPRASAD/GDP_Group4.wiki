@@ -11,8 +11,6 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 **Level**: Primary Function
 
-**Story**: Every member should should register to with thier credentials to access this functionality in the system.
-
 **Normal Sequence**:
 
 1. User must sign up to access this functionality. 
@@ -20,7 +18,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 3.If it is not a valid email address, then warning message will be displayed as” Enter a valid email address”.
 4. After entering a valid email address, the next step is that the user must enter a password and if it satisfies the rules, then it stores in database.
 5. If the password is not valid then it will display a warning message as” Enter a valid password”.
-6.  Verification of password will be done through email.
+6. Conformation of password should be done. If you enter both passwords as same then it will create a password.
 7. If the login is successful, then it will direct to next page.
 
 
