@@ -21,21 +21,12 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 
 ## Use Case - 2 
-**Title(Goal):** Admin Sign Up   
-**Story**  This use case shows the outline of how admin signup to the codeword site.     
+**Title(Goal):**    
+**Story**  This use case shows the outline of how admin can Add or Delete or  Edit the codewords.    
 **Primary Actor:** Admin   
 **Level:** Admin   
 **Scope:** System  
-**Normal Sequence**    
-1. Admin should be able to create a username, password.    
-2. Should confirm the password.       
-2. After login the credentials, validation must be done for the credentials.     
-3. If the authentication is valid it is stored in the scheme or database.    
-4. If the credentials are not applicable, then the admin should sign up again for the page.  
-**Use Case Diagram**     
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/UseCase2.JPG)  
-    
-
+**Story:**    Administrator of the site can make the codeword and erase the codeword and edit the codeword.
 
 #### Use Case - 3 
 **Title:** Login   
