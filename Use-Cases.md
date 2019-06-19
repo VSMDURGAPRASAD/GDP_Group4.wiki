@@ -26,12 +26,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Title:** Login(This use case shows the outline of how a user can login into the System)      
 **Primary Actor:** Admin  
 **Scope:** System  
-**Story:**           
-1. Every user enters the login credentials.
-2. After entering Login credentials, validation is done for the credentials entered.
-3. If the validation succeeds, then the user allowed to enter the home page.
-4. If the validation fails, then the user allowed to enter the credentials again.
-5. If the user forgot the password, there a forgot password option then the user can set a new password.
+**Story:** Every user enters the login credentials.After entering Login credentials, validation is done for the credentials entered.If the validation succeeds, then the user allowed to enter the home page.If the validation fails, then the user allowed to enter the credentials again.If the user forgot the password, there a forgot password option then the user can set a new password.
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/loginusecase.jpeg)
 
