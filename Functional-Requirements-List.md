@@ -59,3 +59,4 @@ A  functional requirement defines a function of a system or its component. Funct
 |  6.2    |The system SHALL allow student to see the course and respective code word to that course|  |                  |
 | **7.**  |**Additional functional requirements**                             |                      |                   |  
 |  7.1    |The system MAY perform responsively.                         |                  |                   |
+|  7.2    |The system SHALL work on iPhone 7S.                       |                  |                   |
