@@ -26,12 +26,6 @@ A  functional requirement defines a function of a system or its component. Funct
 |  3.3    |The System SHALL allow an Admin to Delete the codeword            |                      |                   |
 |  3.4    |The System SHALL allow the admin to Edit the codeword             |                      |                   |
 |**4.**   |**Instructor functional requirements**   
-|  4.1    | The System SHALL allow Instructor to register                    | 10                    |         1
-|  4.2    | The System SHALL accept the Instructor credentials.               |  3                     |        2
-|  4.3    | The System SHALL store the email Id in the database if it is valid|    1                  |      4          |
-|  4.4    | The System SHALL store the password in the database if it is valid|     1                  |      4          |
-|  4.5    | The System SHOULD Provide a link to reset the Password.           |     11                |  5              |
-|  4.6    | The System SHALL allow storing credentials to the database.       |     12               |  5         |
 |  4.7    | The System SHALL allow Instructor to add  Course in the dashboard. |       10             |   3  
 |  4.8    | The System SHALL allow Instructor to delete  Course in the dashboard|  10                | 3
 |  4.9    | The System SHALL Not allow Instructor to view Code words of the Students
@@ -39,7 +33,7 @@ A  functional requirement defines a function of a system or its component. Funct
 |  4.11   | The System SHALL allow Instructor to add the Students.
 |  4.12   | The System SHALL allow Instructor to delete the Students.
 |  4.13   | The System SHALL allow Instructor to view the list of Students enrolled in the course    |                   |
-|  4.14   | The System SHALL allow Instructor to Create a Code Word Set.       |                      |                   |
+|  4.14   | The System SHALL allow Instructor to Create a Code Word Set.       |                     |                   |
 |  4.15   | The System SHOULD allow Instructor to delete a code word once it is used.
 |  4.16   | The System SHALL allow Instructor to Logout upon Instructor Request.
 |**5.**   |**Student functional requirements**                                |                      |                   |
