@@ -45,3 +45,4 @@ A  functional requirement defines a function of a system or its component. Funct
 |**7.**   |**Additional functional requirements**                              |                    |                   |
 |  7.1    |The system MAY display how strong the password is when the user entered it |             |                   |
 |  7.2    |The system MAY display a message "You have created an account successfully" when the user did sign up        |                  
+|  7.3    |The system MAY acknowledge to the student through email when he/she received a codeword  |                   |
