@@ -1,3 +1,4 @@
+## Use Cases
 Use cases are identifying roles and different tasks that each role can do for achieving a goal. Use cases are important because we can know all the interactions between the users and systems.
 
 ### Use Case - 1  
@@ -6,23 +7,22 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actors**: Roles(Students, Instructors, Admin)     
 **Scope**: System    
 **Level**: Primary Function       
-**Story**: User must sign up to access this functionality. User must enter a username which is an email address and if it is a valid email address, then it stores to database.If it is not a valid email address,then warning message will be displayed as” Enter a valid email address.After entering a valid email address, the next step is that the user must enter a password and if it satisfies the rules, then it stores in database.If the password is not valid then it will display a warning message as” Enter a valid password”.Conformation of password should be done. If you enter both passwords as same then it will create a password.If the login is successful,then it will direct to next page.
+**Story**: User must sign up to access this functionality. User must enter a username which is an email address and if it is a valid email address, then it stores to a database. If it is not a valid email address, then a warning message will be displayed as” Enter a valid email address. After entering a valid email address, the next step is that the user must enter a password and if it satisfies the rules, then it stores in a database. If the password is not valid then it will display a warning message as” Enter a valid password”. Confirmation of the password should be done. If you enter both passwords as same then it will create a password. If the login is successful, then it will direct to next page.
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Capture.JPG)
 
 ### Use Case - 2 
-**Title(Goal):**   This use case shows the outline of how admin can Add or Delete or  Edit the codewords.      
+**Title(Goal):**   This use case shows the outline of how an admin can Add or Delete or  Edit the codewords.      
 **Primary Actor:** Admin   
 **Level:** Admin   
 **Scope:** System  
-**Story:**    Administrator of the site can make the codeword and erase the codeword and edit the codeword.
+**Story:** Administrator of the site can make the codeword and erase the codeword and edit the codeword.
 
 ### Use Case - 3   
-**Title:** Login   
-**Story** This use case shows the outline of how a user login into the System  
+**Title:** Login(This use case shows the outline of how a user login into the System)      
 **Primary Actor:** Admin  
 **Scope:** System  
-**Normal Sequence**  
+**Story:**           
 1. Every user enters the login credentials.
 2. After entering Login credentials, validation is done for the credentials entered.
 3. If the validation succeeds, then the user allowed to enter the home page.
@@ -32,67 +32,59 @@ Use cases are identifying roles and different tasks that each role can do for ac
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/loginusecase.jpeg)
 
 ### Use Case - 4
-**Title(Goal)** :  Providing privileges to instructor   
-**Primary Actor** : Instructor  
-**Scope** : System  
-**Level** : User Goals   
-**Story** : The instructor is provided the usernames of the students who have registered in their course. The instructor can create a class for the registered students. By having these usernames, an instructor can perform CRUD operations on students or classes.
+**Title(Goal):** Providing privileges to an instructor   
+**Primary Actor:** Instructor  
+**Scope:** System  
+**Level:** User Goals   
+**Story:** The instructor is provided the usernames of the students who have registered in their course. The instructor can create a class for registered students. By having these usernames, an instructor can perform CRUD operations on students or classes.
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Privilege%20to%20instructor.PNG)  
 
 ### Use Case - 5   
-**Title(Goal)** :  Students be able to outlook the code word.   
-**Primary Actor** : Student  
-**Scope** : System      
-**Level** : Primary  
-**Story** :  Student be able to outlook the code word in the site for a particular course.  Different code word for a different course   
+**Title(Goal):** Students be able to outlook the code word.   
+**Primary Actor:** Student  
+**Scope:** System      
+**Level:** Primary  
+**Story:** Student be able to outlook the code word in the site for a particular course. Different code word for a different course   
 
 ### Use Case - 6     
-**Title(Goal)** : This use case shows the outline of how a Student or Instructor or Admin can Logout of the system.   
-**Primary Actor** : Student or Instructor or Admin    
-**Scope** : System        
-**Level** : Primary  
-**Story** :  Student or Instructor or Admin be able to logout of the system after they are ended with their work  
+**Title(Goal):** This use case shows the outline of how a Student or Instructor or Admin can Logout of the system.   
+**Primary Actor:** Student or Instructor or Admin    
+**Scope:** System        
+**Level:** Primary  
+**Story:** Student or Instructor or Admin be able to log out of the system after they are ended with their work  
 
 ### Use Case - 7     
-**Title(Goal)** : This use case shows the outline of how a  Admin can remove the invalid accounts in a system.       
-**Primary Actor** :  Admin        
-**Scope** : System            
-**Level** : Primary    
-**Story** :   Admin will remove the invalid and inactive accounts from a database. So that only usable accounts are available in the system.  
+**Title(Goal):** This use case shows the outline of how an Admin can remove the invalid accounts in a system.       
+**Primary Actor:** Admin        
+**Scope:** System            
+**Level:** Primary    
+**Story:** Admin will remove the invalid and inactive accounts from a database. So that only active accounts are available in the system.  
 
 ### Use Case - 8
 **Title(Goal):** Student Login         
-**Primary Actor:** Student         
-**Scope:** System
-**Level:** User Goals
+**Primary Actor:** Student                  
+**Scope:** System         
+**Level:** User Goals         
 **Story:** The student can log in to the system using their registered email and password. The student can see his/her registered courses and also the corresponding codewords. The student can copy the codewords if needed. The student can be able to log out.         
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/student.png)  
 
 ### Use Case - 9  
-**Title(Goal):** Remove the student from the course  
-**Primary Actor:** Instructor
-**Level:** User Goal  
-**Scope:** System  
+**Title(Goal):** Remove the student from the course           
+**Primary Actor:** Instructor         
+**Level:** User Goal           
+**Scope:** System           
 **Story:** Instructor has to log in with his/her credentials. After authentication, 
 the instructor can get directed to the home page in which he can find the courses tab.
-By selecting a particular course tab, you can find student tab in which you can find all the students registered for that course. By clicking the delete button on a particular student email id from that student's tab, the instructor can 
-remove the student from that course.
+By selecting a particular course tab, you can find student tab in which you can find all the students registered for that course. By clicking the delete button on a particular student email id from that student's tab, the instructor can remove the student from that course.         
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/removestudent.PNG)  
 
-
-
- 
 ### Use Case - 10 
 
-**Title(Goal)**:  Instructor to Add/Delete Course
-
-**Primary Actor**: Instructor
-
-**Level**: User Goal
-
-**Scope**: System
-
-**Story**: Instructor has to login with his/her credentials.Then instructor will directed to the home page their you wil find a add Course button and delete Course Button. If you click on add Course then you can enter the Subject name, then you nedd to conform the message,your Course will add. If you click on delete Course then you can enter the Subject name, then you nedd to conform the message,your Course will delete.
+**Title(Goal):** Instructor to Add/Delete Course          
+**Primary Actor:** Instructor         
+**Level:** User Goal      
+**Scope:** System     
+**Story:** Instructor has to login with his/her credentials. Then the instructor will be directed to the home page where you will find an add Course button and delete Course Button. If you click on add Course then you can enter the Subject name, then you need to confirm the message, your Course will add. If you click on delete Course then you can enter the Subject name, then you need to confirm the message, your Course will delete.
