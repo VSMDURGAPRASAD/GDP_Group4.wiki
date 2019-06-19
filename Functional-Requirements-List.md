@@ -56,6 +56,6 @@ A  functional requirement defines a function of a system or its component. Funct
 |  5.11    |The system SHALL allow Student to log out.                         |                     |                   |  
 | **6.**  |**Additional functional requirements**                             |                      |                   |    
 |  6.1    |The system MAY perform responsively.                         |                  |                   |  
-|  6.2    |The system SHALL work on iPhone 7S.                       |                  |                   |  
+|  6.2    |The system SHALL work on iPhone 5S.                       |                  |                   |  
 |  6.3    |The system SHOULD persist the data.                         |                  |                   |    
 |  6.4    |The system Shall look very clearly                          |                  |                    |  
