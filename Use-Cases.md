@@ -91,4 +91,4 @@ By selecting a particular course tab, you can find student tab in which you can 
 **Scope:** System     
 **Story:** Instructor has to login with his/her credentials. Then the instructor will be directed to the home page where you will find an add Course button and delete Course Button. If you click on add Course then you can enter the Subject name, then you need to confirm the message, your Course will add. If you click on delete Course then you can enter the Subject name, then you need to confirm the message, your Course will delete.
 
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Add_Delete UseCase.jpg)  
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/course.jpg)  
