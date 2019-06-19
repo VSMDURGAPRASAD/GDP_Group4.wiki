@@ -22,8 +22,8 @@ A  functional requirement defines a function of a system or its component. Funct
 | 2.8     |The system SHALL provide forgot password option to set new password   |                   |                   |
 |**3.**   |**Admin functional requirements**                                  |                      |                   |
 |  3.1    |The System SHALL allow admin to login                             |                      |                   |  
-|  3.2    |The System SHALL allow a Admin to Add the codeword                |                      |                   |
-|  3.3    | The System SHALL allow a Admin to Delete the codeword            |                      |                   |
+|  3.2    |The System SHALL allow an Admin to Add the codeword                |                      |                   |
+|  3.3    |The System SHALL allow an Admin to Delete the codeword            |                      |                   |
 |  3.4    |The System SHALL allow the admin to Edit the codeword             |                      |                   |
 |**4.**   |**Instructor functional requirements**   
 |  4.1    | The System SHALL allow Instructor to register                    |
@@ -31,7 +31,7 @@ A  functional requirement defines a function of a system or its component. Funct
 |  4.3    | The System SHALL store the email Id in the database if it is valid|                      |                   |
 |  4.4    | The System SHALL store the password in the database if it is valid|
 |  4.5    | The System SHOULD Provide a link to reset the Password. 
-|  4.6    | The System SHALL allow to store a credentials to the database. 
+|  4.6    | The System SHALL allow storing credentials to the database. 
 |  4.7    | The System SHALL allow Instructor to add  Course in the dashboard. |
 |  4.8    | The System SHALL allow Instructor to delete  Course in the dashboard|
 |  4.9    | The System SHALL Not allow Instructor to view Code words of the Students
@@ -43,13 +43,13 @@ A  functional requirement defines a function of a system or its component. Funct
 |  4.15   | The System SHOULD allow Instructor to delete a code word once it is used.
 |  4.16   | The System SHALL allow Instructor to Logout upon Instructor Request.
 |**5.**   |**Student functional requirements**                                |                      |                   |
-|  5.1    |The system SHALL allow Student to register                         |                      |                   |
+|  5.1    |The system SHALL allow a student to register                         |                      |                   |
 |  5.2    |The system SHALL store the email Id in the database if it is valid.|                      |                   |
 |  5.3    |The system SHALL store the password in the database if it is valid.|                      |                   |
 |  5.4    |The system SHALL NOT store the password in the database as plain text.|                   |                   |
 |  5.5    |The system SHALL give feedback to the user about successful registration.|                |                   |
-|  5.6    |The system SHALL allow Student to Sign In.                         |                      |                   |
-|  5.7    |The system SHALL show the Student a list of enrolled courses with corresponding cord word.|                      |                  |
+|  5.6    |The system SHALL allow the student to Sign In.                         |                  |                   |
+|  5.7    |The system SHALL show the student a list of enrolled courses with corresponding cord word.|                   |                  |
 |  5.8    |The system SHALL allow Student to log out.                         |                      |                   |  
 |**6.**   |**Student functional requirements for codeword**                     |                     |                  | 
 |  6.1    |The system SHALL allow student to login                             |                     |                   |
