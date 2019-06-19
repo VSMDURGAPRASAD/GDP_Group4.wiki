@@ -54,11 +54,8 @@ A  functional requirement defines a function of a system or its component. Funct
 |  5.9    |The system SHALL show the student a list of enrolled courses with corresponding cord word.|                   |                  |
 |  5.10    |The system SHALL allow the student to check previously enrolled course and their corresponding code word.               |                      |                   |
 |  5.11    |The system SHALL allow Student to log out.                         |                     |                   |  
-|**6.**   |**Student functional requirements for codeword**                     |                     |                  | 
-|  6.1    |The system SHALL allow student to login                             |                     |                   |
-|  6.2    |The system SHALL allow student to see the course and respective code word to that course|  |                  |
-| **7.**  |**Additional functional requirements**                             |                      |                   |  
-|  7.1    |The system MAY perform responsively.                         |                  |                   |
-|  7.2    |The system SHALL work on iPhone 7S.                       |                  |                   |
-|  7.3    |The system SHOULD persist the data.                         |                  |                   |  
-|  7.4    |The system Shall look very clearly                          |                  |                    |
+| **7.**  |**Additional functional requirements**                             |                      |                   |    
+|  7.1    |The system MAY perform responsively.                         |                  |                   |  
+|  7.2    |The system SHALL work on iPhone 7S.                       |                  |                   |  
+|  7.3    |The system SHOULD persist the data.                         |                  |                   |    
+|  7.4    |The system Shall look very clearly                          |                  |                    |  
