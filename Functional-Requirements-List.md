@@ -40,3 +40,5 @@ A  functional requirement defines a function of a system or its component. Funct
 |  5.10    |The system SHALL allow the student to check previously enrolled course and their corresponding code word.                        |
 |  5.11    |The system SHALL allow Student to log out.                         |                     |                   |  
                         |                  |                    |  
+|**6.**   |**Code word functional requirements**                               |                      |                  |
+| 
