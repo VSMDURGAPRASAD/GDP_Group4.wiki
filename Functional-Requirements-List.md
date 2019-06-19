@@ -34,7 +34,6 @@ A  functional requirement defines a function of a system or its component. Funct
 |  4.6    | The system SHALL allow the instructor to delete the Students.
 |  4.7    | The system SHALL allow the instructor to view the list of Students enrolled in the course    |               |
 |  4.8    | The system SHALL allow the instructor to Create a Code Word Set.       |                     |               |
-|  4.9    | The system SHOULD allow the instructor to delete a code word once it is used.
 |  4.10   | The system SHALL allow the instructor to Logout upon Instructor Request.
 |**5.**   |**Student functional requirements**                                |                      |                   |
 |  5.1    |The system SHALL allow a student to register                       |                      |                   |
