@@ -52,7 +52,8 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Student or Instructor or Admin    
 **Scope:** System        
 **Level:** Primary  
-**Story:** Student or Instructor or Admin be able to log out of the system after they are ended with their work  
+**Story:** Student or Instructor or Admin be able to log out of the system after they are ended with their work   
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Adminlogout.JPG)   
 
 ### Use Case - 7     
 **Title(Goal):** This use case shows the outline of how an Admin can remove the invalid accounts in a system.       
