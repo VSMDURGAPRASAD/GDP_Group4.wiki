@@ -132,4 +132,5 @@ By selecting a particular course tab, you can find student tab in which you can 
 **Scope:** System       
 **Story:** Maintaining a database is must and it help's in persisting the data and it is equally important to maintain another database as a duplicate of the original to ensure the data is safe even when there is a serious data loss.
 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/database.png)
 
