@@ -45,15 +45,15 @@ A  functional requirement defines a function of a system or its component. Funct
 |**5.**   |**Student functional requirements**                                |                      |                   |
 |  5.1    |The system SHALL allow a student to register                       |                      |                   |
 |  5.2    |The system SHALL store the email Id in the database.               |                      |                   |
-|  5.2    |The system SHALL validate the email Id.                            |                      |                   |
-|  5.3    |The system SHALL store the password in the database.               |                      |                   |
-|  5.2    |The system SHALL validate the password.                            |                      |                   |
-|  5.4    |The system SHALL NOT store the password in the database as plain text.|                   |                   |
-|  5.5    |The system SHALL give feedback to the user about successful registration.|                |                   |
-|  5.6    |The system SHALL allow the student to Sign In.                         |                  |                   |
-|  5.7    |The system SHALL show the student a list of enrolled courses with corresponding cord word.|                   |                  |
-|  5.2    |The system SHALL allow the student to check previously enrolled course and their corresponding code word.               |                      |                   |
-|  5.8    |The system SHALL allow Student to log out.                         |                      |                   |  
+|  5.3    |The system SHALL validate the email Id.                            |                      |                   |
+|  5.4    |The system SHALL store the password in the database.               |                      |                   |
+|  5.5    |The system SHALL validate the password.                            |                      |                   |
+|  5.6    |The system SHALL NOT store the password in the database as plain text.|                   |                   |
+|  5.7    |The system SHALL give feedback to the user about successful registration.|                |                   |
+|  5.8    |The system SHALL allow the student to Sign In.                         |                  |                   |
+|  5.9    |The system SHALL show the student a list of enrolled courses with corresponding cord word.|                   |                  |
+|  5.10    |The system SHALL allow the student to check previously enrolled course and their corresponding code word.               |                      |                   |
+|  5.11    |The system SHALL allow Student to log out.                         |                     |                   |  
 |**6.**   |**Student functional requirements for codeword**                     |                     |                  | 
 |  6.1    |The system SHALL allow student to login                             |                     |                   |
 |  6.2    |The system SHALL allow student to see the course and respective code word to that course|  |                  |  
