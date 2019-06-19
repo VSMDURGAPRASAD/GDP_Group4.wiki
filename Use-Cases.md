@@ -4,7 +4,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 ### Use Case - 1  
 
 **Title(Goal)**: Signup(User must Register with credentials to login into the system)    
-**Primary Actors**: Roles(Students, Instructors, Admin)     
+**Primary Actors**: Roles(Students, Admin)     
 **Scope**: System    
 **Level**: Primary Function       
 **Story**: User must sign up to access this functionality. User must enter a username which is an email address and if it is a valid email address, then it stores to a database. If it is not a valid email address, then a warning message will be displayed as” Enter a valid email address. After entering a valid email address, the next step is that the user must enter a password and if it satisfies the rules, then it stores in a database. If the password is not valid then it will display a warning message as” Enter a valid password”. Confirmation of the password should be done. If you enter both passwords as same then it will create a password. If the login is successful, then it will direct to next page.
@@ -13,7 +13,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 ### Use Case - 2 
 
-**Title(Goal):**   This use case shows the outline of how an admin can Add or Delete or  Edit the codewords.      
+**Title(Goal):**   This use case shows how an admin can add or delete or edit the codewords.      
 **Primary Actor:** Admin   
 **Level:** Admin   
 **Scope:** System  
@@ -22,7 +22,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 ### Use Case - 3  
 
-**Title:** Login(This use case shows the outline of how a user login into the System)      
+**Title:** Login(This use case shows the outline of how a user can login into the System)      
 **Primary Actor:** Admin  
 **Scope:** System  
 **Story:**           
@@ -46,11 +46,11 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 ### Use Case - 5   
 
-**Title(Goal):** Students be able to outlook the code word.   
+**Title(Goal):** Students receiving codeword   
 **Primary Actor:** Student  
 **Scope:** System      
-**Level:** Primary  
-**Story:** Student be able to outlook the code word in the site for a particular course. Different code word for a different course   
+**Level:** User Goal  
+**Story:** Every student must get a codeword in order to take a survey at the beginning and end of the course. By logging in, a student can find a "Get my codeword" button in which they can get their codeword by clicking on that button. A student can only be able to see that button at the beginning of the course and once the codeword is generated, the button should be disabled. 
 
 ### Use Case - 6   
 
