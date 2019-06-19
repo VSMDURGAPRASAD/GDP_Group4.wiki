@@ -9,6 +9,7 @@
 - [Functional Requirements List](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Functional-Requirements-List)
 #### **Client Meeting** ####  
 - [Client Meeting](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Client-Meeting-Minutes)  
+- [Client Meeting-2](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Client-Meeting---2)    
 #### **Usability Testing** ####
 - [Usability Testing ](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Usability-Testing)  
 
