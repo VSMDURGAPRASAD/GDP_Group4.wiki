@@ -21,21 +21,21 @@ A  functional requirement defines a function of a system or its component. Funct
 | 2.7     |The system SHALL show an error message if the user entered invalid credentials|           |                   |
 | 2.8     |The system SHALL provide forgot password option to set new password   |                   |                   |
 |**3.**   |**Admin functional requirements**                                  |                      |                   |
-|  3.1    |The System SHALL allow admin to login                             |                      |                   |  
-|  3.2    |The System SHALL allow an Admin to Add the codeword                |                      |                   |
-|  3.3    |The System SHALL allow an Admin to Delete the codeword            |                      |                   |
-|  3.4    |The System SHALL allow the admin to Edit the codeword             |                      |                   |
+|  3.1    |The system SHALL allow admin to login                             |                      |                   |  
+|  3.2    |The system SHALL allow an Admin to Add the codeword                |                      |                   |
+|  3.3    |The system SHALL allow an Admin to Delete the codeword            |                      |                   |
+|  3.4    |The system SHALL allow the admin to Edit the codeword             |                      |                   |
 |**4.**   |**Instructor functional requirements**   
-|  4.1    | The System SHALL allow Instructor to add  Course in the dashboard. |       10             |   3  
-|  4.2    | The System SHALL allow Instructor to delete  Course in the dashboard|  10                | 3
-|  4.3    | The System SHALL Not allow Instructor to view Code words of the Students
-|  4.4    | The System SHALL allow Instructor to view the email Id's of Students, Who has Registered in that Course.
-|  4.5    | The System SHALL allow Instructor to add the Students.
-|  4.6    | The System SHALL allow Instructor to delete the Students.
-|  4.7    | The System SHALL allow Instructor to view the list of Students enrolled in the course    |                   |
-|  4.8    | The System SHALL allow Instructor to Create a Code Word Set.       |                     |                   |
-|  4.9    | The System SHOULD allow Instructor to delete a code word once it is used.
-|  4.10   | The System SHALL allow Instructor to Logout upon Instructor Request.
+|  4.1    | The system SHALL allow the instructor to add a course in the dashboard|       10             |   3  
+|  4.2    | The system SHALL allow the instructor to delete a course in the dashboard|  10                | 3
+|  4.3    | The system SHALL NOT allow the instructor to view Code words of the Students
+|  4.4    | The system SHALL allow the instructor to view the email Id of students, Who has registered in that course.
+|  4.5    | The system SHALL allow the instructor to add the Students.
+|  4.6    | The system SHALL allow the instructor to delete the Students.
+|  4.7    | The system SHALL allow the instructor to view the list of Students enrolled in the course    |               |
+|  4.8    | The system SHALL allow the instructor to Create a Code Word Set.       |                     |               |
+|  4.9    | The system SHOULD allow the instructor to delete a code word once it is used.
+|  4.10   | The system SHALL allow the instructor to Logout upon Instructor Request.
 |**5.**   |**Student functional requirements**                                |                      |                   |
 |  5.1    |The system SHALL allow a student to register                       |                      |                   |
 |  5.2    |The system SHALL store the email Id in the database.               |                      |                   |
