@@ -52,6 +52,8 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Level:** User Goal  
 **Story:** Every student must get a codeword in order to take a survey at the beginning and end of the course. By logging in, a student can find a "Get my codeword" button in which they can get their codeword by clicking on that button. A student can only be able to see that button at the beginning of the course and once the codeword is generated, the button should be disabled. 
 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/codeword.JPG) 
+
 ### Use Case - 6   
 
 **Title(Goal):** This use case shows the outline of how a Student or Instructor or Admin can Logout of the system.   
