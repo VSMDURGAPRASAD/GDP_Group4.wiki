@@ -16,7 +16,8 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Admin   
 **Level:** Admin   
 **Scope:** System  
-**Story:** Administrator of the site can make the codeword and erase the codeword and edit the codeword.
+**Story:** Administrator of the site can make the codeword and erase the codeword and edit the codeword.  
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/AddorDelete.JPG)  
 
 ### Use Case - 3   
 **Title:** Login(This use case shows the outline of how a user login into the System)      
