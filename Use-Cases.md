@@ -105,7 +105,6 @@ By selecting a particular course tab, you can find student tab in which you can 
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/course.jpg)  
 
-
 ### Use Case - 11
 
 **Title(Goal):** Forgot password    
@@ -115,18 +114,22 @@ By selecting a particular course tab, you can find student tab in which you can 
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/forgotpassword.PNG)
 
-
 ### Use Case -12
 
 **Title(Goal):** Instructor SignUp          
 **Primary Actor:** Instructor         
 **Level:** User Goal      
-**Scope:** System 
-**Story**: User must sign up to access this functionality. User must enter a username which is an email address and if it is a valid email address, then it stores to a database. If it is not a valid email address, then a warning message will be displayed as” Enter a valid email address". After entering a valid email address, the next step is that the user must fill the fields of enter password, confirm password and check in the instructor check box. If both enter password and confirm password fields match, then the user account will be created and the credentials are stored in a database. If the passwords fields doesn't match, then it will display a warning message as” Enter password and confirm password fields are not matched”.If the login is successful, then it will direct to next page.
-
+**Scope:** System       
+**Story**: User must sign up to access this functionality. User must enter a username which is an email address and if it is a valid email address, then it stores to a database. If it is not a valid email address, then a warning message will be displayed as” Enter a valid email address". After entering a valid email address, the next step is that the user must fill the fields to enter the password, confirm the password and check in the instructor check box. If both password and confirm password fields match, then the user account will be created and the credentials are stored in a database. If the passwords fields don't match, then it will display a warning message as” Enter password and confirm password fields are not matched”.If the login is successful, then it will direct to next page.
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Instructor.JPG)  
 
+### Use Case -13
 
+**Title(Goal):** Backup Database          
+**Primary Actor:** Admin, Instructor, and Student         
+**Level:** User Goal      
+**Scope:** System       
+**Story:** Maintaining a database is must and it help's in persisting the data and it is equally important to maintain another database as a duplicate of the original to ensure the data is safe even when there is a serious data loss.
 
 
