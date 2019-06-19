@@ -12,6 +12,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Capture.JPG)
 
 ### Use Case - 2 
+
 **Title(Goal):**   This use case shows the outline of how an admin can Add or Delete or  Edit the codewords.      
 **Primary Actor:** Admin   
 **Level:** Admin   
@@ -19,7 +20,8 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Story:** Administrator of the site can make the codeword and erase the codeword and edit the codeword.  
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/AddorDelete.JPG)  
 
-### Use Case - 3   
+### Use Case - 3  
+
 **Title:** Login(This use case shows the outline of how a user login into the System)      
 **Primary Actor:** Admin  
 **Scope:** System  
@@ -33,6 +35,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/loginusecase.jpeg)
 
 ### Use Case - 4
+
 **Title(Goal):** Providing privileges to an instructor   
 **Primary Actor:** Instructor  
 **Scope:** System  
@@ -42,13 +45,15 @@ Use cases are identifying roles and different tasks that each role can do for ac
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Privilege%20to%20instructor.PNG)  
 
 ### Use Case - 5   
+
 **Title(Goal):** Students be able to outlook the code word.   
 **Primary Actor:** Student  
 **Scope:** System      
 **Level:** Primary  
 **Story:** Student be able to outlook the code word in the site for a particular course. Different code word for a different course   
 
-### Use Case - 6     
+### Use Case - 6   
+
 **Title(Goal):** This use case shows the outline of how a Student or Instructor or Admin can Logout of the system.   
 **Primary Actor:** Student or Instructor or Admin    
 **Scope:** System        
@@ -56,7 +61,8 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Story:** Student or Instructor or Admin be able to log out of the system after they are ended with their work   
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Adminlogout.JPG)   
 
-### Use Case - 7     
+### Use Case - 7  
+
 **Title(Goal):** This use case shows the outline of how an Admin can remove the invalid accounts in a system.       
 **Primary Actor:** Admin        
 **Scope:** System            
@@ -64,6 +70,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Story:** Admin will remove the invalid and inactive accounts from a database. So that only active accounts are available in the system.  
 
 ### Use Case - 8
+
 **Title(Goal):** Student Login         
 **Primary Actor:** Student                  
 **Scope:** System         
@@ -73,6 +80,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/student.png)  
 
 ### Use Case - 9  
+
 **Title(Goal):** Remove the student from the course           
 **Primary Actor:** Instructor         
 **Level:** User Goal           
@@ -92,3 +100,11 @@ By selecting a particular course tab, you can find student tab in which you can 
 **Story:** Instructor has to login with his/her credentials. Then the instructor will be directed to the home page where you will find an add Course button and delete Course Button. If you click on add Course then you can enter the Subject name, then you need to confirm the message, your Course will add. If you click on delete Course then you can enter the Subject name, then you need to confirm the message, your Course will delete.
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/course.jpg)  
+
+
+### Use Case - 11
+
+**Title(Goal):** Forgot password    
+**Primary Actor:** Student, instructor, admin   
+**Level:** User Goal    
+**Story:** Forgot password option will be available in the login page. When a user clicks on forgot password button, they will be asked to enter their username which is an email id. Then a link will be sent to the user email account to enter a new password. The user will now be able to log in with the email id and the new password.
