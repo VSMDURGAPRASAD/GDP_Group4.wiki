@@ -42,5 +42,6 @@ A  functional requirement defines a function of a system or its component. Funct
 |  5.5    |The system SHALL allow Student to log out.                         |                     |                   |   
 |**6.**   |**Code word functional requirements**                              |                     |                   |
 |  6.1    |The system SHALL NOT allow the codewords which are similar to each other|                |                   |
-|**7.**   |**Additional functional requirements**                              |                    |                  |
-|  7.1    |The system MAY display how strong the password is when the user entered it |             |                |
+|**7.**   |**Additional functional requirements**                              |                    |                   |
+|  7.1    |The system MAY display how strong the password is when the user entered it |             |                   |
+|  7.2    |The system MAY display a message when the user did sign up             |                 |                   |                  
