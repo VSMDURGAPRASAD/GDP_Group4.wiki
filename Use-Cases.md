@@ -108,3 +108,18 @@ By selecting a particular course tab, you can find student tab in which you can 
 **Primary Actor:** Student, instructor, admin   
 **Level:** User Goal    
 **Story:** Forgot password option will be available in the login page. When a user clicks on forgot password button, they will be asked to enter their username which is an email id. Then a link will be sent to the user email account to enter a new password. The user will now be able to log in with the email id and the new password.
+
+
+### Use Case -12
+
+**Title(Goal):** Instructor SignUp          
+**Primary Actor:** Instructor         
+**Level:** User Goal      
+**Scope:** System 
+**Story**: User must sign up to access this functionality. User must enter a username which is an email address and if it is a valid email address, then it stores to a database. If it is not a valid email address, then a warning message will be displayed as” Enter a valid email address". After entering a valid email address, the next step is that the user must fill the fields of enter password, confirm password and check in the instructor check box. If both enter password and confirm password fields match, then the user account will be created and the credentials are stored in a database. If the passwords fields doesn't match, then it will display a warning message as” Enter password and confirm password fields are not matched”.If the login is successful, then it will direct to next page.
+
+
+
+
+
+
