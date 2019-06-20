@@ -19,3 +19,4 @@ Ans. We have initially developed a sample web page for our service using Moqups 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/signup.PNG)
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/signin.PNG)
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Student.png)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Instructor.png)
