@@ -11,5 +11,8 @@ Project Meeting-2
 **Questions asked and answers provided:**
 #### Q1) Can admin make classes and codeword sets?  
 A) Admin role has to be separate from the teacher role, so admin should not make any classes, but he can make codeword sets.  
- #### Q)  After Login  the page should be directly routed to student role?    
-A) Yes the page should be directed to student role .And if the user login is a teacher then page should be directed to the teacher role. And if the user login is Admin page should be directed to the admin .Based on the login credentials the page should be directed to specified roles but default is student role page .    
+#### Q2) Do we have to place the roles dropdown button in the login page? 
+A) No, you don't have to specify the roles dropdown button in the login page. When you log in, the page should navigate automatically to the student page.
+#### Q3) If the page automatically navigates to the student page, there will be a case where the student will be acting as an instructor also. In this case, how he/she will navigate to the instructor page?
+A) If the student acts as both student and instructor, when he/she click the login button, automatically navigate to the instructor page and give them an option to navigate to the student page with tabs(student, instructor). 
+   
