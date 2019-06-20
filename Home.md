@@ -7,7 +7,7 @@
 #### **Design** ###  
 - [Use Cases](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Use-Cases)
 - [Functional Requirements List](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Functional-Requirements-List)
-- [UI mockups](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/UI-Sketches)
+- [UI Sketches](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/UI-Sketches)
 #### **Client Meeting** ####  
 - [Client Meeting](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Client-Meeting-Minutes)  
 - [Client Meeting-2](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Client-Meeting---2)    
