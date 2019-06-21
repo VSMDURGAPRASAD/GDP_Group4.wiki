@@ -6,7 +6,7 @@
 **Attendees:** Mallikarjuna Bodepudi, Swathi Challagundla, Sneha Madhavaram, Vamshi Krishna Nuka, Sai Manikanta Durga Prasad Vinukonda, and Dr. Charles Hoot Jr.  
 
 **Agenda**  
-Project Meeting-2: Clearing up of more doubts in a requirements  
+Project Meeting-2: Clearing out more doubts on requirements and showing up our UI sketches to the client to know whether they meet the client needs or not.
 
 **Questions asked and answers provided:**
 #### Q1) Can admin make classes and codeword sets?  
