@@ -1,14 +1,14 @@
 ## Client Meeting - 2:
-**Date:** 06/20/2019  
-**Start Time:** 11:40 AM  
-**End Time:** 12:00 PM  
+### Date: 06/20/2019  
+### Start Time: 11:40 AM  
+### End Time: 12:00 PM  
 
-**Attendees:** Mallikarjuna Bodepudi, Swathi Challagundla, Sneha Madhavaram, Vamshi Krishna Nuka, Sai Manikanta Durga Prasad Vinukonda, and Dr. Charles Hoot Jr.  
+### Attendees: Mallikarjuna Bodepudi, Swathi Challagundla, Sneha Madhavaram, Vamshi Krishna Nuka, Sai Manikanta Durga Prasad Vinukonda, and Dr. Charles Hoot Jr(client).  
 
-**Agenda**  
+### Agenda  
 Project Meeting-2: Clearing out more doubts on requirements and showing up our UI sketches to the client to know whether they meet the client needs or not.
 
-**Questions asked and answers provided:**
+### Questions asked and answers provided:
 #### Q1) Can admin make classes and codeword sets?  
 A) Admin role has to be separate from the teacher role, so admin should not make any classes, but he can make codeword sets.  
 #### Q2) Do we have to place the roles dropdown button in the login page? 
