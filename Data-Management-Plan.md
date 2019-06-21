@@ -13,7 +13,27 @@ Password(Encrypted Format)
 #### The information needed to be stored for login
 
 Mail id  
-Password
+Password  
+We are using a No Sql to store the data .  
+Below is the sample schema  
+
+var **studentdetailcourse**  = new Schema({  
+**email_id:**{  
+type:String,    
+required:true,  
+unique:true},  
+**course_name:**{  
+type: String,  
+required:true,  
+unique:true},    
+**codeword :**{  
+type:String,    
+unique: true },    
+**isAssigned :**{  
+type: Boolean,    
+required: true });    
+
+
  
 
 
