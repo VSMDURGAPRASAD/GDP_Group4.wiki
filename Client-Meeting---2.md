@@ -23,3 +23,5 @@ A) There is no option like request access for admin privileges like how an instr
 A) There are many scenarios where we face this inactive user's, I had a friend whom I met after a break in spring classes and found that he transferred college after a few days of classes start and we also have few Instructors who transfer to other universities. These are the cases which come under the inactive user's. These need to be taken care of by admin and he/she has the complete privileges to avoid inactive user's.          
 #### Q7) Why is there a need for a button in student page for revealing code word?         
 A) The button acts as a feedback to the instructor as the student has received the codeword and seen it.          
+#### Q8) Will the feedback gives a representation to the instructor about each and every student status on codeword?
+A) No, the instructor has only feedback corresponding to codewords in the format of %.
