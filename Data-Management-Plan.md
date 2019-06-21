@@ -5,3 +5,12 @@ We are working to store the data of a Student ,Instructor,Admin .The List of fie
 **Instructor:** Username,Password,Course name ,codeword,Link  
 **Admin:** Username,Password,Course name,codeword,  
   
+#### The information needed to be stored for signup 
+
+User name   
+Mail id  
+Password(Encrypted Format)  
+
+
+
+
