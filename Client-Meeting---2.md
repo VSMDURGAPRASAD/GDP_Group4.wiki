@@ -34,4 +34,7 @@ A) They can view the initial and final survey links in the dashboard itself.
 #### Client comments about instructor home page:
 * Don't allow an instructor to know whether a particular student has received codeword or not, instead let him/her know the percentage of students who received the codeword.
 * Make an instructor specify the year and term while creating a course.
+#### Client comments about an admin home page:
+* NO need for an admin to add courses or remove courses.
+* Admin can be able to create codeword sets which can be globally visible.
 
