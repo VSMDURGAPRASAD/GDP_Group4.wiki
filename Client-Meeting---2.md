@@ -16,9 +16,9 @@ A) No, you don't have to specify the roles dropdown button in the login page. Wh
 #### Q3) If the page automatically navigates to the student page, there will be a case where the student will be acting as an instructor also. In this case, how he/she will navigate to the instructor page?
 A) If the student acts as both student and instructor, when he/she click the login button, automatically navigate to the instructor page and give them an option to navigate to the student page with tabs(student, instructor).  
 #### Q4) Does the instructor creates the course?  
-A) Yes, the instructor creates the course and add students to the course so that it is viewable to students.          
+A) Yes, the instructor creates the course and add students to the course so that it is visible to students.          
 #### Q5) How can an admin register?           
-A) There is no option for an admin to request for the privileges like the way an instructor does. There is only one admin by default and even he/she has no privileges to assign some user as an admin.           
+A) There is no option for an admin to request for the privileges like the way an instructor does.            
 #### Q6) Who needs to take care of inactive users(Students, Instructor)?
 A) There are many scenarios where we face these inactive users, I had a friend whom I met after a break in spring classes and found that he transferred college after a few days of classes start and we also have few Instructors who transfer to other universities. These are the cases which come under the inactive user's. These need to be taken care of by admin and he/she has the complete privileges to avoid inactive user's.          
 #### Q7) What is the purpose of having view codeword button in the student page?         
@@ -27,6 +27,8 @@ A) When the student clicks on view codeword button, it will send an acknowledgme
 A) No, codewords don't have any expiration date kind of thing.   
 #### Q9) Where should the students view the links of surveys?
 A) They can view the initial and final survey links in the dashboard itself.
+Q10) Is there a person like super admin to delete other admins?
+A) No, there is only one admin by default and even he/she has no privileges to assign some other user as an admin.
 ### Content of discussions:
 #### Client comments about sign up page:
 *  Try to get the pop-up rules while entering the email id and password and make it look as clean as possible.
@@ -37,4 +39,4 @@ A) They can view the initial and final survey links in the dashboard itself.
 #### Client comments about an admin home page:
 * NO need for an admin to add courses or remove courses.
 * Admin can be able to create codeword sets which can be globally visible.
-
+### Assigned tasks, action items, and due dates
