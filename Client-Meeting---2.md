@@ -40,6 +40,6 @@ A) Admin will get the notification that someone is requested for registering as 
 * Don't allow an instructor to know whether a particular student has received codeword or not, instead let him/her know the percentage of students who received the codeword.
 * Make an instructor specify the year and term while creating a course.
 #### Client comments about an admin home page:
-* NO need for an admin to add courses or remove courses.
+* No need for an admin to add courses or remove courses.
 * Admin can be able to create codeword sets which can be globally visible.
 
