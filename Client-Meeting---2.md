@@ -4,7 +4,7 @@
 **End Time:** 12:40 PM   
 **Attendees:** Mallikarjuna Bodepudi, Swathi Challagundla, Sneha Madhavaram, Vamshi Krishna Nuka, Sai Manikanta Durga Prasad Vinukonda, and Dr. Charles Hoot Jr(client).  
 
-**Agenda:** 
+**Agenda:**   
 Project Meeting-2: Clearing out more doubts on requirements and showing up our UI sketches to the client to know whether they meet the client needs or not.
 
 #### Questions asked and answers provided:
