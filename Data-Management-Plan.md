@@ -9,7 +9,13 @@ We are working to store the data of a Student ,Instructor,Admin .The List of fie
 
 User name   
 Mail id  
-Password(Encrypted Format)  
+Password(Encrypted Format)   
+#### The information needed to be stored for login
+
+Mail id  
+Password
+ 
+
 
 
 
