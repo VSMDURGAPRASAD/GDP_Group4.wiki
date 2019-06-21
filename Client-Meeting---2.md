@@ -1,12 +1,12 @@
 ## Client Meeting - 2:
-**Date: 06/20/2019**
-
-**Time: 11:40 AM**
+**Date:** 06/20/2019  
+**Start Time:** 11:40 AM  
+**End Time:** 12:00 PM  
 
 **Attendees:** Mallikarjuna Bodepudi, Swathi Challagundla, Sneha Madhavaram, Vamshi Krishna Nuka, Sai Manikanta Durga Prasad Vinukonda, and Dr. Charles Hoot Jr.  
 
 **Agenda**  
-Project Meeting-2
+Project Meeting-2 : Clearing up of more doubts in a requirements  
 
 **Questions asked and answers provided:**
 #### Q1) Can admin make classes and codeword sets?  
