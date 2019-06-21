@@ -18,5 +18,7 @@ A) If the student acts as both student and instructor, when he/she click the log
 #### Q4) Instructor creates the course?  
 A) Yes, Instructor creates the course then student able to see that course.          
 #### Q5) How can an Admin register?           
-A) There is no option like request access for admin privileges like how an instructor requests. There is only one admin by default and even he has no privileges to assign some user as an admin.
+A) There is no option like request access for admin privileges like how an instructor requests. There is only one admin by default and even he has no privileges to assign some user as an admin.           
+#### Q6) Who needs to take care of inactive users(Students, Instructor)?
+A) There are many scenarios where we face this inactive user's, I had a friend whom I met after a break in spring classes and found that he transferred college after a few days of classes start and we also have few Instructors who transfer to other universities. These are the cases which come under the inactive user's. These need to be taken care of by admin and he/she has the complete privileges to avoid inactive user's. 
    
