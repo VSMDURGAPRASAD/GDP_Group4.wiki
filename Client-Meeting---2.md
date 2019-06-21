@@ -1,14 +1,13 @@
 ## Client Meeting - 2:
-### Date: 06/20/2019  
-### Start Time: 11:40 AM  
-### End Time: 12:00 PM  
+**Date:** 06/20/2019  
+**Start Time:** 11:40 AM  
+**End Time:** 12:40 PM   
+**Attendees:** Mallikarjuna Bodepudi, Swathi Challagundla, Sneha Madhavaram, Vamshi Krishna Nuka, Sai Manikanta Durga Prasad Vinukonda, and Dr. Charles Hoot Jr(client).  
 
-### Attendees: Mallikarjuna Bodepudi, Swathi Challagundla, Sneha Madhavaram, Vamshi Krishna Nuka, Sai Manikanta Durga Prasad Vinukonda, and Dr. Charles Hoot Jr(client).  
-
-### Agenda  
+**Agenda:** 
 Project Meeting-2: Clearing out more doubts on requirements and showing up our UI sketches to the client to know whether they meet the client needs or not.
 
-### Questions asked and answers provided:
+#### Questions asked and answers provided:
 #### Q1) Can admin make classes and codeword sets?  
 A) Admin role has to be separate from the teacher role, so admin should not make any classes, but he can make codeword sets.  
 #### Q2) Do we have to place the roles dropdown button in the login page? 
@@ -29,7 +28,11 @@ A) No, codewords don't have any expiration date kind of thing.
 A) They can view the initial and final survey links in the dashboard itself.
 Q10) Is there a person like super admin to delete other admins?
 A) No, there is only one admin by default and even he/she has no privileges to assign some other user as an admin.
-### Content of discussions:
+Q11) Can the instructor use the same codeword set to the other class?
+A) Yes, he/she can use the same codeword set to the other class.
+Q12) How can the instructor's get approved?
+A) Admin will get the notification that someone is requested for registering as an instructor, it will be in the hands of admin whether to approve or reject them. 
+#### Content of discussions:
 #### Client comments about sign up page:
 *  Try to get the pop-up rules while entering the email id and password and make it look as clean as possible.
 * No need to specify the roles dropdown button in the signup page, automatically it should register as a student.
@@ -39,4 +42,4 @@ A) No, there is only one admin by default and even he/she has no privileges to a
 #### Client comments about an admin home page:
 * NO need for an admin to add courses or remove courses.
 * Admin can be able to create codeword sets which can be globally visible.
-### Assigned tasks, action items, and due dates
+
