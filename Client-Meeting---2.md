@@ -22,7 +22,10 @@ A) There is no option for an admin to request for the privileges like the way an
 #### Q6) Who needs to take care of inactive users(Students, Instructor)?
 A) There are many scenarios where we face these inactive users, I had a friend whom I met after a break in spring classes and found that he transferred college after a few days of classes start and we also have few Instructors who transfer to other universities. These are the cases which come under the inactive user's. These need to be taken care of by admin and he/she has the complete privileges to avoid inactive user's.          
 #### Q7) What is the purpose of having view codeword button in the student page?         
-A) When the student clicks on view codeword button, it will send an acknowledgement to the instructor how much percentage of students have received the codeword. This button should disappear and their codeword should be displayed in that place when the student clicks it for the first time. 
+A) When the student clicks on view codeword button, it will send an acknowledgement to the instructor how much percentage of students have received the codeword. This button should disappear and their codeword should be displayed in that place when the student clicks it for the first time.
+Q8)  Does the codewords have an expiration date?
+A) No, codewords don't have any expiration date kind of thing.
+
 #### Client comments about sign up page:
 *  Try to get the pop-up rules while entering the email id and password and make it look as clean as possible.
 * No need to specify the roles dropdown button in the signup page, automatically it should register as a student.
