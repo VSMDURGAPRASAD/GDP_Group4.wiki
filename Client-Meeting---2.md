@@ -29,9 +29,9 @@ A) They can view the initial and final survey links in the dashboard itself.
 #### Q10) Is there a person like the super admin to delete other admins?    
 A) No, there is only one admin by default and even he/she has no privileges to assign some other user as an admin.   
 #### Q11) Can the instructor use the same codeword set to the other class?    
-A) Yes, he/she can use the same codeword set to the other class.    
+A) Yes, he/she can use the same codeword set to the other class though it is not necessary that they end up the same in both classes due to randomization.     
 #### Q12) How can the instructor's get approved?    
-A) Admin will get the notification that someone is requested for registering as an instructor, it will be in the hands of admin whether to approve or reject them.     
+A) Admin will get the notification that someone has requested to register as an instructor, it will be in the hands of admin whether to approve or reject them.     
 #### Content of discussions:
 #### Client comments about sign up page:
 *  Try to get the pop-up rules while entering the email id and password and make it look as clean as possible.
