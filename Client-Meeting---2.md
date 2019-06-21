@@ -41,5 +41,8 @@ A) Admin will get the notification that someone is requested for registering as 
 * Make an instructor specify the year and term while creating a course.
 #### Client comments about an admin home page:
 * No need for an admin to add courses or remove courses.
-* Admin can be able to create codeword sets which can be globally visible.
+* Admin can be able to create codeword sets which can be globally visible. 
+         
+**Assigned tasks, action items, and due dates**     
+Working on it 
 
