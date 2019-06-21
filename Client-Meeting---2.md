@@ -26,3 +26,7 @@ A) When the student clicks on view codeword button, it will send an acknowledgem
 #### Client comments about sign up page:
 *  Try to get the pop-up rules while entering the email id and password and make it look as clean as possible.
 * No need to specify the roles dropdown button in the signup page, automatically it should register as a student.
+#### Client comments about instructor home page:
+* Don't allow an instructor to know whether a particular student has received codeword or not, instead let him/her know the percentage of students who received the codeword.
+* Make an instructor specify the year and term while creating a course.
+
