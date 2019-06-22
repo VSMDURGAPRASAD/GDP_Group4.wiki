@@ -16,6 +16,9 @@ var codewords = new Schema({
      is_assigned: {type : Boolean, default : false}   
 });  
 
+### Sample document:
+
+
 var users = new Schema({  
 	email_id : {type : String, required: true},  
 	password : {type : String},  
@@ -23,9 +26,21 @@ var users = new Schema({
 	last_name : {type : String},      
 	acc_created : {type : Date},   
 	last seen : {type : Date},
-    role : {type : String}   
+        role : {type : String}   
 });    
- 
+
+### Sample document:
+[
+ {
+   email_id : sneharao0806@gmail.com
+   password : [encrypted, hidden],
+   first_name : 'Sneha',
+   last_name : 'Madhavaram',
+   acc_created : '2019-06-21T07:42:47',
+   last seen : '2019-06-21T08:56:59',
+   role : 'student'
+}
+] 
 
 var courses = new Schema({   
      course_name : {type : String, required : true},   
@@ -45,6 +60,15 @@ var coursestudent = new Schema({
      is_displayed : {type : Boolean, default : false}  
 });
 
+### Initial plans to secure your data, including access restriction**
+
+1. User information will be stored in database.
+2. The Codewords are encrypted by using.
+3. Email id and passwords will be encrypted by using hasing algorithms.
+
+4. When creating an account verification will be done thtough email before storing into database.
+
+5. The codewords will not seen by instructor and Admin.
 
 
   
@@ -67,15 +91,6 @@ var coursestudent = new Schema({
 
 8. In Student table the course names that students are registred will be stored.
 
-**Initial plans to secure your data, including access restriction**
-
-1. User information will be stored in database.
-2. The Codewords are encrypted by using.
-3. Email id and passwords will be encrypted by using hasing algorithms.
-
-4. When creating an account verification will be done thtough email before storing into database.
-
-5. The codewords will not seen by instructor and Admin.
 
 
 
