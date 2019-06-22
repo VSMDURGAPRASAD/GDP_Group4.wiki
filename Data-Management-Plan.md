@@ -76,6 +76,8 @@ type: String,
 
 4. When creating an account verification will be done thtough email before storing into database.
 
+5. The codewords will not seen by instructor and Admin.
+
 
 
 
