@@ -64,6 +64,9 @@ type: String,
 
 6. In Course table Surveylinks that are done by students will be stored.
 
+7. In Codeword table the Codeword that has been send by students will be stored.
+
+
 
 
 
