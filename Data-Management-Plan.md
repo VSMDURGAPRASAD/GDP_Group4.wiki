@@ -1,7 +1,7 @@
 ## Data Management Plan  
 ### Summary of the data we need to store:
 The data that is to be stored is related to the codewords, users, courses, and coursestudent. The list of the fields are as follows:  
-Codewords : codewordset, codeword, is_sent.   
+Codewords : codewordset_type, codeword, is_sent.   
 Users : email _id, password, fisrt_name, last_name, acc_created, last_seen, role.   
 Courses : course_name, start_date, end_date, initial_survey, final_survey, course_created_date, codewordset_type.    
 Coursestudent : email_id, course_name, codeword, is_displayed.
@@ -11,12 +11,19 @@ We are going to use MongoDB which is a non-relational database. The sample docum
 ### Schema:   
 
 var codewords = new Schema({   
-     codewordset : {type : String, required : true},    
+     codewordset_type : {type : String, required : true},    
      codeword : {type : String, required : true},    
      is_assigned: {type : Boolean, default : false}   
 });  
 
 ### Sample document:
+[
+ {
+   codewordset_type : 'Large',    
+   codeword : '[encrypted, hidden]',    
+   is_assigned: true 
+}
+]
 
 
 var users = new Schema({  
@@ -29,18 +36,18 @@ var users = new Schema({
         role : {type : String}   
 });    
 
-### Sample document:
-[
- {
-   email_id : sneharao0806@gmail.com
-   password : [encrypted, hidden],
-   first_name : 'Sneha',
-   last_name : 'Madhavaram',
-   acc_created : '2019-06-21T07:42:47',
-   last seen : '2019-06-21T08:56:59',
-   role : 'student'
-}
-] 
+### Sample document:    
+[    
+ {     
+   email_id : 'sneharao0806@gmail.com'    
+   password : '[encrypted, hidden]',     
+   first_name : 'Sneha',       
+   last_name : 'Madhavaram',     
+   acc_created : '2019-06-21T07:42:47',      
+   last seen : '2019-06-21T08:56:59',      
+   role : 'student'      
+}        
+]     
 
 var courses = new Schema({   
      course_name : {type : String, required : true},   
