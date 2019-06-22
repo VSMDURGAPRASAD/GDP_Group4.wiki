@@ -72,6 +72,7 @@ type: String,
 
 1. User information will be stored in database.
 2. The Codewords are encrypted by using
+3. Email id and passwords will be encrypted by using hasing algorithms.
 
 
 
