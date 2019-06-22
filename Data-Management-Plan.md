@@ -66,6 +66,9 @@ type: String,
 
 7. In Codeword table the Codeword that has been send by students will be stored.
 
+8. In Student table the course names that students are registred will be stored.
+
+
 
 
 
