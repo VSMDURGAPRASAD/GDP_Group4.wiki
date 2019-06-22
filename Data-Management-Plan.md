@@ -8,24 +8,25 @@ Coursestudent : email_id, course_name, codeword, is_displayed.
   
 ### Sample document to store in a non-relational database:
 We are going to use MongoDB which is a non-relational database. The sample document is as follows:   
-### Schema:   
-
+### Schema:  
+ 
+#### Codewords:
 var codewords = new Schema({   
      codewordset_type : {type : String, required : true},    
      codeword : {type : String, required : true},    
      is_assigned: {type : Boolean, default : false}   
 });  
 
-### Sample document:
-[
- {
-   codewordset_type : 'Large',    
-   codeword : '[encrypted, hidden]',    
-   is_assigned: true 
-}
-]
+#### Sample document:    
+[    
+ {     
+   codewordset_type : 'Large',          
+   codeword : '[encrypted, hidden]',         
+   is_assigned: true        
+}     
+]     
 
-
+#### Users:
 var users = new Schema({  
 	email_id : {type : String, required: true},  
 	password : {type : String},  
@@ -36,7 +37,7 @@ var users = new Schema({
         role : {type : String}   
 });    
 
-### Sample document:    
+#### Sample document:    
 [    
  {     
    email_id : 'sneharao0806@gmail.com'    
@@ -47,8 +48,9 @@ var users = new Schema({
    last seen : '2019-06-21T08:56:59',      
    role : 'student'      
 }        
-]     
-
+]  
+   
+#### Courses:
 var courses = new Schema({   
      course_name : {type : String, required : true},   
      start_date : {type : Date},    
@@ -58,6 +60,20 @@ var courses = new Schema({
      course_created_date : {type : Date, default : Date.now},     
      codewordset_type : {type : String}    
 });
+
+#### Sample document:     
+[     
+ {     
+   course_name : 'GDP',      
+   start_date : '2019-06-21T10:15:00',         
+   end_date : '2019-10-21T10:15:00',        
+   initial_survey : 'click here',        
+   final_survey : 'click here',        
+   course_created_date : 2019-06-19T11:15:15',          
+   codewordset_type : 'Large'     
+ }     
+]            
+
 
 
 var coursestudent = new Schema({     
