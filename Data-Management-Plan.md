@@ -96,25 +96,6 @@ var coursestudent = new Schema({
 
 * Users information will be stored in the database.
 * The codewords and passwords are encrypted by using the hashing algorithm.
-* As soon as a user creates an account, email authentication will be done before storing into database.
-* The codewords will not be seen by the instructor or an Admin.  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
-
-
-
+* As soon as a user creates an account, email authentication will be done before storing into database.         
+* The codewords assigned to a student can't be seen by the instructor or an Admin.     
+* The student can't see other students codewords.    
