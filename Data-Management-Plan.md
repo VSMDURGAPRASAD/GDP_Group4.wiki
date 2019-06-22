@@ -33,6 +33,11 @@ unique: true },
 type: Boolean,    
 required: true });    
 
+**Data Usage** 
+1. When instructor,Students register with email,password they are stored in Admin table.
+2. Students codewords are used for taking the Survey those codewords will Store in Student table.
+
+
 
  
 
