@@ -1,9 +1,9 @@
 ##### Data Management Plan  
 ##### Summary of the data needs to be stored:  
 We are working to store the data of a Student ,Instructor,Admin .The List of fields are following  
- **Student:**  Username,Password,Course name,Codeword.  
-**Instructor:** Username,Password,Course name ,codeword,Link  
-**Admin:** Username,Password,Course name,codeword,  
+ **Student:**  email_id,Password,Course_name,Code_word.  
+**Instructor:** email_id,Password,Course_name ,code_word,Surveylink  
+**Admin:** eamil_id,Password,Course_name,code_word,  
   
 #### The information needed to be stored for signup 
 
