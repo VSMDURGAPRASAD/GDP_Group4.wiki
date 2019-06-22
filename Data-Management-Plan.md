@@ -92,18 +92,12 @@ var coursestudent = new Schema({
 }     
 ]
 
-### Initial plans to secure your data, including access restriction**
+### Initial plans to secure your data:
 
-1. User information will be stored in database.
-2. The Codewords are encrypted by using.
-3. Email id and passwords will be encrypted by using hasing algorithms.
-
-4. When creating an account verification will be done thtough email before storing into database.
-
-5. The codewords will not seen by instructor and Admin.
-
-
-  
+* Users information will be stored in the database.
+* The codewords and passwords are encrypted by using the hashing algorithm.
+* As soon as a user creates an account, email authentication will be done before storing into database.
+* The codewords will not be seen by the instructor or an Admin.  
 
 **Data Usage** 
 
