@@ -41,7 +41,12 @@ type:String,
 unique: true },    
 **isAssigned :**{  
 type: Boolean,    
-required: true });  
+required: true });      
+var **codeword** = new Schema({  
+ **codewordset:**{  
+type: String,  
+ required: true},          
+});    
 
   
 
