@@ -17,6 +17,16 @@ Password
 We are using a No Sql to store the data .  
 Below is the sample schema  
 
+var **admin**= new Schema({  
+**email:** { 
+type:String,  
+required:true,  
+unique:true},    
+**password:** {   
+ type: String ,  
+ required: [true, 'Password cannot be left blank']},  
+});
+
 var **studentdetailcourse**  = new Schema({  
 **email_id:**{  
 type:String,    
@@ -31,7 +41,9 @@ type:String,
 unique: true },    
 **isAssigned :**{  
 type: Boolean,    
-required: true });    
+required: true });  
+
+  
 
 **Data Usage** 
 
