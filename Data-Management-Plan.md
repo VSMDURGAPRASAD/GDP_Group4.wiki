@@ -54,7 +54,11 @@ type: String,
 
 1. When instructor,Students register with email,password they are stored in Admin table.
 2. Students codewords are used for taking the Survey those codewords will Store in Student table.
-3. Instructor information are stored in instructor table.The courses that need to be add by instructor will be stored in Course table.
+3. Instructor information are stored in instructor table.The courses that need to be add/delete by instructor will be stored in Course table.
+
+4. The email and percentage of codewords that student have recieved these are stored in  instructor table.
+
+5. 
 
 
 
