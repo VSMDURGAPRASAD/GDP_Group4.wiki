@@ -71,8 +71,10 @@ type: String,
 **Initial plans to secure your data, including access restriction**
 
 1. User information will be stored in database.
-2. The Codewords are encrypted by using
+2. The Codewords are encrypted by using.
 3. Email id and passwords will be encrypted by using hasing algorithms.
+
+4. When creating an account verification will be done thtough email before storing into database.
 
 
 
