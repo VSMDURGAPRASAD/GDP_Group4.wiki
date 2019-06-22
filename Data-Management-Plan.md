@@ -68,6 +68,14 @@ type: String,
 
 8. In Student table the course names that students are registred will be stored.
 
+**Initial plans to secure your data, including access restriction**
+
+1. User information will be stored in database.
+
+
+
+
+
 
 
 
