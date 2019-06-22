@@ -62,7 +62,7 @@ type: String,
 
 5. The Codeword set that are generate by instructor will be store in Codeword table.
 
-6. 
+6. In Course table Surveylinks that are done by students will be stored.
 
 
 
