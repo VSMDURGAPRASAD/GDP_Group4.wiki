@@ -104,4 +104,3 @@ var coursestudent = new Schema({
 * The instructor can't see particularly a student has seen the codeword or not.
 * The instructor can't sneak peek into another instructor pages.
 * Admin can't see the courses created by the instructor.
-* 
