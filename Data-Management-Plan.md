@@ -99,23 +99,7 @@ var coursestudent = new Schema({
 * As soon as a user creates an account, email authentication will be done before storing into database.
 * The codewords will not be seen by the instructor or an Admin.  
 
-**Data Usage** 
 
-1. When instructor,Students register with email,password they are stored in Admin table.
-
-2. Students codewords are used for taking the Survey those codewords will Store in Student table.
-
-3. Instructor information are stored in instructor table.The courses that need to be add/delete by instructor will be stored in Course table.
-
-4. The email and percentage of codewords that student have recieved these are stored in  instructor table.
-
-5. The Codeword set that are generate by instructor will be store in Codeword table.
-
-6. In Course table Surveylinks that are done by students will be stored.
-
-7. In Codeword table the Codeword that has been send by students will be stored.
-
-8. In Student table the course names that students are registred will be stored.
 
 
 
