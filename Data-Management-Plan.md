@@ -6,48 +6,46 @@ Users : email _id, password, fisrt_name, last_name, acc_created, last_seen, role
 Courses : course_name, start_date, end_date, initial_survey, final_survey, course_created_date, codewordset_type.    
 Coursestudent : email_id, course_name, codeword, is_displayed.
   
-#### The information needed to be stored for signup 
+### Sample document to store in a non-relational database:
+We are going to use MongoDB which is a non-relational database. The sample document is as follows:   
+### Schema:   
 
-User name   
-Mail id  
-Password(Encrypted Format)   
-#### The information needed to be stored for login
+var codewords = new Schema({   
+     codewordset : {type : String, required : true},    
+     codeword : {type : String, required : true},    
+     is_assigned: {type : Boolean, default : false}   
+});  
 
-Mail id  
-Password  
-We are using a No Sql to store the data .  
-Below is the sample schema  
+var users = new Schema({  
+	email_id : {type : String, required: true},  
+	password : {type : String},  
+	first_name : {type : String},   
+	last_name : {type : String},      
+	acc_created : {type : Date},   
+	last seen : {type : Date},
+    role : {type : String}   
+});    
+ 
 
-var **admin**= new Schema({  
-**email:** { 
-type:String,  
-required:true,  
-unique:true},    
-**password:** {   
- type: String ,  
- required: [true, 'Password cannot be left blank']},  
+var courses = new Schema({   
+     course_name : {type : String, required : true},   
+     start_date : {type : Date},    
+     end_date : {type : Date},   
+     initial_survey : {type : String},   
+     final_survey : {type : String},   
+     course_created_date : {type : Date, default : Date.now},     
+     codewordset_type : {type : String}    
 });
 
-var **studentdetailcourse**  = new Schema({  
-**email_id:**{  
-type:String,    
-required:true,  
-unique:true},  
-**course_name:**{  
-type: String,  
-required:true,  
-unique:true},    
-**codeword :**{  
-type:String,    
-unique: true },    
-**isAssigned :**{  
-type: Boolean,    
-required: true });      
-var **codeword** = new Schema({  
- **codewordset:**{  
-type: String,  
- required: true},          
-});    
+
+var coursestudent = new Schema({     
+     email_id : {type : String, required : true, unique : true},  
+     course_name : {type : String, required: true},   
+     codeword : {type : String},   
+     is_displayed : {type : Boolean, default : false}  
+});
+
+
 
   
 
