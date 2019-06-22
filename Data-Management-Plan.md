@@ -71,6 +71,7 @@ type: String,
 **Initial plans to secure your data, including access restriction**
 
 1. User information will be stored in database.
+2. The Codewords are encrypted by using
 
 
 
