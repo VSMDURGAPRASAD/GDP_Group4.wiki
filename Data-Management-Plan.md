@@ -74,14 +74,23 @@ var courses = new Schema({
  }     
 ]            
 
-
-
+#### Coursestudent:
 var coursestudent = new Schema({     
      email_id : {type : String, required : true, unique : true},  
      course_name : {type : String, required: true},   
      codeword : {type : String},   
      is_displayed : {type : Boolean, default : false}  
 });
+
+#### Sample document:     
+[     
+{          
+  email_id : 'sneharao0806@gmail.com',            
+  course_name : 'GDP',                 
+  codeword : [encrypted, hidden],                 
+  is_displayed : true                 
+}     
+]
 
 ### Initial plans to secure your data, including access restriction**
 
