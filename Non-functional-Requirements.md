@@ -6,6 +6,9 @@ Non-functional requirements give information regarding the quality of the system
 2. In the sing up page, the password policy must be clearly shown to the user.
 
 
-### Availablity  
+### Availability  
 1. The application should allow only approved users to access the  data   
-2. The system should constantly run the tasks each time without fail   
+2. The system should constantly run the tasks each time without fail     
+
+### Accuracy
+1. The  Data need to be kept, retrieved or changed correctly with least errors.    
