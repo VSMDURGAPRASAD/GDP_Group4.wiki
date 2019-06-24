@@ -6,7 +6,7 @@
 - [Problem Statement (Draft 1)](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Problem-Statement)  
 #### **Design** ###  
 - [Use Cases](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Use-Cases)
-- [Functional Requirements List](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Functional-Requirements-List)
+- [Functional Requirements List](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Functional-Requirements-List(Iteration-2))
 - [UI Sketches](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/UI-Sketches)  
 - [Data Management Plan](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Data-Management-Plan)
 - [Non-functional Requirments](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Non-functional-Requirements)
