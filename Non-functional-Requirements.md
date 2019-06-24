@@ -2,7 +2,7 @@
 Non-functional requirements give information regarding the quality of the system but don't have any information regarding the functioning of the system.
 
 ### Security
-1. The password should not be visible by anyone at any time.  
+1. The password should be visible to the user when the user required to see the password.  
 2. In the signup page, the password policy(minimum 5 characters) must be clearly shown to the user.
 3. The system shall store passwords in a database in an encrypted format.  
 4. Admin and instructor can't see or edit the codeword assigned to the student.
