@@ -2,8 +2,8 @@
 Non-functional requirements give information regarding the quality of the system but don't have any information regarding the functioning of the system.
 
 ### Security
-1. The password should not visible at any time.  
-2. In the sing up page, the password policy must be clearly shown to the user.
+1. The password should not be visible by anyone at any time.  
+2. In the signup page, the password policy(minimum 5 characters) must be clearly shown to the user.
 3. The system shall store passwords in a database in an encrypted format.  
 4. Admin and instructor can't see or edit the codeword assigned to the student.
 
@@ -18,5 +18,9 @@ Non-functional requirements give information regarding the quality of the system
 ### Backup and Recovery  
 1. The system SHALL have a  data backup.  
 
-### Mobility 
- 1. The application should work on both handheld devices and large screen devices.
+### Compatibility 
+1. The application should work on both handheld devices and large screen devices.
+2. The application should work on various platforms like Android or OS and should work on various sizes of screens.
+
+
+
