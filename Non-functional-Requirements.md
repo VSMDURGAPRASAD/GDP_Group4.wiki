@@ -11,4 +11,7 @@ Non-functional requirements give information regarding the quality of the system
 2. The system should constantly run the tasks each time without fail     
 
 ### Accuracy
-1. The  Data need to be kept, retrieved or changed correctly with least errors.    
+1. The  Data need to be kept, retrieved or changed correctly with least errors.     
+
+### Backup and Recovery  
+1. The system SHALL have a  data backup.  
