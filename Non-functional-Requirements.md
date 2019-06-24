@@ -24,6 +24,7 @@ Non-functional requirements give information regarding the quality of the system
 ### Data integrity
 1. The system should not allow viewing other users dashboard.
 2. The system shouldn't allow anyone to edit codewords.
+3. The system should do validation before giving access to the users.
 
 
 
