@@ -29,12 +29,12 @@ A  functional requirement defines a function of a system or its component. Funct
 |**4.**   |**Instructor functional requirements**   
 |  4.1    | The system SHALL allow the instructor to add a course in the dashboard|       10             |   3  
 |  4.2    | The system SHALL allow the instructor to delete a course in the dashboard|  10                | 3
-|  4.3    | The system SHALL NOT allow the instructor to view Code words of the Students
+|  4.3    | The system SHALL NOT allow the instructor to view code words of the Students
 |  4.4    | The system SHALL allow the instructor to view the email Id of students, Who has registered in that course.
-|  4.5    | The system SHALL allow the instructor to add the Students.
-|  4.6    | The system SHALL allow the instructor to delete the Students.
-|  4.7    | The system SHALL allow the instructor to Create a Code Word Set.       |                 |                   |
-|  4.8    | The system SHALL allow the instructor to Logout upon Instructor Request.|                |                   |
+|  4.5    | The system SHALL allow the instructor to add the students.
+|  4.6    | The system SHALL allow the instructor to delete the students.
+|  4.7    | The system SHALL allow the instructor to create a code Word set.       |                 |                   |
+|  4.8    | The system SHALL allow the instructor to Logout upon instructor Request.|                |                   |
 |  4.9    | The system SHALL allow the course duration default to four months from the current date. |                   |    
 | 4.10     | The system SHALL allow instructor to view the courses|   | 
 | 4.11     | The system SHALL allow to view the percentage of students who have received codewords.|    |
