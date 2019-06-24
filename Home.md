@@ -8,7 +8,8 @@
 - [Use Cases](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Use-Cases)
 - [Functional Requirements List](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Functional-Requirements-List)
 - [UI Sketches](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/UI-Sketches)  
-- [Data Management Plan](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Data-Management-Plan)  
+- [Data Management Plan](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Data-Management-Plan)
+- [Non-functional Requirments](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Non-functional-Requirements)
 #### **Meeting Minutes** ####  
 - [Client Meeting-1](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Client-Meeting---1)  
 - [Client Meeting-2](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Client-Meeting---2)    
