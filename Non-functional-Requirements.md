@@ -6,11 +6,10 @@ Non-functional requirements give information regarding the quality of the system
 2. In the signup page, the password policy(minimum 5 characters) must be clearly shown to the user.
 3. The system shall store passwords in a database in an encrypted format.  
 4. Admin and instructor can't see or edit the codeword assigned to the student.
-
+5. The application should allow only approved users to access the  data   
 
 ### Availability  
-1. The application should allow only approved users to access the  data   
-2. The system should constantly run the tasks each time without fail     
+ 1. The system should constantly run the tasks each time without fail     
 
 ### Accuracy
 1. The  Data need to be kept, retrieved or changed correctly with least errors.     
