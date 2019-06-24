@@ -4,6 +4,7 @@ Non-functional requirements give information regarding the quality of the system
 ### Security
 1. The password should not visible at any time.  
 2. In the sing up page, the password policy must be clearly shown to the user.
+3. The system shall store passwords in a database in an encrypted format.
 
 
 ### Availability  
