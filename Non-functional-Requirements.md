@@ -2,4 +2,9 @@
 Non-functional requirements give information regarding the quality of the system but don't have any information regarding the functioning of the system.
 
 ### Security
-1. The password should not visible at any time.
+1. The password should not visible at any time.  
+
+
+### Availablity  
+1. The application should allow only approved users to access the  data   
+2. The system should constantly run the tasks each time without fail   
