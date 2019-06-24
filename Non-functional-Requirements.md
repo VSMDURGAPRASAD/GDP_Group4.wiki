@@ -19,4 +19,8 @@ Non-functional requirements give information regarding the quality of the system
 1. The system SHALL have a  data backup.  
 
 ### Mobility 
- 1. The application should work on both handheld devices and large screen devices.
+1. The application should work on both handheld devices and large screen devices.
+2. The application should work on various platforms like Android or OS and should work on various sizes of screens.
+
+
+
