@@ -32,7 +32,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 ### Use Case - 4
 
-**Title(Goal):** Providing privileges to an instructor   
+**Title(Goal):** Instructor tasks   
 **Primary Actor:** Instructor  
 **Scope:** System  
 **Level:** User Goals   
