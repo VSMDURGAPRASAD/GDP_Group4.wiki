@@ -25,20 +25,21 @@ A  functional requirement defines a function of a system or its component. Funct
 |  3.1   |The system SHALL NOT allow admin to sign up.                   |        |                   |  
 |  3.2   |The system SHALL allow admin to add/delete the codeword set. |      |                     |                   |  
 |  3.3   |The system SHALL NOT allow admin to accept the users who fail to verify their email. |     |         |    |   
-|  3.4   |The system SHALL  allow admin to give instructor privileges to those requested for access.|       |      |  |   
+|  3.4   |The system SHALL allow admin to give instructor privileges to those requested for access.|       |      |  |   
 |  3.6   |The system SHALL allow the admin to delete inactive users.    |        |        |        |   
 |  3.7   |The system SHALL NOT allow admin to create classes.|        |        |
 |  3.8   |The system SHALL allow admin to see the code word sets.|        |        |
-|  3.9   |The system SHALL allow the admin logout successfully.           |         |       |        |     
+|  3.9   |The system SHALL allow the admin to log out successfully.           |         |       |        |     
 |**4.**   |**Instructor functional requirements**   
 |  4.1    | The system SHALL allow the instructor to add a course in the dashboard.|       10             |   3  
 |  4.2    | The system SHALL allow the instructor to delete a course in the dashboard.|  10                | 3
 |  4.3    | The system SHALL NOT allow the instructor to view code words of the Students.
-|  4.4    | The system SHALL allow the instructor to view the email Id of students, Who has registered in that course.
+|  4.4    | The system SHOULD check whether the code word is the minimum of 5 characters.
 |  4.5    | The system SHALL allow the instructor to add the students.
 |  4.6    | The system SHALL allow the instructor to delete the students.
 |  4.7    | The system SHALL allow the instructor to create a code Word set.       |                 |                   |
-|  4.8    | The system SHALL allow the course duration default to four months from the current date. |                   |    
+|  4.8    | The system SHALL allow the course duration default to four months from the current date. |                   |
+|  4.9    | The system SHALL allow the instructor to give the course name while course creation.     |                   |   
 | 4.9    | The system SHALL allow the instructor to view the courses.|   | 
 | 4.10    | The system SHALL allow viewing the percentage of students who have received codewords.|    |
 | 4.11    | The system SHALL allow viewing enrolled students.|    |
