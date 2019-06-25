@@ -44,15 +44,16 @@ A  functional requirement defines a function of a system or its component. Funct
 |  4.11   | The system SHALL allow viewing the percentage of students who have received codewords.|    |
 |  4.12   | The system SHALL allow viewing enrolled students.|    |
 |  4.13   | The system SHALL allow the instructor to give a list of students through CSV file.
-|  4.14   | The system SHALL allow the instructor to Logout upon instructor Request.|                |                   |
+|  4.14   | The system SHALL allow the instructor to provide initial and final survey links for the course.
+|  4.15   | The system SHALL allow the instructor to Logout upon instructor Request.|                |                   |
 |**5.**   |**Student functional requirements**                                |                      |                    
 |  5.1    |The system SHALL give feedback to the user about successful registration.|                |                   |
 |  5.2    |The system SHALL show the students a list of enrolled courses. |                   |                  |
 |  5.3    |The system SHALL allow the student to check previously enrolled course and their corresponding code word.     |
-|  5.4    |The system SHALL allow the Student to get a codeword from the student dashboard.|                     |              |
-|  5.5    |The system SHALL send feedback to the instructor when get the codeword button is pressed.  |                     |                   |   
+|  5.4    |The system SHALL allow the Student to get a codeword from the student dashboard.|             |              |
+|  5.5    |The system SHALL send feedback to the instructor when they click on 'get the codeword' button  |             |   
 |  5.6    |The system SHALL allow a user to apply for instructor privileges.|                     |                   |      
-|  5.7    |The system SHALL allow the Student to take the corresponding surveys when available.|                     |                   |   
+|  5.7    |The system SHALL allow the Student to take the corresponding surveys when available.|     |                   |   
 |  5.8    |The system SHALL allow the Student to log out.  |                     |                   |   
 |**6.**   |**Code word functional requirements**                              |                     |                   |
 |  6.1    |The system SHALL NOT allow the codewords which are similar to each other.|                |                   |
