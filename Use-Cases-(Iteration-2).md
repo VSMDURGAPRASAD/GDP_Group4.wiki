@@ -38,7 +38,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Level:** User Goals   
 **Story:** The instructor is provided the usernames of the students who have registered in their course. The instructor can create a class for registered students. By having these usernames, an instructor can perform CRUD operations on students or classes.
 
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Privilege%20to%20instructor.PNG)  
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Instructortasks.png)  
 
 ### Use Case - 5   
 
