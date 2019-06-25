@@ -26,5 +26,8 @@ Non-functional requirements give information regarding the quality of the system
 2. The system shouldn't allow anyone to edit codewords.
 3. The system should do validation before giving access to the users.
 
+### Performance
+1. The application usage should be easy for all users.
+
 
 
