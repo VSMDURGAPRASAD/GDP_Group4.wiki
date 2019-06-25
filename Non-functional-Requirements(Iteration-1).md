@@ -15,10 +15,13 @@ Non-functional requirements give information regarding the quality of the system
 ### Accuracy
 1. The  Data need to be kept, retrieved or changed correctly with least errors. 
 2. The administrator should check for any mistakes in the provided email id's
-### Backup and Recovery  
-1. The system SHALL have a  data backup. 
+### Backup and Recovery 
+ 
+1. The system SHALL have a  data backup.
 2. The system should store the whole data somewhere which works as a backup all the time. 
 3. Backups should be done every day at 7 AM.
+4. In the case of failure, the system should restore to the most recent backup which should take few seconds.
+
 ### Compatibility 
 1. The application should work on both handheld devices and large screen devices.
 2. The application should work on various platforms like Android or OS and should work on various sizes of screens.
