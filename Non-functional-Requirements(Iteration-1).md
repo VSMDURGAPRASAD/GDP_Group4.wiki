@@ -46,13 +46,3 @@ Non-functional requirements give information regarding the quality of the system
 ### Privacy
 1. The code generated to the student can only be seen by the student.
 
-### Mobility  
-1. The application should work on any device like desktop, mobile or Tab.  
-2. Regardless of some working conditions, such as slow internet speed, different screen sizes the application should work correctly.  
-
-
-
-
-
-
-
