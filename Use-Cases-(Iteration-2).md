@@ -63,7 +63,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 ### Use Case - 7  
 
 **Title(Goal):** This use case shows the outline of how an Admin can remove the invalid accounts in a system.       
-**Primary Actor:** Admin        
+**Primary Actor:** Admin
 **Scope:** System            
 **Level:** Primary
 
