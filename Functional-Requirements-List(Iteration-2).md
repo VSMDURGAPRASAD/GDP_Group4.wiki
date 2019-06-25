@@ -23,12 +23,12 @@ A  functional requirement defines a function of a system or its component. Funct
 | 2.9    |The system SHALL show the password only when the user requested to see the password|     |           |
 |**3.**   |**Admin functional requirements**                                  |                      |                   |  
 |  3.1    |The system SHALL allow admin to log in the system successfully                   |        |                   |  
-|  3.2    |The system SHALL allow admin to add /delete the Students  |         |                   |  
-|  3.3    |The system SHALL allow admin to add/delete the Instructors |        |                    |                    |  
-|  3.4    |The system SHALL allow admin to add/delete the codeword set |      |                     |                   |  
-|  3.5    |The system SHALL NOT allow admin to accept the users who fail to verify their email |     |         |    |   
-| 3.6     | The system SHALL allow  admin to remove old courses         |        |                    |      |  
-|  3.7    |The system SHALL  allow admin to give instructor privileges to those requested for access.|           |      |     |        
+|  3.2   |The system SHALL allow admin to add/delete the codeword set |      |                     |                   |  
+|  3.3   |The system SHALL NOT allow admin to accept the users who fail to verify their email |     |         |    |   
+| 3.4    | The system SHALL allow  admin to remove old courses         |        |                    |      |  
+|  3.5   |The system SHALL  allow admin to give instructor privileges to those requested for access.|       |      |  |   
+|  3.6   |The system SHALL allow the  admin to delete inactive users.    |        |        |        |   
+|  3.7   |The system SHALL allow the admin logout successfully           |         |       |        |     
 |**4.**   |**Instructor functional requirements**   
 |  4.1    | The system SHALL allow the instructor to add a course in the dashboard|       10             |   3  
 |  4.2    | The system SHALL allow the instructor to delete a course in the dashboard|  10                | 3
