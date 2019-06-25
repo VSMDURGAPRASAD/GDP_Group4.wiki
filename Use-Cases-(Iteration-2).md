@@ -23,12 +23,13 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 ### Use Case - 3  
 
-**Title:** Login(This use case shows the outline of how a user can login into the System)      
+**Title:** Login(This use case shows the outline of how a user can log in into the System)      
 **Primary Actor:** Admin,Instructor,Student.
 **Scope:** System  
-**Story:** Every user enters the login credentials.After entering Login credentials, validation is done for the credentials entered.If the validation succeeds, then the user allowed to enter the home page.If the validation fails, then the user allowed to enter the credentials again.If the user forgot the password, there a forgot password option then the user can set a new password.
+**Story:** Every user enters the login credentials. After entering Login credentials, validation is done for the credentials entered. If the validation succeeds, then the user allowed to enter the home page. If the validation fails, then the user allowed to enter the credentials again. If the user forgot the password, there a forgot password option then the user can set a new password.
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Log%20in%20use%20case.png)
 
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/login.JPG)
+
 
 ### Use Case - 4
 
