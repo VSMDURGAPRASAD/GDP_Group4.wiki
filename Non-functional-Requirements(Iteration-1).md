@@ -1,4 +1,5 @@
 `## Non-Functional Requirements  
+
 Non-functional requirements give information regarding the quality of the system but don't have any information regarding the functioning of the system.
 
 ### Security
@@ -12,14 +13,11 @@ Non-functional requirements give information regarding the quality of the system
  1. The system should constantly run the tasks each time without fail     
 
 ### Accuracy
-
 1. The  Data need to be kept, retrieved or changed correctly with least errors. 
-2. The administrator should check for any mistakes in the provided email id's.
-    
-
+2. The administrator should check for any mistakes in the provided email id's
 ### Backup and Recovery  
-1. The system SHALL have a  data backup.  
-
+1. The system SHALL have a  data backup. 
+2. The system should store the whole data somewhere which works as a backup all the time. 
 ### Compatibility 
 1. The application should work on both handheld devices and large screen devices.
 2. The application should work on various platforms like Android or OS and should work on various sizes of screens.
