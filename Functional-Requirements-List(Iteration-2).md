@@ -38,12 +38,12 @@ A  functional requirement defines a function of a system or its component. Funct
 |  4.5    | The system SHALL allow the instructor to add the students.
 |  4.6    | The system SHALL allow the instructor to delete the students.
 |  4.7    | The system SHALL allow the instructor to create a code Word set.       |                 |                   |
-|  4.8    | The system SHALL allow the instructor to Logout upon instructor Request.|                |                   |
-|  4.9    | The system SHALL allow the course duration default to four months from the current date. |                   |    
-| 4.10    | The system SHALL allow the instructor to view the courses.|   | 
-| 4.11    | The system SHALL allow viewing the percentage of students who have received codewords.|    |
-| 4.12    | The system SHALL allow viewing enrolled students.|    |
-| 4.13    | The system SHALL allow the instructor to delete sections in course.|                    |                  | 
+|  4.8    | The system SHALL allow the course duration default to four months from the current date. |                   |    
+| 4.9    | The system SHALL allow the instructor to view the courses.|   | 
+| 4.10    | The system SHALL allow viewing the percentage of students who have received codewords.|    |
+| 4.11    | The system SHALL allow viewing enrolled students.|    |
+| 4.12    | The system SHALL allow the instructor to delete sections in course.|                    |                  | 
+| 4.13    | The system SHALL allow the instructor to Logout upon instructor Request.|                |                   |
 |**5.**   |**Student functional requirements**                                |                      |                    
 |  5.1    |The system SHALL give feedback to the user about successful registration.|                |                   |
 |  5.2    |The system SHALL show the students a list of enrolled courses. |                   |                  |
