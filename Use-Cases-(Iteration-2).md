@@ -136,6 +136,12 @@ By selecting a particular course tab, you can find student tab in which you can 
 **Story**: Instructor must sign up to access this functionality. An instructor must fill an enter an Email Id, password and confirm password fields. Verification of the entered details will be done by an admin and if it is a success, then the account will be created successfully. If it is a failure, then the instructor will be redirected to enter an Email Id field and the process continues.
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Instructorsignup.PNG)
+ ### Use Case -15  
+**Title(Goal):** Instructor Privileges         
+**Primary Actor:** Admin, Instructor         
+**Level:** User Goal      
+**Scope:** Organisation  
+**Story:**    Admin will give their Instructor permission.   
 
 
 
