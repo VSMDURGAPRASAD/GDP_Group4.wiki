@@ -11,7 +11,8 @@ Non-functional requirements give information regarding the quality of the system
 
 ### Availability  
 1. The system should constantly run the tasks each time without fail.
-2. In the application, common tasks should not be hidden but easily available.     
+2. In the application, common tasks should not be hidden but easily available.  
+3. The code word should be available to the student once when they click 'view code word' button.   
 
 ### Accuracy
 1. The  Data need to be kept, retrieved or changed correctly with least errors. 
