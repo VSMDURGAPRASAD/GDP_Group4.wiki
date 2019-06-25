@@ -3,12 +3,12 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 ### Use Case - 1  
 
-**Title(Goal)**: Signup(User must Register with credentials to login into the system)    
+**Title(Goal)**: Student signup    
 **Primary Actors**: Students   
 **Scope**: System    
 **Level**: User Goals
 
-**Story**: User must sign up to access this functionality. User must enter a username which is an email address and if it is a valid email address, then it stores to a database. If it is not a valid email address, then a warning message will be displayed as” Enter a valid email address. After entering a valid email address, the next step is that the user must enter a password and if it satisfies the rules, then it stores in a database. If the password is not valid then it will display a warning message as” Enter a valid password”. Confirmation of the password should be done. If you enter both passwords as same then it will create a password. If the login is successful, then it will direct to next page.
+**Story**: Student must sign up to access this functionality. A student must fill a username which is an email address, password and confirm password fields. Validation will be done and if it is a success, then the account will be created successfully. If it is a failure, then the student will be redirected to enter the username field and the process continues.
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/studentsignup.PNG)
 
