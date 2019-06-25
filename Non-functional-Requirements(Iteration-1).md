@@ -19,10 +19,9 @@ Non-functional requirements give information regarding the quality of the system
 2. The administrator should check for any mistakes in the provided email id's.
 
 ### Backup and Recovery          
-1. The system shall have a  data backup.
-2. The system should store the whole data somewhere which works as a backup all the time. 
-3. Backups should be done every day at 7 AM.
-4. In the case of failure, the system should restore to the most recent backup which should take a few seconds.
+1. The system should store the whole data somewhere which works as a backup all the time. 
+2. Backups should be done every day at 7 AM.
+3. In the case of failure, the system should restore to the most recent backup which should take a few seconds.
 
 ### Compatibility 
 1. The application should work on both handheld devices and large screen devices.
