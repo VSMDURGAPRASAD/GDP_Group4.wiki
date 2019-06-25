@@ -14,12 +14,12 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 ### Use Case - 2 
 
-**Title(Goal):**   This use case shows how an admin can add or delete or edit the codewords.      
+**Title(Goal):**   This use case shows how an admin can add or delete  the codewords.      
 **Primary Actor:** Admin   
 **Level:** Admin   
 **Scope:** System  
-**Story:** Administrator of the site can make the codeword and erase the codeword and edit the codeword.  
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/AddorDelete.JPG)  
+**Story:** Administrator of the site can add the  codeword and delete the codeword.  
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/2usecase.JPG)  
 
 ### Use Case - 3  
 
