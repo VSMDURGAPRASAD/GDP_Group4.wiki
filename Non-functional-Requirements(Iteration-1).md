@@ -37,6 +37,9 @@ Non-functional requirements give information regarding the quality of the system
 3. The system SHALL allow multiple users to do signup or login at the same time without affecting the performance.
 
 ### Efficiency
+1. The functionalities of the website should work properly or in the same way for any platform like windows or linux.
+
+
 
 
 
