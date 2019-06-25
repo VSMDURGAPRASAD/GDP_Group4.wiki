@@ -142,6 +142,7 @@ By selecting a particular course tab, you can find student tab in which you can 
 **Level:** User Goal      
 **Scope:** Organisation  
 **Story:**    Admin will give their Instructor permission.   
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/15%20Usecase.JPG)    
 
 
 
