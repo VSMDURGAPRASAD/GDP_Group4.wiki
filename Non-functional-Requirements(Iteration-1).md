@@ -41,7 +41,7 @@ Non-functional requirements give information regarding the quality of the system
 2. Required functions should be performed as expected under stated conditions.
 
 ### Privacy
-
+1. The code generated to the student can only be seen by the student.
 
 
 
