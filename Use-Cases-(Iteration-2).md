@@ -110,7 +110,7 @@ By selecting a particular course tab, you can find student tab in which you can 
 **Level:** User Goal    
 **Story:** Forgot password option will be available in the login page. When a user clicks on forgot password button, they will be asked to enter their username which is an email id. Then a link will be sent to the user email account to enter a new password. The user will now be able to log in with the email id and the new password.
 
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/forgotpassword.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/forgotpassword.png)
 
 ### Use Case -12
 
