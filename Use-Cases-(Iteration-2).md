@@ -8,9 +8,10 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Scope**: System    
 **Level**: User Goals
 
-**Story**: Student must sign up to access this functionality. A student must fill a username which is an email address, password and confirm password fields. Validation will be done and if it is a success, then the account will be created successfully. If it is a failure, then the student will be redirected to enter the username field and the process continues.
+**Story**: Student must sign up to access this functionality. A student must fill an enter an Email Id, password and confirm password fields. Validation will be done and if it is a success, then the account will be created successfully. If it is a failure, then the student will be redirected to enter the username field and the process continues.
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/studentsignup.PNG)
+
 
 ### Use Case - 2 
 
@@ -132,4 +133,15 @@ By selecting a particular course tab, you can find student tab in which you can 
 **Story:** Maintaining a database is must and it help's in persisting the data and it is equally important to maintain another database as a duplicate of the original to ensure the data is safe even when there is a serious data loss.
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/database.png)
+
+### Use Case - 14 
+
+**Title(Goal)**: Instructor signup    
+**Primary Actors**: Instructors   
+**Scope**: System    
+**Level**: User Goals
+
+**Story**: Instructor must sign up to access this functionality. An instructor must fill an enter an Email Id, password and confirm password fields. Verification of the entered details will be done by an admin and if it is a success, then the account will be created successfully. If it is a failure, then the instructor will be redirected to enter an Email Id field and the process continues.
+
+
 
