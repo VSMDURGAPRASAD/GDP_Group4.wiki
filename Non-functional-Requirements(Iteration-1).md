@@ -28,6 +28,7 @@ Non-functional requirements give information regarding the quality of the system
 
 ### Performance
 1. The application usage should be easy for all users.
+2. The system should have a quick processing time even for one request or for multiple requests.
 
 
 
