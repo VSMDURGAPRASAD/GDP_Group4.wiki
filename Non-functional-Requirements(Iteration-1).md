@@ -25,6 +25,7 @@ Non-functional requirements give information regarding the quality of the system
 ### Compatibility 
 1. The application should work on both handheld devices and large screen devices.
 2. The application should work on various platforms like Android or OS and should work on various sizes of screens.
+3. The application shall be readable and clear on iPhone 7s.
 
 ### Data integrity
 1. The system should not allow viewing other users dashboard.
