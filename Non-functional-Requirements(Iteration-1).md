@@ -1,4 +1,4 @@
-## Non-Functional Requirements  
+`## Non-Functional Requirements  
 Non-functional requirements give information regarding the quality of the system but don't have any information regarding the functioning of the system.
 
 ### Security
@@ -12,7 +12,10 @@ Non-functional requirements give information regarding the quality of the system
  1. The system should constantly run the tasks each time without fail     
 
 ### Accuracy
-1. The  Data need to be kept, retrieved or changed correctly with least errors.     
+
+1. The  Data need to be kept, retrieved or changed correctly with least errors. 
+2. The administrator should check for any mistakes in the provided email id's.
+    
 
 ### Backup and Recovery  
 1. The system SHALL have a  data backup.  
