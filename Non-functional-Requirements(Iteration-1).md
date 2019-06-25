@@ -18,7 +18,7 @@ Non-functional requirements give information regarding the quality of the system
 2. The administrator should check for any mistakes in the provided email id's.
 
 ### Backup and Recovery          
-1. The system SHALL have a  data backup.
+1. The system shall have a  data backup.
 2. The system should store the whole data somewhere which works as a backup all the time. 
 3. Backups should be done every day at 7 AM.
 4. In the case of failure, the system should restore to the most recent backup which should take a few seconds.
@@ -37,7 +37,7 @@ Non-functional requirements give information regarding the quality of the system
 ### Performance
 1. The application usage should be easy for all users.
 2. The system should have a quick processing time even for one request or for multiple requests.
-3. The system SHALL allow multiple users to do signup or login at the same time without affecting the performance.
+3. The system shall allow multiple users to do signup or login at the same time without affecting the performance.
 
 ### Efficiency
 1. The functionalities of the website should work properly or in the same way for any platform like Windows or Linux.
