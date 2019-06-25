@@ -24,8 +24,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 ### Use Case - 3  
 
 **Title:** Login(This use case shows the outline of how a user can login into the System)      
-**Primary Actor:** Admin,Instructor,Student 
-
+**Primary Actor:** Admin,Instructor,Student.
 **Scope:** System  
 **Story:** Every user enters the login credentials.After entering Login credentials, validation is done for the credentials entered.If the validation succeeds, then the user allowed to enter the home page.If the validation fails, then the user allowed to enter the credentials again.If the user forgot the password, there a forgot password option then the user can set a new password.
 
@@ -68,7 +67,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Scope:** System            
 **Level:** Primary    
 **Story:** Admin will remove the invalid and inactive accounts from a database. So that only active accounts are available in the system.  
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/InavalidAccounts.jpeg) 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Invalidaccounts.png) 
 
 ### Use Case - 8
 
