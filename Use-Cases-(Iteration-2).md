@@ -65,7 +65,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Title(Goal):** This use case shows the outline of how an Admin can remove the invalid accounts in a system.       
 **Primary Actor:** Admin        
 **Scope:** System            
-**Level:** Primary    
+**Level:** Primary
 **Story:** Admin will remove the invalid and inactive accounts from a database. So that only active accounts are available in the system.  
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Invalidaccounts.png) 
 
