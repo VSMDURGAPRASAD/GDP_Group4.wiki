@@ -40,6 +40,8 @@ Non-functional requirements give information regarding the quality of the system
 1. The functionalities of the website should work properly or in the same way for any platform like windows or linux.
 2. Required functions should be performed as expected under stated conditions.
 
+### Privacy
+
 
 
 
