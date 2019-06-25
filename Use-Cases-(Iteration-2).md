@@ -69,7 +69,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 **Story:** Admin will remove the invalid and inactive accounts from a database. So that only active accounts are available in the system.  
 
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Invalidaccounts.png) 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/inactive.JPG) 
 
 ### Use Case - 8
 
