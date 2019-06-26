@@ -139,3 +139,14 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 
 
+
+### Use Case - 17  
+**Title(Goal):** Delete instructor        
+**Primary Actor:** Admin         
+**Level:** User Goal      
+**Scope:** System  
+**Story:** Admin has to log in with his/her credentials. After authentication, the home page will be displayed. By clicking on the 'Delete instructor' button, admin can find the list of instructors. From that list, by clicking on the 'Delete' button beside the Email Id, the admin can delete instructor. 
+
+
+
+
