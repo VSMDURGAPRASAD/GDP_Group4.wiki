@@ -156,7 +156,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Student or Instructor or Admin      
 **Scope:** System          
 **Level:** Primary    
-**Story:** Every user who had logged in should log out when they complete their work. When the user clicks on the logout button, if the logout is successfully done then they should get a message that "You are logged out successfully" and then return to the login page.
+**Story:** Every user who had logged in should log out when they complete their work. When the user clicks on the logout button, if the logout is successfully done then they should get a message that "You are logged out successfully" and then return to the login page(FR 3.5,4.11,5.8).
    
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/logout.PNG)   
 
