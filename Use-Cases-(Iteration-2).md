@@ -105,7 +105,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Scope:** System  
 **Story:** Admin has to log in with his/her credentials. After authentication, the home page will be displayed. By clicking on the 'Add instructor' button, admin can find the list of requests that are sent by the users during signup. From that list, by clicking on the 'Add' button beside the Email Id, the admin can add instructor. 
 
-
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Add%20instructor.jpeg)
 
 
 ### Use Case - 13  
