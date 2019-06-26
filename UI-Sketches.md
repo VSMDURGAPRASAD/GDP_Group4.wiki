@@ -32,5 +32,8 @@ Mobile Screen Shots:
 
 Web Page Screenshots:
 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Screenshot%20(62).png)
+
+
 Web Page Link: 
 https://www.fluidui.com/editor/live/project/p_rxGuJOIuLnndLuJ1MP9ihFAKe5V82mtN
