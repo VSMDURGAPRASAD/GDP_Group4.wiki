@@ -34,6 +34,7 @@ Web Page Screenshots:
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Screenshot%20(62).png)
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Screenshot%20(63).png)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Screenshot%20(64).png)
 
 
 Web Page Link: 
