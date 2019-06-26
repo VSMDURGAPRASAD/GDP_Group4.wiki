@@ -185,3 +185,11 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Scope:** System       
 **Story:** Student can see his/her current enrolled course surveys when posted by instructor and ready.
 
+### Use Case -21
+**Title(Goal):** Codeword rules and regulations         
+**Primary Actor:** Admin, and Instructor         
+**Level:** User Goal      
+**Scope:** System       
+**Story:** Code words are not repetitive and should not be the same. They should not consist of a combination of both lower case and upper case letters.
+
+
