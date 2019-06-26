@@ -88,7 +88,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 
 ### Use case - 10
-**Title(Goal):** Add a codeword from codeword set      
+**Title(Goal):** Add a codeword to codeword set      
 **Primary Actor:** Instructor            
 **Level:** User Goal                 
 **Scope:** System                   
@@ -130,7 +130,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Admin         
 **Level:** User Goal      
 **Scope:** System  
-**Story:** Admin has to log in with his/her credentials. After authentication, the home page will be displayed. By clicking on the 'Add' button beside codeword set, the admin will be directed to enter codeword set name and by clicking on 'Add' button, the codeword set is added.
+**Story:** Admin has to log in with his/her credentials. After authentication, the home page will be displayed. By clicking on the 'Add' button beside codeword set, the admin will be directed to enter codeword set name and by clicking on 'Add' button, the codeword set is added (FR 3.1).
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/cosewordset.jpeg)
 
 ### Use Case - 15
