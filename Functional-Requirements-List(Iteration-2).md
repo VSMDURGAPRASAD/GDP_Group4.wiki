@@ -22,12 +22,11 @@ A  functional requirement defines a function of a system or its component. Funct
 |**3.**  |**Admin functional requirements**                                  |                      |                   |  
 |  3.1   |The system SHALL  allow admin to sign up.                   |     3   |        1           |  
 |  3.2   |The system SHALL allow admin to add/delete the codeword set. |  14   |           2          |                    
-|  3.4   |The system SHALL allow admin to give instructor privileges to those requested for access.|    15   |  1    |  |   
-|  3.6   |The system SHALL allow the admin to delete inactive users.    |   16     |    2    |        |   
-
-|  3.8   |The system SHALL allow admin to see the code word sets.|        |        |
-|  3.9   |The system SHALL allow the admin to log out successfully.           |   17      |    1   |        |     
-|**4.**   |**Instructor functional requirements**   
+|  3.3   |The system SHALL allow admin to give instructor privileges to those requested for access.|    15   |  1    |  |   
+|  3.4  |The system SHALL allow the admin to delete inactive users.    |   16     |    2    |        |   
+|  3.5   |The system SHALL allow admin to see the code word sets.|        |        |
+|  3.6   |The system SHALL allow the admin to log out successfully.           |   17      |    1   |        |    |   | 
+|**4.**   |**Instructor functional requirements**   |   |  |
 |  4.1    | The system SHALL allow the instructor to add a course in the dashboard.|   6  |              |     
 |  4.2    | The system SHALL allow the instructor to delete a course in the dashboard.|   7              | 
 |  4.3    | The system SHALL allow the instructor to add the students.|   8 |           |
@@ -37,9 +36,9 @@ A  functional requirement defines a function of a system or its component. Funct
 |  4.7   | The system SHALL allow the instructor to view the courses.| 6   | 
 |  4.8   | The system SHALL allow viewing the percentage of students who have received codewords.| 5   |
 |  4.9   | The system SHALL allow viewing enrolled students.| 8   |
-|  4.10   | The system SHALL allow the instructor to provide initial and final survey links for the course.|6|
+|  4.10   | The system SHALL allow the instructor to provide initial and final survey links for the course.|6|  |Delete FR 4.8
 |  4.11   | The system SHALL allow the instructor to Logout upon instructor Request.|     17       |                   |
-|**5.**   |**Student functional requirements**                                |                      |                    
+|**5.**   |**Student functional requirements**       |                           |                      |                    
 |  5.1    |The system SHALL give feedback to the user about successful registration.| 1              |                   |
 |  5.2    |The system SHALL show the students a list of enrolled courses. |                   |                  |
 |  5.3    |The system SHALL allow the student to check previously enrolled course and their corresponding code word.     |
