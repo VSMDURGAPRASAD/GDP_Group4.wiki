@@ -24,7 +24,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actors:** Admin, Instructor, Student.              
 **Scope:** System         
 **Level**: User Goals                  
-**Story:** Every user must enter the login credentials in order to enter to their respective home pages(FR 2.1,2.2,2.3). After entering login credentials, validation is done for the credentials entered. If the validation succeeds, then the user is allowed to enter the home page. If the validation fails, then the user is redirected to enter the credentials again(FR 2.4,2.5,2.6). The system will show the password only when the user requested to see it(FR 2.8 )
+**Story:** Every user must enter the login credentials in order to enter to their respective home pages(FR 2.1,2.2,2.3). After entering login credentials, validation is done for the credentials entered (FR 1.4). If the validation succeeds, then the user is allowed to enter the home page. If the validation fails, then the user is redirected to enter the credentials again(FR 2.4,2.5,2.6). The system will show the password only when the user requested to see it(FR 2.8 )
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Log%20in%20use%20case.png)
 
