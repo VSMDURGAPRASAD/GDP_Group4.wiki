@@ -21,7 +21,8 @@ https://app.moqups.com/NcPNma6Qh9/view/page/a32fa5cdc
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/signup.PNG)
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/signin.PNG)
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Student.png)
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Instructor.png)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Instructor.png)  
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/AdminDashboard.jpeg)  
 
 
 <a id="Iteration2"></a>UI Sketches (Iteration 2)
@@ -54,7 +55,8 @@ Web Page Screenshots:
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/InstructorHomepage.jpeg)
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/InstructorDashboard.jpeg)   
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/StudentDashboard.jpeg)   
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/InstructorDashboard.jpeg)    
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/InstructorDashboard.jpeg)  
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/AdminDashboard.jpeg)      
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Logout.jpeg)  
 
 Web Page Link: 
