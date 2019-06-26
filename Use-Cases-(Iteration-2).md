@@ -139,7 +139,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Level:** User Goal  
 **Scope:** System  
 **Story:** Admin has to log in with his/her credentials. After authentication, the home page will be displayed. By clicking on the 'Delete' button beside codeword set, the admin will be directed to enter codeword set name and by clicking on 'Delete' button, the codeword set is deleted.
-
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/codewordsetdelete.jpeg) 
 
 ### Use Case - 16                
 **Title(Goal):** This use case shows the outline of how an Admin can remove the invalid accounts in a system.                  
