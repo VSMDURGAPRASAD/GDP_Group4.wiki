@@ -44,7 +44,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Student                 
 **Scope:** System                       
 **Level:** User Goal                      
-**Story:** Every student must get a codeword in order to take a survey at the beginning and end of the course. By logging in, a student can find a "view codeword" button in which they can get their codeword by clicking on that button. A student can only be able to see that button at the beginning of the course and once the codeword is generated, the button should be disabled and the codeword will be displayed in that place. 
+**Story:** Every student must get a codeword in order to take a survey at the beginning and end of the course. By logging in, a student can find a "view codeword" button in which they can get their codeword by clicking on that button. A student can only be able to see that button at the beginning of the course and once the codeword is generated, the button should be disabled and the codeword will be displayed in that place (FR 5.4, 5.5). 
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/UseCase5.jpeg) 
 
@@ -111,7 +111,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Admin         
 **Level:** User Goal      
 **Scope:** System  
-**Story:** Admin has to log in with his/her credentials. After authentication, the home page will be displayed. By clicking on the 'Add instructor' button, admin can find the list of requests that are sent by the users during signup. From that list, by clicking on the 'Add' button beside the Email Id, the admin can add instructor. 
+**Story:** Admin has to log in with his/her credentials. After authentication, the home page will be displayed. By clicking on the 'Add instructor' button, admin can find the list of requests that are sent by the users during signup. From that list, by clicking on the 'Add' button beside the Email Id, the admin can add instructor(FR 5.6).   
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Add%20instructor.jpeg)
 
@@ -176,20 +176,20 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Student         
 **Level:** User Goal      
 **Scope:** System       
-**Story:** Student can see his/her current enrolled courses and previously enrolled courses or completed courses if any(FR 5.2).
+**Story:** Student can see his/her current enrolled courses and previously enrolled courses or completed courses if any(FR 5.2, 5.3).
 
 ### Use Case -20
 **Title(Goal):** Student survey         
 **Primary Actor:** Student         
 **Level:** User Goal      
 **Scope:** System       
-**Story:** Student can see his/her current enrolled course surveys when posted by instructor and ready.
+**Story:** Student can see his/her current enrolled course surveys when posted by instructor and ready(FR 5.7).
 
 ### Use Case -21
 **Title(Goal):** Codeword rules and regulations         
 **Primary Actor:** Admin, and Instructor         
 **Level:** User Goal      
 **Scope:** System       
-**Story:** Code words are not repetitive and should not be the same. They should not consist of a combination of both lower case and upper case letters.
+**Story:** Code words are not repetitive and should not be the same. They should not consist of a combination of both lower case and upper case letters(FR 6.1, 6.2).
 
 
