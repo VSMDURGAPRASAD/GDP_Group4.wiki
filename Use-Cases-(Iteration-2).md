@@ -70,13 +70,11 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 ### Use Case - 9  
 
-**Title(Goal):** Remove the student from the course           
+**Title(Goal):** Delete a student from a particular course           
 **Primary Actor:** Instructor         
 **Level:** User Goal           
 **Scope:** System           
-**Story:** Instructor has to log in with his/her credentials. After authentication, 
-the instructor can get directed to the home page in which he can find the courses tab.
-By selecting a particular course tab, you can find student tab in which you can find all the students registered for that course. By clicking the delete button on a particular student email id from that student's tab, the instructor can remove the student from that course.         
+**Story:** Instructor has to log in with his/her credentials. After authentication, the instructor homepage will be displayed. Click on courses button to view the list of courses. Then click on a specific course in which the instructor wants to delete student. By clicking the specific course button, you will be able to see the list of students having 'Delete' button beside them. By clicking on the 'Delete' button, the instructor can delete that student from the selected course. 
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/removestudent.PNG)  
 
@@ -103,7 +101,7 @@ By selecting a particular course tab, you can find student tab in which you can 
 **Title(Goal):** Add a student to a particular course   
 **Primary Actor:** Instructor  
 **Level:** User Goal    
-**Story:** Instructor has to log in with his/ her credentials. After authentication, the instructor homepage will be displayed. Click on courses button to view the list of courses. Then click on a specific course in which the instructor wants to add student. By clicking the specific course button, you will be able to see the list of students having Add and Delete buttons beside them. By clicking on the Add button, the instructor can add that student to the selected course. 
+**Story:** Instructor has to log in with his/ her credentials. After authentication, the instructor homepage will be displayed. Click on courses button to view the list of courses. Then click on a specific course in which the instructor wants to add student. By clicking the specific course button, you will be able to see the list of students having 'Add' button beside them. By clicking on the 'Add' button, the instructor can add that student to the selected course. 
 
 
 
