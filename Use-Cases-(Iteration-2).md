@@ -15,7 +15,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actors**: Instructors   
 **Scope**: System    
 **Level**: User Goals    
-**Story**: Instructor must sign up to access this functionality. An instructor must fill an enter an Email Id, password and confirm password fields. Verification of the entered details will be done by an admin and if it is a success, then the account will be created successfully. If it is a failure, then the instructor will be redirected to enter an Email Id field and the process continues.
+**Story**: Instructor must sign up to access this functionality (FR 1.7). An instructor must fill an enter an Email Id, password and confirm password fields. Verification of the entered details will be done by an admin and if it is a success, then the account will be created successfully. If it is a failure, then the instructor will be redirected to enter an Email Id field and the process continues.
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Instructorsignup.PNG)  
 
