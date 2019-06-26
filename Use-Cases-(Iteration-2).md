@@ -99,6 +99,12 @@ By selecting a particular course tab, you can find student tab in which you can 
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/forgot%20password.png)
 
+### Use case - 12
+**Title(Goal):** Add a student to a particular course   
+**Primary Actor:** Instructor  
+**Level:** User Goal    
+**Story:** Instructor has to log in with his/ her credentials. After authentication, the instructor homepage will be displayed. Click on courses button to view the list of courses. Then click on a specific course in which the instructor wants to add student. By clicking the specific course button, you will be able to see the list of students having Add and Delete buttons beside them. By clicking on the Add button, the instructor can add that student to the selected course. 
+
 
 
 ### Use Case -13
@@ -111,16 +117,7 @@ By selecting a particular course tab, you can find student tab in which you can 
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/database.png)
 
-### Use Case - 14 
 
-**Title(Goal)**: Instructor signup    
-**Primary Actors**: Instructors   
-**Scope**: System    
-**Level**: User Goals
-
-**Story**: Instructor must sign up to access this functionality. An instructor must fill an enter an Email Id, password and confirm password fields. Verification of the entered details will be done by an admin and if it is a success, then the account will be created successfully. If it is a failure, then the instructor will be redirected to enter an Email Id field and the process continues.
-
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Instructorsignup.PNG)
  ### Use Case -15  
 **Title(Goal):** Instructor Privileges         
 **Primary Actor:** Admin, Instructor         
