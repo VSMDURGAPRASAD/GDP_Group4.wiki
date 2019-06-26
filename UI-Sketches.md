@@ -31,11 +31,10 @@ Mobile Screen Shots:
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/signinmobile.jpeg)
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/instructordashboardmobile.png)
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/singuppage.jpeg)
-
-Web Page Screenshots:
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/addcourses.jpg)
+Web Page Screenshots:
 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/signup.jpeg)
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/signup.jpeg)
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Login2.PNG)
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/forgotpassword.jpeg)
