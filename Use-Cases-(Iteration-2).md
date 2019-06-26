@@ -88,8 +88,12 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 
 ### Use case - 10
-**Title(Goal):** Add a codeword from codeword set
-
+**Title(Goal):** Add a codeword from codeword set      
+**Primary Actor:** Instructor            
+**Level:** User Goal                 
+**Scope:** System                   
+**Story:** Instructor has to login with his/her credentials. Then the instructor will be directed to the home page if the instructor clicks on codeword, then it will direct to page that has a list of allotted codeword set names, click on the specific codeword set name and click add codeword. Enter codeword and confirm to add, then the codeword will be added.              
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/addcodeword.PNG)
 
 
 
