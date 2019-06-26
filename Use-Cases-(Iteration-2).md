@@ -32,7 +32,11 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Log%20in%20use%20case.png)
 
-
+### Use Case - 4
+**Title(Goal):** Instructor to Add Course          
+**Primary Actor:** Instructor         
+**Level:** User Goal      
+**Scope:** System     
 
 
 
