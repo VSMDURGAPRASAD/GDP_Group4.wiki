@@ -44,7 +44,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Student                 
 **Scope:** System                       
 **Level:** User Goal                      
-**Story:** Every student must get a codeword in order to take a survey at the beginning and end of the course. By logging in, a student can find a "view codeword" button in which they can get their codeword by clicking on that button. A student can only be able to see that button at the beginning of the course and once the codeword is generated, the button should be disabled and the codeword will be displayed in that place (FR 5.4, 5.5). 
+**Story:** By logging in, a student can find a "view codeword" button in which they can get their codeword by clicking on that button (FR 5.4). A student can only be able to see that button at the beginning of the course and once the codeword is generated, the button should be disabled and the codeword will be displayed in that place (FR 5.4, 5.5). 
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/UseCase5.jpeg) 
 
