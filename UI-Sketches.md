@@ -33,6 +33,7 @@ Mobile Screen Shots:
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/instructordashboardmobile.png)
 
 Web Page Screenshots:
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/studentdashboard.jpg)
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/instructordashbroad.jpg)
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/addcourses.jpg)
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/addsection.jpg)
