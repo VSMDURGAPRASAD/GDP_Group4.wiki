@@ -4,8 +4,8 @@ A  functional requirement defines a function of a system or its component. Funct
 |  Sl.No  |                   Requirement                                     |      Use Case        |      Priority       |
 | ------- |-------------------------------------------------------------------| ---------------------|-------------------| 
 |**1.**   |**Sign up functional requirements for users**                      |                      |                   |
-|  1.1    |The system SHALL allow the students to sign up.                    |           1          |          1        |
-|  1.2    |The system SHALL accept the login credentials of students.         |           3          |          2        |
+|  1.1    |The system SHALL allow the students to sign up.                    |           1          |                  |
+|  1.2    |The system SHALL accept the login credentials of students.         |           3          |                  |
 |  1.3    |The system SHALL allow users to type password more than 5 characters.|                    |           1       |
 |  1.4    |The system SHALL store the credentials to the database.            |          1           |          4        |
 |  1.5    |The system SHALL hide the password when it is typed.              |                      |                   |
