@@ -64,7 +64,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Instructor         
 **Level:** User Goal      
 **Scope:** System     
-**Story:** Instructor has to login with his/her credentials. Then the instructor will be directed to the home page where you will find an Courses button. If you click on Courses then you will direct to a page that has courses tab and actions tab,then in actions we have edit and delete buttons if you click on delete then you need to confirm the delete, your Course will delete.Then it will redirect to the home page.
+**Story:** Instructor has to login with his/her credentials(FR2.2). Then the instructor will be directed to the home page where you will find an Courses button. If you click on Courses then you will direct to a page that has courses tab and actions tab,then in actions we have edit and delete buttons if you click on delete then you need to confirm the delete, your Course will delete(FR 4.2).Then it will redirect to the home page.
  ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/deletecourse.JPG)
 
 
