@@ -176,7 +176,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Student         
 **Level:** User Goal      
 **Scope:** System       
-**Story:** Student can see his/her current enrolled courses and previously enrolled courses or completed courses if any.
+**Story:** Student can see his/her current enrolled courses and previously enrolled courses or completed courses if any(FR 5.2).
 
 ### Use Case -20
 **Title(Goal):** Student survey         
