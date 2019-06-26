@@ -73,7 +73,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Instructor  
 **Level:** User Goal    
 **Story:** Instructor has to log in with his/ her credentials(FR 2.2). After authentication, the instructor homepage will be displayed. Click on courses button to view the list of courses. Then click on a specific course in which the instructor wants to add student. By clicking the specific course button, you will be able to see the list of students having 'Add' button beside them. By clicking on the 'Add' button, the instructor can add that student to the selected course(FR 4.3).   
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/UseCase12.jpeg) 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/addparticularstudent.PNG) 
 
 
 
