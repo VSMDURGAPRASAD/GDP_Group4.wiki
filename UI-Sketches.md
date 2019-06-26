@@ -25,12 +25,12 @@ https://app.moqups.com/NcPNma6Qh9/view/page/a32fa5cdc
 
 
 ### UI Sketches (Iteration 2)
-Web Page Link: 
-https://www.fluidui.com/editor/live/project/p_rxGuJOIuLnndLuJ1MP9ihFAKe5V82mtN
 
 Mobile Screen Shots:
 
-
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Screenshot%20(75).png)
 
 Web Page Screenshots:
 
+Web Page Link: 
+https://www.fluidui.com/editor/live/project/p_rxGuJOIuLnndLuJ1MP9ihFAKe5V82mtN
