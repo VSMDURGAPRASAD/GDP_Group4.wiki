@@ -39,6 +39,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Scope:** System     
 **Story:** Instructor has to login with his/her credentials. Then the instructor will be directed to the home page,if ypu  click on add course then it will direct to page that has course name, codeword set name, intial survey,starting survey and then submit.
 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/addcourse.JPG)
 
 
 ### Use Case - 5   
