@@ -127,7 +127,14 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Level:** User Goal      
 **Scope:** Organisation  
 **Story:** User logins the page and navigates to the home page and selects from the list .There is a accept button or   decline button in the list. If the user clicks the accept button then system will update the user roles as an instructor   privileges .If the user clicks on the decline button ,then system will redirects back to the home page .     
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/15%20Usecase.JPG)    
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/15%20Usecase.JPG)   
+
+### Use Case - 16  
+**Title(Goal):** Add instructor        
+**Primary Actor:** Admin         
+**Level:** User Goal      
+**Scope:** System  
+**Story:** Admin has to log in with his/her credentials. After authentication, the home page will be displayed. By clicking on the 'Add instructor' button, admin can find the list of requests that are sent by the users during signup. From that list, by clicking on the 'Add' button beside the Email Id, the admin can add instructor. 
 
 
 
