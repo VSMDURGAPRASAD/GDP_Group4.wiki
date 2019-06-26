@@ -28,7 +28,7 @@ https://app.moqups.com/NcPNma6Qh9/view/page/a32fa5cdc
 -------------------------------------------------------------------------------
 
 Mobile Screen Shots:
-
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/addcourses.jpg)
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/signinmobile.jpeg)
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/instructordashboardmobile.png)
 
