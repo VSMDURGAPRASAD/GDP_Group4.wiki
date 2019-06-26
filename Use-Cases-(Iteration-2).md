@@ -95,7 +95,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 ### Use case - 11
 **Title(Goal):** Delete codeword to codeword set
-
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/coedwordset.jpeg)
 
 
 ### Use Case - 12  
