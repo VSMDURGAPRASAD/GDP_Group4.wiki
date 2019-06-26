@@ -162,7 +162,8 @@ Use cases are identifying roles and different tasks that each role can do for ac
 ### Use Case - 19
 Title(Goal): Delete codeword set   
 Primary Actor: Admin   
-Level: User Goal
+Level: User Goal  
+Scope: System
 
 
 
