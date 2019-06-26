@@ -163,7 +163,8 @@ Use cases are identifying roles and different tasks that each role can do for ac
 Title(Goal): Delete codeword set   
 Primary Actor: Admin   
 Level: User Goal  
-Scope: System
+Scope: System  
+Story: Admin has to log in with his/her credentials. After authentication, the home page will be displayed. By clicking on the 'Delete' button beside codeword set, the admin will be directed to enter codeword set name and by clicking on 'Delete' button, the codeword set is deleted.
 
 
 
