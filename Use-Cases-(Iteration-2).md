@@ -92,7 +92,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Instructor            
 **Level:** User Goal                 
 **Scope:** System                   
-**Story:** Instructor has to login with his/her credentials. Then the instructor will be directed to the home page if the instructor clicks on codeword, then it will direct to page that has a list of allotted codeword set names, click on the specific codeword set name and click add codeword. Enter codeword and confirm to add, then the codeword will be added.              
+**Story:** Instructor has to login with his/her credentials. Then the instructor will be directed to the home page if the instructor clicks on codeword, then it will direct to page that has a list of allotted codeword set names, click on the specific codeword set name and click add codeword. Enter codeword and confirm to add, then the codeword will be added (FR 4.11).              
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/addcodeword.PNG)
 
 
@@ -102,7 +102,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Instructor
 **Level:** User Goal
 **Scope:** System
-**Story:** Instructor has to login with his/her credentials. Then the instructor will be directed to the home page if the instructor clicks on codeword, then it will direct to page that has a list of allotted codeword set names, click on the specific codeword set name and click delete then the codeword will be deleted.              
+**Story:** Instructor has to login with his/her credentials. Then the instructor will be directed to the home page if the instructor clicks on codeword, then it will direct to page that has a list of allotted codeword set names, click on the specific codeword set name and click delete then the codeword will be deleted (FR 4.12).              
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/usecase11.jpeg)
 
 
@@ -121,7 +121,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Admin         
 **Level:** User Goal      
 **Scope:** System  
-**Story:** Admin has to log in with his/her credentials. After authentication, the home page will be displayed. By clicking on the 'Delete instructor' button, admin can find the list of instructors. From that list, by clicking on the 'Delete' button beside the Email Id, the admin can delete instructor.   
+**Story:** Admin has to log in with his/her credentials. After authentication, the home page will be displayed. By clicking on the 'Delete instructor' button, admin can find the list of instructors. From that list, by clicking on the 'Delete' button beside the Email Id, the admin can delete instructor (FR 3.5).   
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/UseCase17.jpeg)  
 
 
@@ -156,7 +156,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Student or Instructor or Admin      
 **Scope:** System          
 **Level:** Primary    
-**Story:** Every user who had logged in should log out when they complete their work. When the user clicks on the logout button, if the logout is successfully done then they should get a message that "You are logged out successfully" and then return to the login page(FR 3.5,4.11,5.8).
+**Story:** Every user who had logged in should log out when they complete their work. When the user clicks on the logout button, if the logout is successfully done then they should get a message that "You are logged out successfully" and then return to the login page(FR 3.6,4.13,5.8).
    
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/logout.PNG)   
 
