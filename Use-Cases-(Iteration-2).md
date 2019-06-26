@@ -167,7 +167,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Admin, Instructor, and Student         
 **Level:** User Goal      
 **Scope:** System       
-**Story:** Maintaining a database is must and it help's in persisting the data and it is equally important to maintain another database as a duplicate of the original to ensure the data is safe even when there is a serious data loss.
+**Story:** Maintaining a database is must and it help's in persisting the data and it is equally important to maintain another database as a duplicate of the original to ensure the data is safe even when there is a serious data loss(FR 7.1).  
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/database.png)
 
