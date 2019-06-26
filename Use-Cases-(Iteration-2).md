@@ -54,7 +54,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Instructor         
 **Level:** User Goal      
 **Scope:** System     
-**Story:** Instructor has to login with his/her credentials(FR 1.1). Then the instructor will be directed to the home page,if you  click on add course then it will direct to page that has course name, code word set name, initial survey,starting survey and then submit(FR 4.1).  
+**Story:** Instructor has to login with his/her credentials(FR 2.2). Then the instructor will be directed to the home page,if you  click on add course then it will direct to page that has course name, code word set name, initial survey,starting survey and then submit(FR 4.1).  
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/addingcourse.JPG)
 
