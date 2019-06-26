@@ -37,9 +37,9 @@ A  functional requirement defines a function of a system or its component. Funct
 |  4.4    | The system SHOULD check whether the code word is the minimum of 5 characters.
 |  4.5    | The system SHALL allow the instructor to add the students.|   8 |           |
 |  4.6    | The system SHALL allow the instructor to delete the students.|9| |
-|  4.7    | The system SHALL allow the instructor to create a code Word set.       |                 |                   |
+|  4.7    | The system SHALL allow the instructor to create a code Word set.       |   10              |                   |
 |  4.8    | The system SHALL allow the course duration default to four months from the current date. |                   |
-|  4.9    | The system SHALL allow the instructor to give the course name while course creation.     |                   |   
+|  4.9    | The system SHALL allow the instructor to give the course name while course creation.  | 8   |                   |   
 |  4.10   | The system SHALL allow the instructor to view the courses.|   | 
 |  4.11   | The system SHALL allow viewing the percentage of students who have received codewords.|    |
 |  4.12   | The system SHALL allow viewing enrolled students.|    |
