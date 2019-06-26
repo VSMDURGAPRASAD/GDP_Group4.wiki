@@ -6,7 +6,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actors**: Students   
 **Scope**: System    
 **Level**: User Goals     
-**Story**: Student must sign up to access this functionality (FR 1.1). A student must fill an enter an Email Id, password and confirm password fields. Validation will be done and if it is a success, then the account will be created successfully. If it is a failure, then the student will be redirected to enter the username field and the process continues.
+**Story**: Student must sign up to access this functionality (FR 1.1). A student must fill an enter an Email Id, password and confirm password fields (FR 1.6). Validation will be done and if it is a success, then the account will be created successfully. If it is a failure, then the student will be redirected to enter the username field and the process continues.
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/studentsignup.PNG)
 
