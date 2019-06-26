@@ -42,3 +42,5 @@ Web Page Screenshots:
 
 Web Page Link: 
 https://www.fluidui.com/editor/live/project/p_rxGuJOIuLnndLuJ1MP9ihFAKe5V82mtN
+
+Note: The UI sketches are designed using fluidui and while creating the project the options web page was selected but the resolution was set to 960*640 the only option available while selecting. 
