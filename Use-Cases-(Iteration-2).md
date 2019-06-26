@@ -1,49 +1,45 @@
 ## Use Cases
 Use cases are identifying roles and different tasks that each role can do for achieving a goal. Use cases are important because we can know all the interactions between the users and systems.
 
-### Use Case - 1  
-
+### Use Case - 1
 **Title(Goal)**: Student signup    
 **Primary Actors**: Students   
 **Scope**: System    
-**Level**: User Goals
-
+**Level**: User Goals     
 **Story**: Student must sign up to access this functionality. A student must fill an enter an Email Id, password and confirm password fields. Validation will be done and if it is a success, then the account will be created successfully. If it is a failure, then the student will be redirected to enter the username field and the process continues.
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/studentsignup.PNG)
 
-### Use Case - 2 
-
+### Use Case - 2
 **Title(Goal)**: Instructor signup    
 **Primary Actors**: Instructors   
 **Scope**: System    
-**Level**: User Goals
-
+**Level**: User Goals    
 **Story**: Instructor must sign up to access this functionality. An instructor must fill an enter an Email Id, password and confirm password fields. Verification of the entered details will be done by an admin and if it is a success, then the account will be created successfully. If it is a failure, then the instructor will be redirected to enter an Email Id field and the process continues.
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Instructorsignup.PNG)  
 
-### Use Case - 3  
-
+### Use Case - 3
 **Title:** User login           
 **Primary Actors:** Admin, Instructor, Student.              
-**Scope:** System                
+**Scope:** System         
+**Level**: User Goals                  
 **Story:** Every user must enter the login credentials in order to enter to their respective home pages(FR 2.1,2.2,2.3). After entering login credentials, validation is done for the credentials entered. If the validation succeeds, then the user is allowed to enter the home page. If the validation fails, then the user is redirected to enter the credentials again(FR 2.4,2.5,2.6). The system will show the password only when the user requested to see it(FR 2.8 )
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Log%20in%20use%20case.png)
 
+
 ### Use Case - 4
-**Title(Goal):** Instructor to Add Course          
-**Primary Actor:** Instructor         
-**Level:** User Goal      
-**Scope:** System     
-**Story:** Instructor has to login with his/her credentials. Then the instructor will be directed to the home page,if ypu  click on add course then it will direct to page that has course name, codeword set name, intial survey,starting survey and then submit.
+**Title(Goal):** Forgot password    
+**Primary Actor:** Student, instructor, admin   
+**Level:** User Goal    
+**Story:** Forgot password option will be available in the login page. When a user clicks on the forgot password button, they will be asked to enter their Email Id. Then a link will be sent to the user email account to enter a new password. The user will now be able to log in with the email id and the new password.
 
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/addingcourse.JPG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/forgot%20password.png)
 
 
-### Use Case - 5   
 
+### Use Case - 5
 **Title(Goal):** Students receiving codeword               
 **Primary Actor:** Student                 
 **Scope:** System                       
@@ -52,40 +48,18 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/UseCase5.jpeg) 
 
-### Use Case - 6   
 
-**Title(Goal):** Logout   
-**Primary Actor:** Student or Instructor or Admin      
-**Scope:** System          
-**Level:** Primary    
-**Story:** Every user who had logged in should log out when they complete their work. When the user clicks on the logout button, if the logout is successfully done then they should get a message that "You are logged out successfully" and then return to the login page.
-   
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/logout.PNG)   
-
-### Use Case - 7  
-
-**Title(Goal):** This use case shows the outline of how an Admin can remove the invalid accounts in a system.       
-**Primary Actor:** Admin
-**Scope:** System            
-**Level:** Primary
-
-**Story:** Admin will remove the invalid and inactive accounts from a database. So that only active accounts are available in the system.  
-
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Inactiveaccounts.JPG) 
-
-
-### Use Case - 9  
-
-**Title(Goal):** Delete a student from a particular course           
+### Use Case - 6
+**Title(Goal):** Add Course          
 **Primary Actor:** Instructor         
-**Level:** User Goal           
-**Scope:** System           
-**Story:** Instructor has to log in with his/her credentials. After authentication, the instructor homepage will be displayed. Click on courses button to view the list of courses. Then click on a specific course in which the instructor wants to delete student. By clicking the specific course button, you will be able to see the list of students having 'Delete' button beside them. By clicking on the 'Delete' button, the instructor can delete that student from the selected course. 
+**Level:** User Goal      
+**Scope:** System     
+**Story:** Instructor has to login with his/her credentials. Then the instructor will be directed to the home page,if ypu  click on add course then it will direct to page that has course name, codeword set name, intial survey,starting survey and then submit.
 
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/RemoveStudent.png)  
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/addingcourse.JPG)
 
-### Use Case - 10 
 
+### Use Case - 7
 **Title(Goal):** Instructor to Delete Course          
 **Primary Actor:** Instructor         
 **Level:** User Goal      
@@ -94,45 +68,37 @@ Use cases are identifying roles and different tasks that each role can do for ac
  ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/deletecourse.JPG)
 
 
-
-### Use Case - 11
-
-**Title(Goal):** Forgot password    
-**Primary Actor:** Student, instructor, admin   
-**Level:** User Goal    
-**Story:** Forgot password option will be available in the login page. When a user clicks on the forgot password button, they will be asked to enter their Email Id. Then a link will be sent to the user email account to enter a new password. The user will now be able to log in with the email id and the new password.
-
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/forgot%20password.png)
-
-### Use case - 12
+### Use case - 8
 **Title(Goal):** Add a student to a particular course   
 **Primary Actor:** Instructor  
 **Level:** User Goal    
 **Story:** Instructor has to log in with his/ her credentials. After authentication, the instructor homepage will be displayed. Click on courses button to view the list of courses. Then click on a specific course in which the instructor wants to add student. By clicking the specific course button, you will be able to see the list of students having 'Add' button beside them. By clicking on the 'Add' button, the instructor can add that student to the selected course.   
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/UseCase12.jpeg)  
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/UseCase12.jpeg) 
 
 
 
-### Use Case -13
+### Use Case - 9
+**Title(Goal):** Delete a student from a particular course           
+**Primary Actor:** Instructor         
+**Level:** User Goal           
+**Scope:** System           
+**Story:** Instructor has to log in with his/her credentials. After authentication, the instructor homepage will be displayed. Click on courses button to view the list of courses. Then click on a specific course in which the instructor wants to delete student. By clicking the specific course button, you will be able to see the list of students having 'Delete' button beside them. By clicking on the 'Delete' button, the instructor can delete that student from the selected course. 
 
-**Title(Goal):** Backup Database          
-**Primary Actor:** Admin, Instructor, and Student         
-**Level:** User Goal      
-**Scope:** System       
-**Story:** Maintaining a database is must and it help's in persisting the data and it is equally important to maintain another database as a duplicate of the original to ensure the data is safe even when there is a serious data loss.
-
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/database.png)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/RemoveStudent.png)  
 
 
- ### Use Case -15  
-**Title(Goal):** Instructor Privileges         
-**Primary Actor:** Admin, Instructor         
-**Level:** User Goal      
-**Scope:** Organisation  
-**Story:** User logins the page and navigates to the home page and selects from the list .There is a accept button or   decline button in the list. If the user clicks the accept button then system will update the user roles as an instructor   privileges .If the user clicks on the decline button ,then system will redirects back to the home page .     
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/15%20Usecase.JPG)   
+### Use case - 10
+**Title(Goal):** Add codeword to codeword set
 
-### Use Case - 16  
+
+
+
+### Use case - 11
+**Title(Goal):** Delete codeword to codeword set
+
+
+
+### Use Case - 12  
 **Title(Goal):** Add instructor        
 **Primary Actor:** Admin         
 **Level:** User Goal      
@@ -142,7 +108,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 
 
-### Use Case - 17  
+### Use Case - 13  
 **Title(Goal):** Delete instructor        
 **Primary Actor:** Admin         
 **Level:** User Goal      
@@ -151,7 +117,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/UseCase17.jpeg)  
 
 
-### Use Case - 18  
+### Use Case - 14  
 **Title(Goal):** Add codeword set        
 **Primary Actor:** Admin         
 **Level:** User Goal      
@@ -159,12 +125,42 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Story:** Admin has to log in with his/her credentials. After authentication, the home page will be displayed. By clicking on the 'Add' button beside codeword set, the admin will be directed to enter codeword set name and by clicking on 'Add' button, the codeword set is added.
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/cosewordset.jpeg)
 
-### Use Case - 19
-Title(Goal): Delete codeword set   
-Primary Actor: Admin   
-Level: User Goal  
-Scope: System  
-Story: Admin has to log in with his/her credentials. After authentication, the home page will be displayed. By clicking on the 'Delete' button beside codeword set, the admin will be directed to enter codeword set name and by clicking on 'Delete' button, the codeword set is deleted.
+### Use Case - 15
+**Title(Goal):** Delete codeword set   
+**Primary Actor:** Admin   
+**Level:** User Goal  
+**Scope:** System  
+**Story:** Admin has to log in with his/her credentials. After authentication, the home page will be displayed. By clicking on the 'Delete' button beside codeword set, the admin will be directed to enter codeword set name and by clicking on 'Delete' button, the codeword set is deleted.
 
+
+### Use Case - 16                
+**Title(Goal):** This use case shows the outline of how an Admin can remove the invalid accounts in a system.                  
+**Primary Actor:** Admin               
+**Scope:** System                           
+**Level:** Primary                        
+**Story:** Admin will remove the invalid and inactive accounts from a database. So that only active accounts are available in the system.                      
+
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Inactiveaccounts.JPG) 
+
+
+### Use Case - 17
+**Title(Goal):** Logout   
+**Primary Actor:** Student or Instructor or Admin      
+**Scope:** System          
+**Level:** Primary    
+**Story:** Every user who had logged in should log out when they complete their work. When the user clicks on the logout button, if the logout is successfully done then they should get a message that "You are logged out successfully" and then return to the login page.
+   
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/logout.PNG)   
+
+
+
+### Use Case -18
+**Title(Goal):** Backup Database          
+**Primary Actor:** Admin, Instructor, and Student         
+**Level:** User Goal      
+**Scope:** System       
+**Story:** Maintaining a database is must and it help's in persisting the data and it is equally important to maintain another database as a duplicate of the original to ensure the data is safe even when there is a serious data loss.
+
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/database.png)
 
 
