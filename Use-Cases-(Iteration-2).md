@@ -171,4 +171,11 @@ Use cases are identifying roles and different tasks that each role can do for ac
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/database.png)
 
+### Use Case -19
+**Title(Goal):** Student home page          
+**Primary Actor:** Student         
+**Level:** User Goal      
+**Scope:** System       
+**Story:** Student can see his/her current enrolled courses and previously enrolled courses or completed courses if any.
+
 
