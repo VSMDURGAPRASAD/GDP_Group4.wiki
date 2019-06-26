@@ -141,7 +141,7 @@ By selecting a particular course tab, you can find student tab in which you can 
 **Primary Actor:** Admin, Instructor         
 **Level:** User Goal      
 **Scope:** Organisation  
-**Story:**    Admin will give their Instructor permission.   
+**Story:** User logins the page and navigates to the home page and selects from the list .There is a accept button or   decline button in the list. If the user clicks the accept button then system will update the user roles as an instructor   privileges .If the user clicks on the decline button ,then system will redirects back to the home page .     
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/15%20Usecase.JPG)    
 
 
