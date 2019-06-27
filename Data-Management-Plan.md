@@ -56,9 +56,9 @@ var user_log_details = new Schema({
 #### Sample document            
 [             
  {               
-   email_id : {type : String, required: true},           
-   acc_created : {type : Date},               
-   last seen : {type : Date}
+   email_id : 'sneharao0806@gmail.com',           
+   acc_created : '2019-06-10T10:15:15,               
+   last seen : '2019-06-11T10:16:40
  }           
 ]            
 
