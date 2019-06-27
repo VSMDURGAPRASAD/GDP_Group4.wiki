@@ -92,7 +92,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Instructor            
 **Level:** User Goal                 
 **Scope:** System                   
-**Story:** Instructor has to login with his/her credentials. Then the instructor will be directed to the home page if the instructor clicks on codeword, then it will direct to page that has a list of allotted codeword set names, click on the specific codeword set name and click add codeword. Enter codeword and confirm to add, then the codeword will be added (FR 4.11).              
+**Story:** Instructor has to login with his/her credentials(FR 2.2). Then the instructor will be directed to the home page if the instructor clicks on codeword(FR 2.5), then it will direct to page that has a list of allotted codeword set names, click on the specific codeword set name and click add codeword. Enter codeword and confirm to add, then the codeword will be added (FR 4.11).              
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/addcodeword.PNG)
 
 
