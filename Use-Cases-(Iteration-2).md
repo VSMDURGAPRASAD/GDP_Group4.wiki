@@ -64,7 +64,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Instructor         
 **Level:** User Goal      
 **Scope:** System     
-**Story:** Instructor has to login with his/her credentials(FR2.2). Then the instructor will be directed to the home page where you will find an Courses button(FR 2.5). If you click on Courses then you will direct to a page that has courses tab and actions tab,then in actions we have edit and delete buttons if you click on delete then you need to confirm the delete, your Course will delete(FR 4.2).Then it will redirect to the home page.
+**Story:** Instructor has to login with his/her credentials(FR 2.2). Then the instructor will be directed to the home page where you will find an Courses button(FR 2.5). If you click on Courses then you will direct to a page that has courses tab and actions tab,then in actions we have edit and delete buttons if you click on delete then you need to confirm the delete, your Course will delete(FR 4.2).Then it will redirect to the home page.
  ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/deletecourse.JPG)
 
 
@@ -72,7 +72,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Title(Goal):** Add a student to a particular course   
 **Primary Actor:** Instructor  
 **Level:** User Goal    
-**Story:** Instructor has to log in with his/ her credentials(FR 2.2). After authentication, the instructor homepage will be displayed. Click on courses button to view the list of courses. Then click on a specific course in which the instructor wants to add student. By clicking the specific course button, you will be able to see the list of students having 'Add' button beside them. By clicking on the 'Add' button, the instructor can add that student to the selected course(FR 4.3).   
+**Story:** Instructor has to log in with his/ her credentials(FR 2.2). After authentication, the instructor homepage will be displayed(FR 2.5). Click on courses button to view the list of courses(FR 4.7). Then click on a specific course in which the instructor wants to add student(FR 4.2). By clicking the specific course button, you will be able to see the list of students having 'Add' button beside them. By clicking on the 'Add' button, the instructor can add that student to the selected course(FR 4.3).   
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/addparticularstudent.PNG) 
 
 
