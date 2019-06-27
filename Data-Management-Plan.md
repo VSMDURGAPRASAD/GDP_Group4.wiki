@@ -31,9 +31,7 @@ var users = new Schema({
 	email_id : {type : String, required: true},  
 	password : {type : String},  
 	first_name : {type : String},   
-	last_name : {type : String},      
-	acc_created : {type : Date},   
-	last seen : {type : Date},
+	last_name : {type : String},
         role : {type : String}   
 });    
 
@@ -44,11 +42,26 @@ var users = new Schema({
    password : '[encrypted, hidden]',     
    first_name : 'Sneha',       
    last_name : 'Madhavaram',     
-   acc_created : '2019-06-21T07:42:47',      
-   last seen : '2019-06-21T08:56:59',      
    role : 'student'      
 }        
-]  
+]
+
+#### Users Login  Details            
+var user_log_details = new Schema({            
+     email_id : {type : String, required: true},           
+     acc_created : {type : Date},               
+     last seen : {type : Date}             
+});               
+
+#### Sample document            
+[             
+ {               
+   email_id : {type : String, required: true},           
+   acc_created : {type : Date},               
+   last seen : {type : Date}
+ }           
+]            
+
    
 #### Courses:
 var courses = new Schema({   
