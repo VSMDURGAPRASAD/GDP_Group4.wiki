@@ -82,7 +82,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Instructor         
 **Level:** User Goal           
 **Scope:** System           
-**Story:** Instructor has to log in with his/her credentials(FR 2.2). After authentication, the instructor homepage will be displayed. Click on courses button to view the list of courses. Then click on a specific course in which the instructor wants to delete student. By clicking the specific course button, you will be able to see the list of students having 'Delete' button beside them. By clicking on the 'Delete' button, the instructor can delete that student from the selected course(FR 4.4). 
+**Story:** Instructor has to log in with his/her credentials(FR 2.2). After authentication, the instructor homepage will be displayed(FR 2.5). Click on courses button to view the list of courses(FR 4.7). Then click on a specific course in which the instructor wants to delete student(FR 4.4). By clicking the specific course button, you will be able to see the list of students having 'Delete' button beside them. By clicking on the 'Delete' button, the instructor can delete that student from the selected course(FR 4.4). 
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/deleteparticularstudent.PNG)  
 
