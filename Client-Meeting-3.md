@@ -13,8 +13,8 @@ Discussion about prototype and client suggestions on UI sketches.
 * Get a separation between student courses in the student dashboard.
 * Place the full name of the course like 'Machine learning fall 2019 section 1' instead of 'ML'.
 * Instructor should see the current courses and ratio of students acknowledged codewords without an extra click.  
-* Start dates and sates should be included while course creation.
-* No checkboxes for students while adding or deleting done by instructor. The instructor has to enter just the Email Id's and can do whatever the action he wanted to.  
+* Start dates and end dates should be included while course creation.
+* No checkbox for students while adding or deleting by the instructor. The instructor has to enter just the Email Id's and can do whatever the action he/she wanted to.  
 * Allow instructor to create a codeword set.
 #### Q1. Can admin create codeword sets?      
 **Ans:** Maybe.
@@ -28,6 +28,5 @@ Discussion about prototype and client suggestions on UI sketches.
 **Ans:** In order use the available codewords efficiently you need to allot them depending upon the strength of the class with a multiplier of 1.2x or 1.3x whichever suits the case (ex: if strength is 30 allot 36 or 39 codewords the number can be rounded off to the nearest integer).
 #### Q6. What worked well in our project?
 **Ans:** Instructor getting his/her privileges, class creation and deletion, student able to see codeword.
-
  
 
