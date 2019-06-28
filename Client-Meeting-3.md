@@ -18,6 +18,8 @@ Discussion about prototype and client suggestions on UI sketches.
 
 #### Q1. Can admin create codeword sets?      
 **Ans:** Maybe.
+#### Q2. What should the admin dashboard mainly contain?
+**Ans:** Admin dashboard should contain the instructor and student requests.
 
 
  
