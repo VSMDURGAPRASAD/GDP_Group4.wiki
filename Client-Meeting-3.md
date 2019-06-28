@@ -24,7 +24,8 @@ Discussion about prototype and client suggestions on UI sketches.
 **Ans:** By Email Id's.
 #### Q4. Which program allows us to see the password entered to verify it is correct or not using "show" in password?
 **Ans:** Keychain program.
-
+#### Q5. Codeword allocation to a class.
+**Ans:** In order use the available codewords efficiently you need to allot them depending upon the strength of the class with a multiplier of 1.2x or 1.3x whichever suits the case (ex: if strength is 30 allot 36 or 39 codewords the number can be rounded off to the nearest integer).
 
  
 
