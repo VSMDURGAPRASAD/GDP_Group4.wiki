@@ -4,7 +4,7 @@
 **End Time:** 12:40 PM  
 **Attendees:** Mallikarjuna Bodepudi, Swathi Challagundla, Sneha Madhavaram, Vamshi Krishna Nuka, Sai Manikanta Durga Prasad Vinukonda, and Dr. Charles Hoot Jr(client).             
 **Agenda:**  
-Project Meeting-3:  
+Client Meeting-3:  
 Discussion about prototype and client suggestions on UI sketches.         
 #### Client suggestions on UI sketches:
 * Use 'Register' instead of 'Sign up' button.
@@ -22,6 +22,8 @@ Discussion about prototype and client suggestions on UI sketches.
 **Ans:** Admin dashboard should contain the instructor and student requests.
 #### Q3. How do you want to view the list of students either by Email Id's or by name?
 **Ans:** By Email Id's.
+#### Q4. Which program allows us to see the password entered to verify it is correct or not using "show" in password?
+**Ans:** Keychain program.
 
 
  
