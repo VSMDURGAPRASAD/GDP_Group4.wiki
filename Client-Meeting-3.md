@@ -26,6 +26,8 @@ Discussion about prototype and client suggestions on UI sketches.
 **Ans:** Keychain program.
 #### Q5. Codeword allocation to a class.
 **Ans:** In order use the available codewords efficiently you need to allot them depending upon the strength of the class with a multiplier of 1.2x or 1.3x whichever suits the case (ex: if strength is 30 allot 36 or 39 codewords the number can be rounded off to the nearest integer).
+#### Q6. What worked well in our project?
+**Ans:** Instructor getting his/her privileges, class creation and deletion, student able to see codeword.
 
  
 
