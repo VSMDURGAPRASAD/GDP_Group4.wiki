@@ -8,6 +8,7 @@
 Discussion about prototype and client suggestions on UI sketches.         
 #### Client suggestions on UI sketches:
 * Use 'Register' instead of 'Sign up' button.
+* No need to display 'SHOW' in the password edit text. 
 * Don't take an extra click to view a student current courses. They should be displayed default in the student homepage.
 * Get a separation between student courses in the student dashboard.
 * Place the full name of the course like 'Machine learning fall 2019 section 1' instead of 'ML'.
@@ -20,6 +21,8 @@ Discussion about prototype and client suggestions on UI sketches.
 **Ans:** Maybe.
 #### Q2. What should the admin dashboard mainly contain?
 **Ans:** Admin dashboard should contain the instructor and student requests.
+#### Q3. How do you want to view the list of students either by Email Id's or by name?
+**Ans:** By Email Id's.
 
 
  
