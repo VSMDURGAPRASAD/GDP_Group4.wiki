@@ -14,9 +14,11 @@ Ans: The roles identified in the system are student, instructor, and admin.
 * Should be able to provide instructor privileges to the student who is acting as an instructor also. 
 
 ##### What are the tasks that need to be tested? What is the role (or roles) that are associated with each task?
-
+             
 We need to do testing in phases like:  
-* Email must be a valid. Testing to be done whether the email provided is unique or not. If it is similar, it must not allow to use the code word.
+|  Sl. No  |                   Requirement                                     |      Use Case        |      Priority       |
+| ------- |-------------------------------------------------------------------| ---------------------|-------------------| 
+
 * Test the Functionality of the student: When a student tries to login with his/her credentials, a unique code word must generate and he/she should be able to see only his code word. 
 * Test the Functionality of a instructor: In this role instructor should be able to add and delete the students. She/he should not be able to see the codeword that is generated to the student but generates the codeword.
 * Test the functionality of an admin: In this role they should have the total access of the application.
