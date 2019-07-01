@@ -28,8 +28,10 @@ We need to do testing in phases like:
 | ------- |-------------------------------------------------------------------| -------------| 
 |**1.**  |  Sign up to account  |  Student,Instructor,Admin|                                                               
 |**2.**  |  Login to account    | Student,Instructor,Admin         |  
-|**3.**  |  Logout from account |  Student,Instructor,AdminA      |
-|**4.**  | 
+|**3.**  |  Logout from account |  Student,Instructor,Admin      |
+|**4.**  | Creation of class  |       |
+|**5.**  | Deletion of class   |      |
+|**6.**  | Need to register to students in course  |      |
  * The first task is input validation which is considered to be somewhat easy and the roles associated with this task are student, teacher and admin.
  * The second task is creation of a class which is done by the teacher and this is considered as the easy task.
  * The next task is student registering for a course which involves student and teacher and the complexity of task is considered as medium.
