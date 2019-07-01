@@ -71,5 +71,15 @@ If the rating is 3, then it is said that he/she has accomplished this task in a 
        * Are you able to redirect to the registration page soon after clicking 'Register' link?
        * Are you able to fill the details without any difficulty?
        * How many ratings would you give for this task on a scale of 1 to 5?
+* Are instructors able to log in to the given application?     
+    * Steps for an instructor to accomplish this task:
+        * When you open the application, you will be navigated to the login page in which you can find the fields to enter email id and password.  
+        * After filling all those fields, click on the 'Login' button. Validation will be done and if it is a success, then you will be navigated to your homepage. Otherwise, you will get an error message indicating that you have entered invalid email id or password.   
+   * Task accomplishment:             
+       * If the instructor login successfully without facing any difficulties while filling all the fields, then the task is said to be accomplished.
+   * Follow up questions to the student:                 
+       * Are you able to read and fill all the details in the displayed page without any difficulty?
+       * Are you able to redirect to the homepage soon after clicking the 'Login' button?
+
 
       
