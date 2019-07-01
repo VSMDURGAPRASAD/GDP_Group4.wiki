@@ -1,8 +1,13 @@
-###### Usability Testing 
+# Usability Testing 
 
-##### What are the identified roles in the system?
+### 1.  What are the identified roles in the system?
 
-The roles identified in the system are student, teacher, and admin. They are the important parts in the system.  
+Ans: The roles identified in the system are student, instructor, and admin.  
+#### Student:
+* Should be able to view the registered courses.
+* Should be able to view the codeword for a particular course by clicking 'view codeword' button.
+
+ 
 
 ##### What are the tasks that need to be tested? What is the role (or roles) that are associated with each task?
 
