@@ -47,6 +47,15 @@ If the rating is 3, then it is said that the student has accomplished this task 
    * Follow up questions to the student:                 
        * Are you able to find the 'View codeword' button beside the course name?
        * Are you able to view the codeword as soon as clicking on the 'View codeword' button?
+* Are students able to log out from the application?     
+    * Steps for the student to accomplish this task:
+        * After logging in to the application, you will be directed to your homepage.
+        * At the top right corner, you will find 'Log out' button. By clicking on the 'Log out' button, you will be logged out from your homepage and will be redirected to the login page.   
+   * Task accomplishment:             
+       * If the student successfully log out from the application, then the task is said to be accomplished.
+   * Follow up questions to the student:                 
+       * Are you able to find the 'Log out' button at the top right corner?
+       * Are you able to redirect to the login page as soon as clicking on the 'Log out' button?
 
 **Tasks for instructor:**
 * Are instructors able to register for the given application?     
