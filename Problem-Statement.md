@@ -1,5 +1,5 @@
 ## Problem Statement 
- The project is to generate unique code words for the students to take surveys at the beginning and end of the course. The code words generated should be invisible to the instructor but it should show some checked box that the code word is generated for a particular student.Also admin is not able to make sure that how many students have picked up the codeword.
+ The project is to generate unique code words for the students to take surveys at the beginning and end of the course. The code words generated should be invisible to the instructor.It will show the ratio that how many students have received codeword to instructor.Also admin is not able to make sure that how many students have picked up the codeword.
  
  The main problem with the current project is that while distributing the codeword through paper to students, there are many chances that a student can lose the code word and also cannot retrieve the code word or memorize when it is needed. When students are instructed to email themselves their code word at the end of the course, sometimes they may not be able to find the email which consists the code word. Also, admin role is not determined in the current project.   
 
