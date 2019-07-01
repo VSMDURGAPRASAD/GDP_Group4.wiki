@@ -16,7 +16,7 @@ Ans: The roles identified in the system are student, instructor, and admin.
 ##### What are the tasks that need to be tested? What is the role (or roles) that are associated with each task?
              
 We need to do testing in phases like:  
-|  Sl. No  |                   Test Cases                                    |    Roles      |
+|  Sl. No  |                   Test Cases                                    |    Roles      |       |
 | ------- |-------------------------------------------------------------------| ---------------------|-------------------| 
 
 * Test the Functionality of the student: When a student tries to login with his/her credentials, a unique code word must generate and he/she should be able to see only his code word. 
