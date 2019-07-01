@@ -38,5 +38,14 @@ If the rating is 3, then it is said that the student has accomplished this task 
        * Are you able to fill the fields enter a new password and confirm password when you click on reset password link?
        * Are you able to login with the new password?
        * How many ratings would you give for this task on a scale of 1 to 5?
+* Are students able to view the codeword for a particular course?     
+    * Steps for the user to accomplish this task:
+        * After logging in to the application, you will find the 'View codeword' button beside that particular course.  
+        * By clicking on the 'View codeword' button, you will be able to view the codeword of that course.   
+   * Task accomplishment:             
+       * If the student is able to view the codeword for a particular course, then the task is said to be accomplished.
+   * Follow up questions to the student:                 
+       * Are you able to find the 'View codeword' button beside the course name?
+       * Are you able to view the codeword as soon as clicking on the 'View codeword' button?
 
       
