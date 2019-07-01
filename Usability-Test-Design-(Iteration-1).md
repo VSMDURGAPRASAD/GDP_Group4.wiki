@@ -1,7 +1,7 @@
 # Usability Test Design 
 **Tasks for student:**               
 * Are students able to register for the given application?     
-    * Steps for the user to accomplish this task:
+    * Steps for the student to accomplish this task:
         * When you open the application, you will be navigated to the login page and at the bottom, you can find "Doesn't have an account? Register.". By clicking on "Register" button, you will be navigated to the registration page where you will find the fields to enter the full name, email id, password and confirm password fields.
         * After filling all those fields, click on the 'Register' button. Verification will be done and if it is a success, then your account will be created successfully. If it is a failure, your account is not created which may be due to some reasons like you may not give unique email id or password and confirm password fields doesn't match, etc. 
    * Task accomplishment:             
@@ -14,7 +14,7 @@ If the rating is 3, then it is said that the student has accomplished this task 
        * Are you able to fill the details without any difficulty?
        * How many ratings would you give for this task on a scale of 1 to 5?
 * Are students able to log in to the given application?     
-    * Steps for the user to accomplish this task:
+    * Steps for the student to accomplish this task:
         * When you open the application, you will be navigated to the login page in which you can find the fields to enter email id and password.  
         * After filling all those fields, click on the 'Login' button. Validation will be done and if it is a success, then you will be navigated to your homepage. Otherwise, you will get an error message indicating that you have entered invalid email id or password.   
    * Task accomplishment:             
@@ -23,7 +23,7 @@ If the rating is 3, then it is said that the student has accomplished this task 
        * Are you able to read and fill all the details in the displayed page without any difficulty?
        * Are you able to redirect to the homepage soon after clicking the 'Login' button?
 * Are students able to reset the password?     
-    * Steps for the user to accomplish this task:
+    * Steps for the student to accomplish this task:
         * When you open the application, you will be navigated to the login page in which you can find the fields to enter email id and password.  
         * If you don't remember your password, you can click on 'Forgot password?' link, then you will be asked to enter your email id. A password reset link will be sent your email id which was provided during registration. 
         * By clicking on that link, you will be navigated to a page where you will be asked to enter a new password and confirm a new password. By clicking on 'Submit' button, you will be able to login with the new password.
@@ -39,7 +39,7 @@ If the rating is 3, then it is said that the student has accomplished this task 
        * Are you able to login with the new password?
        * How many ratings would you give for this task on a scale of 1 to 5?
 * Are students able to view the codeword for a particular course?     
-    * Steps for the user to accomplish this task:
+    * Steps for the student to accomplish this task:
         * After logging in to the application, you will find the 'View codeword' button beside that particular course.  
         * By clicking on the 'View codeword' button, you will be able to view the codeword of that course.   
    * Task accomplishment:             
@@ -47,5 +47,20 @@ If the rating is 3, then it is said that the student has accomplished this task 
    * Follow up questions to the student:                 
        * Are you able to find the 'View codeword' button beside the course name?
        * Are you able to view the codeword as soon as clicking on the 'View codeword' button?
+
+**Tasks for instructor:**
+* Are instructors able to register for the given application?     
+    * Steps for an instructor to accomplish this task:
+        * When you open the application, you will be navigated to the login page and at the bottom, you can find "Doesn't have an account? Register.". By clicking on "Register" button, you will be navigated to the registration page where you will find the fields to enter the full name, email id, password and confirm password fields.
+        * After filling all those fields, click on the 'Register' button. Verification will be done and if it is a success, then your account will be created successfully. If it is a failure, your account is not created which may be due to some reasons like you may not give unique email id or password and confirm password fields doesn't match, etc. 
+   * Task accomplishment:             
+       * If an instructor registered successfully without facing any difficulties while filling all the fields, then the task is said to be accomplished.
+       * If the rating given by an instructor is 4 or 5, then it is said that he/she has accomplished this task easily.
+If the rating is 3, then it is said that he/she has accomplished this task in a moderate way. If the rating is 1 or 2, then it is said that he/she has accomplished this task harder.
+   * Follow up questions to the instructor:                 
+       * Are you able to read the displayed page without any difficulty?
+       * Are you able to redirect to the registration page soon after clicking 'Register' link?
+       * Are you able to fill the details without any difficulty?
+       * How many ratings would you give for this task on a scale of 1 to 5?
 
       
