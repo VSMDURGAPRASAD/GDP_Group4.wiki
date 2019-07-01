@@ -9,7 +9,9 @@ Ans: The roles identified in the system are student, instructor, and admin.
 #### Instructor:
 * Should be able to create the courses and codeword sets.
 * Should be able to add or remove students for a particular course at any time.
- 
+#### Admin:
+* Should be able to accept or reject instructor requests.
+* Should be able to provide instructor privileges to the student who is acting as an instructor also. 
 
 ##### What are the tasks that need to be tested? What is the role (or roles) that are associated with each task?
 
