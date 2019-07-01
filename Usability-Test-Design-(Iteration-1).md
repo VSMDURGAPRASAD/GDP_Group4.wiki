@@ -95,5 +95,18 @@ If the rating is 3, then it is said that he/she has accomplished this task in a 
        * Are you able to fill the fields enter a new password and confirm password when you click on reset password link?
        * Are you able to login with the new password?
        * How many ratings would you give for this task on a scale of 1 to 5?
+* Are instructors able to create a new course?
+    * Steps for an instructor to accomplish this task:
+        * After logging in, you can find 'Create a new course' option in your dashboard.   
+        * By clicking on that option, you will be navigated to the page where you can find the fields to enter the course name, codeword set name, upload student file, start and end dates of the course, initial and final survey links. 
+        * After filling all the details, by clicking on the submit button, a new course will be created.
+   * Task accomplishment:             
+       * If the instructor created a new course successfully without facing any difficulties, then the task is said to be accomplished.
+       * If the rating given by the instructor is 4 or 5, then it is said that the instructor has accomplished this task easily. If the rating is 3, then it is said that the instructor has accomplished this task in a moderate way. If the rating is 1 or 2, then it is said that the instructor has accomplished this task harder.   
+   * Follow up questions to the instructor:                 
+       * Are you able to find a 'Create a new course' option in the homepage?
+       * Are you able to fill all the fields in the page when you click on 'Create a new course' option?
+       * Are you able to click on the submit button after filling all the details?
+       * How many ratings would you give for this task on a scale of 1 to 5? 
 
       
