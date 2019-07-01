@@ -22,5 +22,21 @@ If the rating is 3, then it is said that the student has accomplished this task 
    * Follow up questions to the student:                 
        * Are you able to read and fill all the details in the displayed page without any difficulty?
        * Are you able to redirect to the homepage soon after clicking the 'Login' button?
+* Are students able to reset the password?     
+    * Steps for the user to accomplish this task:
+        * When you open the application, you will be navigated to the login page in which you can find the fields to enter email id and password.  
+        * If you don't remember your password, you can click on 'Forgot password?' link, then you will be asked to enter your email id. A password reset link will be sent your email id which was provided during registration. 
+        * By clicking on that link, you will be navigated to a page where you will be asked to enter a new password and confirm a new password. By clicking on 'Submit' button, you will be able to login with the new password.
+   * Task accomplishment:             
+       * If the student login successfully with the new password without facing any difficulties while resetting the password, then the task is said to be accomplished.
+       * If the rating given by the student is 4 or 5, then it is said that the student has accomplished this task easily.
+If the rating is 3, then it is said that the student has accomplished this task in a moderate way. If the rating is 1 or 2, then it is said that the student has accomplished this task harder.   
+   * Follow up questions to the student:                 
+       * Are you able to find a 'Forgot password?' option in the login page?
+       * Are you able to enter your email id after clicking on 'Forgot password?' option?
+       * Are you able to click on the reset password link that is sent to your email id?
+       * Are you able to fill the fields enter a new password and confirm password when you click on reset password link?
+       * Are you able to login with the new password?
+       * How many ratings would you give for this task on a scale of 1 to 5?
 
       
