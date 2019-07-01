@@ -6,7 +6,9 @@ Ans: The roles identified in the system are student, instructor, and admin.
 #### Student:
 * Should be able to view the registered courses.
 * Should be able to view the codeword for a particular course by clicking 'view codeword' button.
-
+#### Instructor:
+* Should be able to create the courses and codeword sets.
+* Should be able to add or remove students for a particular course at any time.
  
 
 ##### What are the tasks that need to be tested? What is the role (or roles) that are associated with each task?
