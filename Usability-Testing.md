@@ -26,9 +26,9 @@ We need to do testing in phases like:
  ##### What is the role (or roles) that are associated with each task? For the tasks, put yourself in the position of the user.  What are you (as a user) trying to accomplish?  Separate individual tasks.  For example, a student registering for a class (and receiving their codeword) is a different task than a student retrieving their codeword for a class they've already registered for.
 |  Sl.No  |              Test cases                                       |   Roles      |             
 | ------- |-------------------------------------------------------------------| -------------| 
-|**1.**  |  Sign up to account  |  Student,Instructor,Admin|                                                               
-|**2.**  |  Login to account    | Student,Instructor,Admin         |  
-|**3.**  |  Logout from account |  Student,Instructor,Admin      |
+|**1.**  |  Sign up  |  Student,Instructor|                                                               
+|**2.**  |  Login    | Student,Instructor        |  
+|**3.**  |  Logout   |  Student,Instructor     |
 |**4.**  | Creation of class  |   Instructor    |
 |**5.**  | Deletion of class   |  Instructor    |
 |**6.**  | Need to register to students in course  |  Instructor    |
