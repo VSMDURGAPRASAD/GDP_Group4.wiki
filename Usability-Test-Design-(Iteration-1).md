@@ -176,6 +176,11 @@ If the rating is 3, then it is said that he/she has accomplished this task in a 
          * You can find accept and reject options beside particular instructor request.
          * By clicking on the reject option, admin can successfully reject the instructor.
 
+* Task accomplishment:
+         * If the admin rejects an instructor successfully from the course without facing any difficulties, then the task is said to be accomplished.
+    * Follow up questions to the instructor:
+         * Are you able to find instructor requests in your dashboard?
+         * Are you able to click on the reject button beside particular instructor email id?
 
 
             
