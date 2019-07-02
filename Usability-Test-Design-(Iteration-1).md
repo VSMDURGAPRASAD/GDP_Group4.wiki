@@ -154,13 +154,15 @@ If the rating is 3, then it is said that he/she has accomplished this task in a 
          * Are you able to click on the particular course from which you want to remove a student?  
          * Are you able to view and click the 'Remove' button beside particular student?  
 
-**Tasks for student:**
+**Tasks for Admin:**
   
   * Is admin able to accept instructor request?
 
       * Steps for an admin to accomplish this task:
+         * After logging in, you can find instructor requests in your dashboard.
+         * You can find accept and reject options beside particular instructor request.
 
-
+            
 
  
 
