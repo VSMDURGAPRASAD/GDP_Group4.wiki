@@ -169,6 +169,13 @@ If the rating is 3, then it is said that he/she has accomplished this task in a 
          * Are you able to find instructor requests in your dashboard?
          * Are you able to click on the accept button beside particular instructor email id?
 
+* Is admin able to reject instructor request?
+
+    * Steps for an admin to accomplish this task:
+         * After logging in, you can find instructor requests in your dashboard.
+         * You can find accept and reject options beside particular instructor request.
+         * By clicking on the reject option, admin can successfully reject the instructor.
+
 
 
             
