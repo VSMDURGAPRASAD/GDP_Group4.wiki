@@ -178,6 +178,17 @@ If the rating is 3, then it is said that he/she has accomplished this task in a 
     * Follow up questions to the instructor:
          * Are you able to find instructor requests in your dashboard?
          * Are you able to click on the reject button beside particular instructor email id?
+* Is admin able to delete existing instructor account?
+
+    * Steps for an admin to accomplish this task:
+         * After logging in, you can find instructor accounts in your dashboard.
+         * You can find delete option beside particular instructor name.
+         * By clicking on the delete option, admin can successfully delete the instructor.
+    * Task accomplishment:
+         * If the admin deletes an instructor successfully without facing any difficulties, then the task is said to be accomplished.
+    * Follow up questions to the instructor:
+         * Are you able to find instructor accounts in your dashboard?
+         * Are you able to click on the delete button beside particular instructor account?
 
 
             
