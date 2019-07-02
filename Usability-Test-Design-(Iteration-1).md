@@ -119,5 +119,18 @@ If the rating is 3, then it is said that he/she has accomplished this task in a 
          * Are you able to find all the courses on the homepage?
          * Are you able to click on the particular course in which you want to add a student?
          * Are you able to view and click the 'Add' button beside student heading?
-         * Are you able to enter student email id and then click on the 'Add' button?
+         * Are you able to enter student email id and then click on the 'Add' button?     
+* Are instructors able to remove specific student from that particular course?
+    * Steps for an instructor to accomplish this task:  
+         * After logging in, you can find course names. From those select particular course in which you want to remove particular student.  
+         * After clicking the course name, you can find already registered students and beside the student names, you will find 'Remove' button.  
+         * By clicking on the 'Remove' button, you can successfully remove that student from the course.  
+    * Task accomplishment:  
+         * If the instructor remove that student successfully from the course without facing any difficulties, then the task is said to be accomplished.  
+    * Follow up questions to the instructor:  
+         * Are you able to find all the courses in the homepage?  
+         * Are you able to click on the particular course from which you want to remove a student?  
+         * Are you able to view and click the 'Remove' button beside particular student?  
+ 
+
       
