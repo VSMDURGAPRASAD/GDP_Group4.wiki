@@ -108,5 +108,16 @@ If the rating is 3, then it is said that he/she has accomplished this task in a 
        * Are you able to fill all the fields in the page when you click on 'Create a new course' option?
        * Are you able to click on the submit button after filling all the details?
        * How many ratings would you give for this task on a scale of 1 to 5? 
-
+* Are instructors able to add the specific student to that particular course?
+    * Steps for an instructor to accomplish this task:
+         * After logging in, you can find course names. From those select particular course in which you want to add a particular student.
+         * After clicking the course name, you can find already registered students, and beside student heading you can find 'Add' button.
+         * By clicking on the add button, you will be asked to enter the particular student email id and then click on the 'Add' button which will successfully add a student to that course.
+    * Task accomplishment:
+         * If the instructor added that student successfully to a course without facing any difficulties, then the task is said to be accomplished.
+    * Follow up questions to the instructor:
+         * Are you able to find all the courses on the homepage?
+         * Are you able to click on the particular course in which you want to add a student?
+         * Are you able to view and click the 'Add' button beside student heading?
+         * Are you able to enter student email id and then click on the 'Add' button?
       
