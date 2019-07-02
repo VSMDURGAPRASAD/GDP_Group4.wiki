@@ -161,6 +161,7 @@ If the rating is 3, then it is said that he/she has accomplished this task in a 
       * Steps for an admin to accomplish this task:
          * After logging in, you can find instructor requests in your dashboard.
          * You can find accept and reject options beside particular instructor request.
+         * By clicking on the accept option, admin can successfully accept the instructor and give privileges to him/her.
 
             
 
