@@ -160,6 +160,9 @@ If the rating is 3, then it is said that he/she has accomplished this task in a 
          * At the top right corner, you will find 'Log out' button. By clicking on the 'Log out' button, you will be logged out from your homepage and will be redirected to the login page.
  * Task accomplishment:
          * If the instructor successfully log out from the application, then the task is said to be accomplished.
+ * Follow up questions to the student:
+         * Are you able to find the 'Log out' button at the top right corner?
+         * Are you able to redirect to the login page as soon as clicking on the 'Log out' button?
 
 
 **Tasks for Admin:**
