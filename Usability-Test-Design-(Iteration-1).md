@@ -158,6 +158,8 @@ If the rating is 3, then it is said that he/she has accomplished this task in a 
      * Steps for an instructor to accomplish this task:                  
          * After logging in to the application, you will be directed to your homepage.
          * At the top right corner, you will find 'Log out' button. By clicking on the 'Log out' button, you will be logged out from your homepage and will be redirected to the login page.
+ * Task accomplishment:
+         * If the instructor successfully log out from the application, then the task is said to be accomplished.
 
 
 **Tasks for Admin:**
