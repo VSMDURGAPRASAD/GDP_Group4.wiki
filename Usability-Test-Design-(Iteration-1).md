@@ -153,6 +153,9 @@ If the rating is 3, then it is said that he/she has accomplished this task in a 
          * Are you able to find all the courses in the homepage?  
          * Are you able to click on the particular course from which you want to remove a student?  
          * Are you able to view and click the 'Remove' button beside particular student?  
+
+*tasks for Admin:
+
  
 
       
