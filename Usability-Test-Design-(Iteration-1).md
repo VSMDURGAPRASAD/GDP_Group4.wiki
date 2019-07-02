@@ -158,6 +158,8 @@ If the rating is 3, then it is said that he/she has accomplished this task in a 
   
   * Is admin able to accept instructor request?
 
+      * Steps for an admin to accomplish this task:
+
 
 
  
