@@ -27,9 +27,9 @@ We need to do testing in phases like:
 |  Sl.No  |              Test cases                                       |   Roles      |             
 | ------- |-------------------------------------------------------------------| -------------| 
 |**1.**  |  Sign up  |  Student,Instructor|                                                               
-|**2.**  |  Login    | Student,Instructor        |  
-|**3.**  |  Logout   |  Student,Instructor     |
-|**4.**  | Forget Password | Student,Instructor    |
+|**2.**  |  Login    | Student,Instructor,Admin        |  
+|**3.**  | Forget Password | Student,Instructor    |
+|**4.**  |  Logout   |  Student,Instructor,Admin     |
 |**5.**  |View the code words to particular course| Student|
 |**6.**  |Create a new course| Instructor|
 |**7.**  |Remove a  course| Instructor|
