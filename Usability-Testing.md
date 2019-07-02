@@ -38,12 +38,6 @@ We need to do testing in phases like:
 |**10.** |Admin  accept instructor request|Admin|
 |**11.** |Admin  reject instructor request|Admin|
 |**12.** |Admin delete existing instructor account|Admin|
- * The first task is input validation which is considered to be somewhat easy and the roles associated with this task are student, teacher and admin.
- * The second task is creation of a class which is done by the teacher and this is considered as the easy task.
- * The next task is student registering for a course which involves student and teacher and the complexity of task is considered as medium.
- * The next task is generating unique codewords for students which is considered as somewhat hard and the role associated with this is teacher as he/she is the one who generates codewords.
- * The next task is receiving codeword by the student and this task is considered as easy.
-
 ##### For each task, define success and failure in testing the prototype. This goes beyond just the functionality working in the prototype; you've been asked by the client to consider things like signifiers, hints and ability to complete a task without instructions.
 
 * In every phase we need to check the code generation to be unique. Most of the cases it can be failure. We need to focus more on the generation of codewords.
