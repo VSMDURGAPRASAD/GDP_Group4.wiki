@@ -178,7 +178,7 @@ If the rating is 3, then it is said that he/she has accomplished this task in a 
     * Follow up questions to the instructor:
          * Are you able to find instructor requests in your dashboard?
          * Are you able to click on the reject button beside particular instructor email id?
-* Is admin able to delete existing instructor account?
+* Is admin able to delete existing instructor account?  
 
     * Steps for an admin to accomplish this task:
          * After logging in, you can find instructor accounts in your dashboard.
@@ -188,7 +188,19 @@ If the rating is 3, then it is said that he/she has accomplished this task in a 
          * If the admin deletes an instructor successfully without facing any difficulties, then the task is said to be accomplished.
     * Follow up questions to the instructor:
          * Are you able to find instructor accounts in your dashboard?
-         * Are you able to click on the delete button beside particular instructor account?
+         * Are you able to click on the delete button beside particular instructor account?  
+
+* Is admin able to log out from the application?
+
+     * Steps for an admin to accomplish this task:
+         * After logging in to the application, you will be directed to your homepage.
+         * At the top right corner, you will find 'Log out' button. By clicking on the 'Log out' button, you will be logged out from your homepage and will be redirected to the login page.
+     * Task accomplishment:
+         * If the admin successfully log out from the application, then the task is said to be accomplished.
+     * Follow up questions to the student:
+         * Are you able to find the 'Log out' button at the top right corner?
+         * Are you able to redirect to the login page as soon as clicking on the 'Log out' button?
+
 
 
             
