@@ -1,56 +1,59 @@
 # Usability Testing 
 
-### 1.  What are the identified roles in the system?
+#### 1.  What are the identified roles in the system?
 
 Ans: The roles identified in the system are student, instructor, and admin.  
 #### Student:
 * Should be able to view the registered courses.
 * Should be able to view the codeword for a particular course by clicking 'view codeword' button.
 #### Instructor:
+* should be able to view all the courses.
 * Should be able to create the courses and codeword sets.
 * Should be able to add or remove students for a particular course at any time.
 #### Admin:
 * Should be able to accept or reject instructor requests.
 * Should be able to provide instructor privileges to the student who is acting as an instructor also. 
 
-##### What are the tasks that need to be tested? What is the role (or roles) that are associated with each task?
-             
-We need to do testing in phases like:  
+#### 2. What are the tasks that need to be tested? What is the role (or roles) that are associated with each task?
+                                                       
 
-* Test the Functionality of the student: When a student tries to login with his/her credentials, a unique code word must generate and he/she should be able to see only his code word. 
-* Test the Functionality of a instructor: In this role instructor should be able to add and delete the students. She/he should not be able to see the codeword that is generated to the student but generates the codeword.
-* Test the functionality of an admin: In this role they should have the total access of the application.
-* Test the functionality of all buttons(add, delete, cancel).  
-* Test the functionality of Gmail verification: Gmail that is entered by anyone must be unique. 
-* Need to test the overall functionality of a page. 
- ##### What is the role (or roles) that are associated with each task? For the tasks, put yourself in the position of the user.  What are you (as a user) trying to accomplish?  Separate individual tasks.  For example, a student registering for a class (and receiving their codeword) is a different task than a student retrieving their codeword for a class they've already registered for.
 |  Sl.No  |              Test cases                                       |   Roles      |             
 | ------- |-------------------------------------------------------------------| -------------| 
 |**1.**  |  Sign up  |  Student,Instructor|                                                               
 |**2.**  |  Login    | Student,Instructor,Admin        |  
 |**3.**  | Forget Password | Student,Instructor    |
 |**4.**  |  Logout   |  Student,Instructor,Admin     |
-|**5.**  |View the code words to particular course| Student|
+|**5.**  |View the codeword of particular course| Student|
 |**6.**  |Create a new course| Instructor|
 |**7.**  |Remove a  course| Instructor|
-|**8.**  | Add Student to  particular course |Instructor|
-|**9.** | Remove Student to  particular course |Instructor|
-|**10.** |Admin  accept instructor request|Admin|
-|**11.** |Admin  reject instructor request|Admin|
-|**12.** |Admin delete existing instructor account|Admin|
-##### For each task, define success and failure in testing the prototype. This goes beyond just the functionality working in the prototype; you've been asked by the client to consider things like signifiers, hints and ability to complete a task without instructions.
+|**8.**  | Add Student to particular course |Instructor|
+|**9.** | Remove Student from particular course |Instructor|
+|**10.** | Add a codeword set |Instructor, Admin|
+|**11.** |Accepting instructor request|Admin|
+|**12.** |Rejecting instructor request|Admin|
+|**13.** |Deleting existing instructor account|Admin|
+|**14.** |Add other admins|Admin|
 
-* In every phase we need to check the code generation to be unique. Most of the cases it can be failure. We need to focus more on the generation of codewords.
-* E-mail verification should be done and there should be unique email when you register.
-* It has a good logout signifier Which shows to logout.
-* It has good hint to enter the email and password. If you’re the instructor, you can Check in the Checkbox provided so that you will register as an instructor. 
-* Students can see the course names on the top.
-* It has given hints like if you entered an existing email that you already registered, show that the user already registered.
-* If user enter wrong credentials, it should show a message "Invalid username or password" which is considered as a good hint.
-* Instructor can choose codeword as their need.
-* We can able to add Instructor to add classes and students in course.
-* We can add the courses .
-* We can able generate the large set of code words.
+#### 3. For each task, define success and failure in testing the prototype.
+
+#### Success:
+* If the students and instructors did sign up without any issues.
+* If the users (students, instructors, and admin) log in successfully without facing any difficulties.
+* If the students are able to view the unique codeword.
+* If the instructors are able to add or remove students from a particular course.
+* If the instructors are able to create a course.
+* If the instructors and admin are able to create a codeword set.
+* If the admin is able to accept or reject instructor request.
+* If the admin is able to remove instructor or delete inactive accounts.
+* If our user interface works on any screen irrespective of its size.
+
+#### Failure:
+* If we allow student or instructor to give email id while sign up which is already in use.
+* If two or more students in the class get the same codeword.
+* If the admin or instructor is able to view the codeword of the student.
+* If our user design doesn't work well in different screen sizes.
+* If the student is not able to view codeword for a particular course.
+
 
 
 
