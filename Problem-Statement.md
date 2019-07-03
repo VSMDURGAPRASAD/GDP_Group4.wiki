@@ -7,7 +7,7 @@ The project is to generate unique code words for the students to take surveys at
  
 Problems with the existing prototypes:
 
-* while generating the code words, there is the limitation of the code word set.
+* While generating the code words, there is the limitation of the code word set.
 * The instructor is not able to add or delete classes and to add students for a particular course.
 * The instructor and client don't know how many students who have picked up the code word. 
 * The client has no idea that how strong the created password is. 
