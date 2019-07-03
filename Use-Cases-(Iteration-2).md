@@ -111,7 +111,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Admin         
 **Level:** User Goal      
 **Scope:** System  
-**Story:** Admin has to log in with his/her credentials(FR 2.2). After authentication, the home page will be displayed(FR 2.5). By clicking on the 'Add instructor' button, admin can find the list of requests that are sent by the users during signup(FR 3.3). From that list, by clicking on the 'Add' button beside the Email Id, the admin can add instructor(FR 5.6).   
+**Story:** Admin has to log in with his/her credentials(FR 2.2). After authentication, the home page will be displayed(FR 2.5). By clicking on the 'Add instructor' button, admin can find the list of requests that are sent by the users during signup(FR 3.1). From that list, by clicking on the 'Add' button beside the Email Id, the admin can add instructor.   
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Add%20instructor.jpeg)
 
@@ -130,7 +130,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Admin         
 **Level:** User Goal      
 **Scope:** System  
-**Story:** Admin has to log in with his/her credentials(FR 2.3). After authentication, the home page will be displayed(FR 2.5). By clicking on the 'Add' button beside codeword set, the admin will be directed to enter codeword set name and by clicking on 'Add' button, the codeword set is added (FR 3.1).
+**Story:** Admin has to log in with his/her credentials(FR 2.3). After authentication, the home page will be displayed(FR 2.5). By clicking on the 'Add' button beside codeword set, the admin will be directed to enter codeword set name and by clicking on 'Add' button, the codeword set is added (FR 3.2).
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/cosewordset.jpeg)
 
 ### Use Case - 15
@@ -138,7 +138,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Admin   
 **Level:** User Goal  
 **Scope:** System  
-**Story:** Admin has to log in with his/her credentials(FR 2.3). After authentication, the home page will be displayed(FR 2.5). By clicking on the 'Delete' button beside codeword set, the admin will be directed to enter codeword set name and by clicking on 'Delete' button, the codeword set is deleted(FR 3.2).
+**Story:** Admin has to log in with his/her credentials(FR 2.3). After authentication, the home page will be displayed(FR 2.5). By clicking on the 'Delete' button beside codeword set, the admin will be directed to enter codeword set name and by clicking on 'Delete' button, the codeword set is deleted(FR 3.3).
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/codewordsetdelete.jpeg) 
 
 ### Use Case - 16                
@@ -146,7 +146,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Admin               
 **Scope:** System                           
 **Level:** Primary                        
-**Story:** Admin will remove the invalid and inactive accounts from a database(FR 3.4). So that only active accounts are available in the system.                      
+**Story:** Admin will remove the invalid and inactive accounts from a database(FR 3.5). So that only active accounts are available in the system.                      
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Inactiveaccounts.JPG) 
 
@@ -156,7 +156,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Student or Instructor or Admin      
 **Scope:** System          
 **Level:** Primary    
-**Story:** Every user who had logged in should log out when they complete their work(5.8,4.13,3.6). When the user clicks on the logout button, if the logout is successfully done then they should get a message that "You are logged out successfully" and then return to the login page.
+**Story:** Every user who had logged in should log out when they complete their work(5.7,4.16,3.9). When the user clicks on the logout button, if the logout is successfully done then they should get a message that "You are logged out successfully" and then return to the login page.
    
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/logout.PNG)   
 
@@ -176,14 +176,14 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Student         
 **Level:** User Goal      
 **Scope:** System       
-**Story:** Student can see his/her current enrolled courses and previously enrolled courses or completed courses if any(FR 5.2, 5.3).
+**Story:** Student can see his/her current enrolled courses and previously enrolled courses or completed courses if any(FR 5.2).
 
 ### Use Case -20
 **Title(Goal):** Student survey         
 **Primary Actor:** Student         
 **Level:** User Goal      
 **Scope:** System       
-**Story:** Student can see his/her current enrolled course surveys when posted by instructor and ready(FR 5.7).
+**Story:** Student can see his/her current enrolled course surveys when posted by instructor and ready(FR 5.6).
 
 ### Use Case -21
 **Title(Goal):** Codeword rules and regulations         
@@ -197,7 +197,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Admin          
 **Level:** User Goal      
 **Scope:** System       
-**Story:** An admin can add another admin.     
+**Story:** An admin can add another admin.(FR 3.10)    
 
 
 
