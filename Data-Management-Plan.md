@@ -63,8 +63,8 @@ var user_log_details = new Schema({
    
 #### Courses:
 var courses = new Schema({   
-     course_name : {type : String, required : true}, 
-     email_course : {type : String,required : true}
+     course_name : {type : String, required : true},       
+     email_course : {type : String,required : true},       
      start_date : {type : Date},    
      end_date : {type : Date},   
      initial_survey : {type : String},   
