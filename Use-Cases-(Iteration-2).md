@@ -24,7 +24,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actors:** Admin, Instructor, Student.              
 **Scope:** System         
 **Level**: User Goals                  
-**Story:** Every user must enter the login credentials in order to enter to their respective home pages(FR 2.1,2.2,2.3). After entering login credentials, validation is done for the credentials entered (FR 1.4). If the validation succeeds, then the user is allowed to enter the home page (FR 2.5). If the validation fails, then the user is redirected to enter the credentials again(FR 2.4,2.5,2.6). The system will show the password only when the user requested to see it(FR 2.8 )
+**Story:** Every user must enter the login credentials in order to enter to their respective home pages(FR 2.1,2.2,2.3). After entering login credentials, validation is done for the credentials entered (FR 2.4). If the validation succeeds, then the user is allowed to enter the home page (FR 2.5). If the validation fails(FR 2.6), then the user is redirected to enter the credentials again(FR 2.1,2.2,2.3).
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Log%20in%20use%20case.png)
 
@@ -33,7 +33,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Title(Goal):** Forgot password    
 **Primary Actor:** Student, instructor, admin   
 **Level:** User Goal    
-**Story:** Forgot password option will be available in the login page (FR 2.7). When a user clicks on the forgot password button, they will be asked to enter their Email Id(FR 2.9). Then a link will be sent to the user email account to enter a new password(FR 2.8). The user will now be able to log in with the email id and the new password (FR 2.1, 2.2, 2.3).
+**Story:** Forgot password option will be available in the login page (FR 2.7). When a user clicks on the forgot password button, they will be asked to enter their Email Id(FR 2.8). Then a link will be sent to the user email account to enter a new password(FR 2.8). The user will now be able to log in with the email id and the new password (FR 2.1, 2.2, 2.3).
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/forgot%20password.png)
 
