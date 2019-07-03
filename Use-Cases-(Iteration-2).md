@@ -190,6 +190,14 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Admin, and Instructor         
 **Level:** User Goal      
 **Scope:** System       
-**Story:** Code words are not repetitive and should not be the same. They should not consist of a combination of both lower case and upper case letters(FR 6.1, 6.2).
+**Story:** Code words are not repetitive and should not be the same. They should not consist of a combination of both lower case and upper case letters(FR 6.1, 6.2).  
+
+### Use Case -22
+**Title(Goal):** Admin add another Admin           
+**Primary Actor:** Admin          
+**Level:** User Goal      
+**Scope:** System       
+**Story:** An admin can add another admin.     
+
 
 
