@@ -41,7 +41,7 @@ A  functional requirement defines a function of a system or its component. Funct
 |  4.4    | The system SHALL allow the instructor to delete the students.|9| |
 |  4.5    | The system SHALL allow the instructor to create a code Word set.       |   10              |
 |  4.6    | The system SHALL allow the instructor to edit a code Word set.       |   10              |                   
-|  4.7    | The system SHALL allow the instructor to give the course name while course creation.  | 8   | 
+|  4.7    | The system SHALL allow the instructor to give the course name while course creation.  | 6   | 
 |  4.8   | The system SHALL allow the instructor to provide initial and final survey links for the course.|6|  |  
 |  4.9   | The system SHALL allow the instructor to provide start and end dates for the course.|6|  | 
 |  4.10   | The system SHALL allow the instructor to provide the list of students for the course.|6|  |                 
@@ -55,7 +55,7 @@ A  functional requirement defines a function of a system or its component. Funct
 |  5.1    |The system SHALL show the students a list of enrolled courses. |        19           |                  |
 |  5.2    |The system SHALL allow the students to check previously enrolled courses and their corresponding codeword.|19||
 |  5.3    |The system SHALL allow the students to get a codeword from the student dashboard.|      5       |             |
-|  5.4    |The system SHALL  give acknowledgment to the instructors when students click on 'get the codeword' button  |  5    
+|  5.4    |The system SHALL  give acknowledgment to the instructors when students click on 'get the codeword' button  |  5  |  
 |  5.5    |The system SHALL allow students to apply for instructor privileges.|        12             |                 |      
 |  5.6    |The system SHALL allow the students to click on the survey links at the beginning and end of the course|20|  |   
 |  5.7    |The system SHALL allow the students to log out.  |       17              |                   |   
