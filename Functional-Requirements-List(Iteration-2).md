@@ -16,14 +16,14 @@ A  functional requirement defines a function of a system or its component. Funct
 |**2.**   |**Login functional requirements for users**                       |                      |                   | 
 | 2.1     |The system SHALL allow the student to log in.                  |              3, 4        |                   | 
 | 2.2     |The system SHALL allow the instructor to login.                    |     3, 4             |                   |
-|  2.3    |The system SHALL accept the login credentials of students.         |           3          |                  |
-|  2.4    |The system SHALL accept the login credentials of instructors.       |           3          |                  |
 | 2.3     |The system SHALL allow the admin to login.                         |   3, 4               |                   |
-| 2.4     |The system SHALL validate the credentials using the credentials stored in the database. |3
-| 2.5     |The system SHALL redirect to the respective homepage based on the user.|      3            |                  |  
-| 2.6     |The system SHALL show an error message if the user entered invalid credentials.|   3       |                  |
-| 2.7     |The system SHALL provide forgot password option to set a new password.   |   11              |                |
-| 2.8     |The system SHALL allow the user to enter Email Id when the user clicks on forgot password     |4        |
+| 2.4    |The system SHALL accept the login credentials of students.         |           3          |                  |
+| 2.5    |The system SHALL accept the login credentials of instructors.       |           3          |                  |
+| 2.6    |The system SHALL validate the credentials using the credentials stored in the database. |3
+| 2.7     |The system SHALL redirect to the respective homepage based on the user.|      3            |                  |  
+| 2.8     |The system SHALL show an error message if the user entered invalid credentials.|   3       |                  |
+| 2.9     |The system SHALL provide forgot password option to set a new password.   |   11              |                |
+| 2.10    |The system SHALL allow the user to enter Email Id when the user clicks on forgot password     |4        |
 |**3.**  |**Admin functional requirements**                                  |                      |                   |
 |  3.1   |The system SHALL allow admin to give instructor privileges to those requested for access.|  12     |      |  |     
 |  3.2   |The system SHALL  allow admin to add the codeword set.                   |     14   |                  |  
