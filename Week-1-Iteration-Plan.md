@@ -1,1 +1,1 @@
-## Week 1 Iteration Plan
+## Week 1 Iteration Plan (August 21 - August 23)
