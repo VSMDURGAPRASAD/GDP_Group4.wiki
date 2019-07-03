@@ -24,7 +24,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actors:** Admin, Instructor, Student.              
 **Scope:** System         
 **Level**: User Goals                  
-**Story:** Every user must enter the login credentials in order to enter to their respective home pages(FR 2.1,2.2,2.3). After entering login credentials, validation is done for the credentials entered (FR 2.4). If the validation succeeds, then the user is allowed to enter the home page (FR 2.5). If the validation fails(FR 2.6), then the user is redirected to enter the credentials again(FR 2.1,2.2,2.3).
+**Story:** Every user must enter the login credentials in order to enter to their respective home pages(FR 2.1,2.2,2.3). After entering login credentials, validation is done for the credentials entered (FR 2.6). If the validation succeeds, then the user is allowed to enter the home page (FR 2.7). If the validation fails(FR 2.8), then the user is redirected to enter the credentials again(FR 2.1,2.2,2.3).
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Log%20in%20use%20case.png)
 
@@ -33,7 +33,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Title(Goal):** Forgot password    
 **Primary Actor:** Student, instructor, admin   
 **Level:** User Goal    
-**Story:** Forgot password option will be available in the login page (FR 2.7). When a user clicks on the forgot password button, they will be asked to enter their Email Id(FR 2.8). Then a link will be sent to the user email account to enter a new password(FR 2.8). The user will now be able to log in with the email id and the new password (FR 2.1, 2.2, 2.3).
+**Story:** Forgot password option will be available in the login page (FR 2.9). When a user clicks on the forgot password button, they will be asked to enter their Email Id(FR 2.10). Then a link will be sent to the user email account to enter a new password(FR 2.10). The user will now be able to log in with the email id and the new password (FR 2.1, 2.2, 2.3).
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/forgot%20password.png)
 
@@ -54,7 +54,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Instructor         
 **Level:** User Goal      
 **Scope:** System     
-**Story:** Instructor has to login with his/her credentials(FR 2.2). Then the instructor will be directed to the home page (FR 2.5),if you  click on add course (FR 4.1), then it will direct to page that has course name, code word set name, initial survey,starting survey and then submit(FR 4.8).  
+**Story:** Instructor has to login with his/her credentials(FR 2.2). Then the instructor will be directed to the home page (FR 2.7),if you  click on add course (FR 4.1), then it will direct to page that has course name, code word set name, initial survey,starting survey and then submit(FR 4.8).  
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/addingcourse.JPG)
 
@@ -64,7 +64,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Instructor         
 **Level:** User Goal      
 **Scope:** System     
-**Story:** Instructor has to login with his/her credentials(FR 2.2). Then the instructor will be directed to the home page where you will find an Courses button(FR 2.5). If you click on Courses then you will direct to a page that has courses tab and actions tab,then in actions we have edit and delete buttons if you click on delete then you need to confirm the delete, your Course will delete(FR 4.2).Then it will redirect to the home page(FR 2.5).
+**Story:** Instructor has to login with his/her credentials(FR 2.2). Then the instructor will be directed to the home page where you will find an Courses button(FR 2.7). If you click on Courses then you will direct to a page that has courses tab and actions tab,then in actions we have edit and delete buttons if you click on delete then you need to confirm the delete, your Course will delete(FR 4.2).Then it will redirect to the home page(FR 2.5).
  ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/deletecourse.JPG)
 
 
@@ -72,7 +72,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Title(Goal):** Add a student to a particular course   
 **Primary Actor:** Instructor  
 **Level:** User Goal    
-**Story:** Instructor has to log in with his/ her credentials(FR 2.2). After authentication, the instructor homepage will be displayed(FR 2.5). Click on courses button to view the list of courses(FR 4.11). Then click on a specific course in which the instructor wants to add student(FR 4.1). By clicking the specific course button, you will be able to see the list of students having 'Add' button beside them. By clicking on the 'Add' button, the instructor can add that student to the selected course(FR 4.3).   
+**Story:** Instructor has to log in with his/ her credentials(FR 2.2). After authentication, the instructor homepage will be displayed(FR 2.7). Click on courses button to view the list of courses(FR 4.11). Then click on a specific course in which the instructor wants to add student(FR 4.1). By clicking the specific course button, you will be able to see the list of students having 'Add' button beside them. By clicking on the 'Add' button, the instructor can add that student to the selected course(FR 4.3).   
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/addparticularstudent.PNG) 
 
 
@@ -82,7 +82,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Instructor         
 **Level:** User Goal           
 **Scope:** System           
-**Story:** Instructor has to log in with his/her credentials(FR 2.2). After authentication, the instructor homepage will be displayed(FR 2.5). Click on courses button to view the list of courses(FR 4.11). Then click on a specific course in which the instructor wants to delete student(FR 4.4). By clicking the specific course button, you will be able to see the list of students having 'Delete' button beside them. By clicking on the 'Delete' button, the instructor can delete that student from the selected course(FR 4.4). 
+**Story:** Instructor has to log in with his/her credentials(FR 2.2). After authentication, the instructor homepage will be displayed(FR 2.7). Click on courses button to view the list of courses(FR 4.11). Then click on a specific course in which the instructor wants to delete student(FR 4.4). By clicking the specific course button, you will be able to see the list of students having 'Delete' button beside them. By clicking on the 'Delete' button, the instructor can delete that student from the selected course(FR 4.4). 
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/deleteparticularstudent.PNG)  
 
@@ -92,7 +92,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Instructor            
 **Level:** User Goal                 
 **Scope:** System                   
-**Story:** Instructor has to login with his/her credentials(FR 2.2). Then the instructor will be directed to the home page if the instructor clicks on codeword(FR 2.5), then it will direct to page that has a list of allotted codeword set names, click on the specific codeword set name and click add codeword. Enter codeword and confirm to add, then the codeword will be added (FR 4.14).              
+**Story:** Instructor has to login with his/her credentials(FR 2.2). Then the instructor will be directed to the home page if the instructor clicks on codeword(FR 2.7), then it will direct to page that has a list of allotted codeword set names, click on the specific codeword set name and click add codeword. Enter codeword and confirm to add, then the codeword will be added (FR 4.14).              
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/addcodeword.PNG)
 
 
@@ -102,7 +102,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Instructor          
 **Level:** User Goal              
 **Scope:** System            
-**Story:** Instructor has to login with his/her credentials(FR 2.2). Then the instructor will be directed to the home page if the instructor clicks on codeword(FR 2.5), then it will direct to page that has a list of allotted codeword set names(FR 2.5), click on the specific codeword set name and click delete then the codeword will be deleted (FR 4.15).              
+**Story:** Instructor has to login with his/her credentials(FR 2.2). Then the instructor will be directed to the home page if the instructor clicks on codeword(FR 2.7), then it will direct to page that has a list of allotted codeword set names(FR 2.5), click on the specific codeword set name and click delete then the codeword will be deleted (FR 4.15).              
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/usecase11.jpeg)
 
 
@@ -111,7 +111,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Admin         
 **Level:** User Goal      
 **Scope:** System  
-**Story:** Admin has to log in with his/her credentials(FR 2.2). After authentication, the home page will be displayed(FR 2.5). By clicking on the 'Add instructor' button, admin can find the list of requests that are sent by the users during signup(FR 3.1). From that list, by clicking on the 'Add' button beside the Email Id, the admin can add instructor.   
+**Story:** Admin has to log in with his/her credentials(FR 2.2). After authentication, the home page will be displayed(FR 2.7). By clicking on the 'Add instructor' button, admin can find the list of requests that are sent by the users during signup(FR 3.1). From that list, by clicking on the 'Add' button beside the Email Id, the admin can add instructor.   
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/Add%20instructor.jpeg)
 
@@ -121,7 +121,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Admin         
 **Level:** User Goal      
 **Scope:** System  
-**Story:** Admin has to log in with his/her credentials(FR 2.3). After authentication, the home page will be displayed(FR 2.5). By clicking on the 'Delete instructor' button, admin can find the list of instructors. From that list, by clicking on the 'Delete' button beside the Email Id, the admin can delete instructor (FR 3.5).   
+**Story:** Admin has to log in with his/her credentials(FR 2.3). After authentication, the home page will be displayed(FR 2.7). By clicking on the 'Delete instructor' button, admin can find the list of instructors. From that list, by clicking on the 'Delete' button beside the Email Id, the admin can delete instructor (FR 3.5).   
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/UseCase17.jpeg)  
 
 
@@ -130,7 +130,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Admin         
 **Level:** User Goal      
 **Scope:** System  
-**Story:** Admin has to log in with his/her credentials(FR 2.3). After authentication, the home page will be displayed(FR 2.5). By clicking on the 'Add' button beside codeword set, the admin will be directed to enter codeword set name and by clicking on 'Add' button, the codeword set is added (FR 3.2).
+**Story:** Admin has to log in with his/her credentials(FR 2.3). After authentication, the home page will be displayed(FR 2.7). By clicking on the 'Add' button beside codeword set, the admin will be directed to enter codeword set name and by clicking on 'Add' button, the codeword set is added (FR 3.2).
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/cosewordset.jpeg)
 
 ### Use Case - 15
@@ -138,7 +138,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Admin   
 **Level:** User Goal  
 **Scope:** System  
-**Story:** Admin has to log in with his/her credentials(FR 2.3). After authentication, the home page will be displayed(FR 2.5). By clicking on the 'Delete' button beside codeword set, the admin will be directed to enter codeword set name and by clicking on 'Delete' button, the codeword set is deleted(FR 3.3).
+**Story:** Admin has to log in with his/her credentials(FR 2.3). After authentication, the home page will be displayed(FR 2.7). By clicking on the 'Delete' button beside codeword set, the admin will be directed to enter codeword set name and by clicking on 'Delete' button, the codeword set is deleted(FR 3.3).
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/codewordsetdelete.jpeg) 
 
 ### Use Case - 16                
