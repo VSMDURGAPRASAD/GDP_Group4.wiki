@@ -21,7 +21,7 @@ Ans: The roles identified in the system are student, instructor, and admin.
 | ------- |-------------------------------------------------------------------| -------------| 
 |**1.**  |  Sign up  |  Student, Instructor|                                                               
 |**2.**  |  Login    | Student, Instructor, Admin        |  
-|**3.**  | Forget Password | Student, Instructor, Admin    |
+|**3.**  | Forget Password | Student, Instructor |
 |**4.**  |  Logout   |  Student, Instructor, Admin     |
 |**5.**  |View the codeword of particular course| Student|
 |**6.**  |Create a new course| Instructor|
