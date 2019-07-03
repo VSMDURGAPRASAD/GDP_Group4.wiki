@@ -19,10 +19,10 @@ Ans: The roles identified in the system are student, instructor, and admin.
 
 |  Sl.No  |              Test cases                                       |   Roles      |             
 | ------- |-------------------------------------------------------------------| -------------| 
-|**1.**  |  Sign up  |  Student,Instructor|                                                               
-|**2.**  |  Login    | Student,Instructor,Admin        |  
-|**3.**  | Forget Password | Student,Instructor    |
-|**4.**  |  Logout   |  Student,Instructor,Admin     |
+|**1.**  |  Sign up  |  Student, Instructor|                                                               
+|**2.**  |  Login    | Student, Instructor, Admin        |  
+|**3.**  | Forget Password | Student, Instructor, Admin    |
+|**4.**  |  Logout   |  Student, Instructor, Admin     |
 |**5.**  |View the codeword of particular course| Student|
 |**6.**  |Create a new course| Instructor|
 |**7.**  |Remove a  course| Instructor|
@@ -32,7 +32,7 @@ Ans: The roles identified in the system are student, instructor, and admin.
 |**11.** |Accepting instructor request|Admin|
 |**12.** |Rejecting instructor request|Admin|
 |**13.** |Deleting existing instructor account|Admin|
-|**14.** |Add other admins|Admin|
+
 
 #### 3. For each task, define success and failure in testing the prototype.
 
