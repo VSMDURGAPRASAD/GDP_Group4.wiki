@@ -44,7 +44,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Student                 
 **Scope:** System                       
 **Level:** User Goal                      
-**Story:** By logging in, a student can find a "view codeword" button in which they can get their codeword by clicking on that button (FR 5.4). A student can only be able to see that button at the beginning of the course and once the codeword is generated, the button should be disabled and the codeword will be displayed in that place (FR 5.5). 
+**Story:** By logging in, a student can find a "view codeword" button in which they can get their codeword by clicking on that button (FR 5.4). A student can only be able to see that button at the beginning of the course and once the codeword is generated, the button should be disabled and the codeword will be displayed in that place. 
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/UseCase5.jpeg) 
 
@@ -54,7 +54,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Instructor         
 **Level:** User Goal      
 **Scope:** System     
-**Story:** Instructor has to login with his/her credentials(FR 2.2). Then the instructor will be directed to the home page (FR 2.5),if you  click on add course (FR 4.1), then it will direct to page that has course name, code word set name, initial survey,starting survey and then submit(FR 4.1).  
+**Story:** Instructor has to login with his/her credentials(FR 2.2). Then the instructor will be directed to the home page (FR 2.5),if you  click on add course (FR 4.1), then it will direct to page that has course name, code word set name, initial survey,starting survey and then submit(FR 4.8).  
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/addingcourse.JPG)
 
