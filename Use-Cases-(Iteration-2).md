@@ -197,7 +197,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Admin          
 **Level:** User Goal      
 **Scope:** System       
-**Story:** An admin can add another admin.(FR 3.10)    
+**Story:** An admin can add another admin.(FR 3.9)    
 
 
 
