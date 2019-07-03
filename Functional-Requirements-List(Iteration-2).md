@@ -32,8 +32,9 @@ A  functional requirement defines a function of a system or its component. Funct
 |  3.5   |The system SHALL allow the admin to delete inactive users.    |16        |        |        |   
 |  3.6   |The system SHALL allow admin to delete the instructor.   |   13      |            |
 |3.7 |The system SHALL allow admin adding a code word to codeword set. |10|    |
-|3.8 |The system SHALL allow admin deleting a code word from codeword set. |11||
-|  3.9   |The system SHALL allow the admin to log out successfully.           |    17    |       |        |    |   | 
+|3.8 |The system SHALL allow admin deleting a code word from codeword set. |11||  
+|  3.9   |The system SHALL allow the admin to add another admin                |    22     |         |      |  
+|  3.10   |The system SHALL allow the admin to log out successfully.           |    17    |       |        |    |   | 
 |**4.**   |**Instructor functional requirements**   |   |  |
 |  4.1    | The system SHALL allow the instructor to add a course in the dashboard.|   6  |              |     
 |  4.2    | The system SHALL allow the instructor to delete a course in the dashboard.|   7              | 
