@@ -72,7 +72,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Title(Goal):** Add a student to a particular course   
 **Primary Actor:** Instructor  
 **Level:** User Goal    
-**Story:** Instructor has to log in with his/ her credentials(FR 2.2). After authentication, the instructor homepage will be displayed(FR 2.5). Click on courses button to view the list of courses(FR 4.7). Then click on a specific course in which the instructor wants to add student(FR 4.1). By clicking the specific course button, you will be able to see the list of students having 'Add' button beside them. By clicking on the 'Add' button, the instructor can add that student to the selected course(FR 4.3).   
+**Story:** Instructor has to log in with his/ her credentials(FR 2.2). After authentication, the instructor homepage will be displayed(FR 2.5). Click on courses button to view the list of courses(FR 4.11). Then click on a specific course in which the instructor wants to add student(FR 4.1). By clicking the specific course button, you will be able to see the list of students having 'Add' button beside them. By clicking on the 'Add' button, the instructor can add that student to the selected course(FR 4.3).   
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/addparticularstudent.PNG) 
 
 
@@ -82,7 +82,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Instructor         
 **Level:** User Goal           
 **Scope:** System           
-**Story:** Instructor has to log in with his/her credentials(FR 2.2). After authentication, the instructor homepage will be displayed(FR 2.5). Click on courses button to view the list of courses(FR 4.7). Then click on a specific course in which the instructor wants to delete student(FR 4.4). By clicking the specific course button, you will be able to see the list of students having 'Delete' button beside them. By clicking on the 'Delete' button, the instructor can delete that student from the selected course(FR 4.4). 
+**Story:** Instructor has to log in with his/her credentials(FR 2.2). After authentication, the instructor homepage will be displayed(FR 2.5). Click on courses button to view the list of courses(FR 4.11). Then click on a specific course in which the instructor wants to delete student(FR 4.4). By clicking the specific course button, you will be able to see the list of students having 'Delete' button beside them. By clicking on the 'Delete' button, the instructor can delete that student from the selected course(FR 4.4). 
 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/deleteparticularstudent.PNG)  
 
@@ -92,7 +92,7 @@ Use cases are identifying roles and different tasks that each role can do for ac
 **Primary Actor:** Instructor            
 **Level:** User Goal                 
 **Scope:** System                   
-**Story:** Instructor has to login with his/her credentials(FR 2.2). Then the instructor will be directed to the home page if the instructor clicks on codeword(FR 2.5), then it will direct to page that has a list of allotted codeword set names, click on the specific codeword set name and click add codeword. Enter codeword and confirm to add, then the codeword will be added (FR 4.11).              
+**Story:** Instructor has to login with his/her credentials(FR 2.2). Then the instructor will be directed to the home page if the instructor clicks on codeword(FR 2.5), then it will direct to page that has a list of allotted codeword set names, click on the specific codeword set name and click add codeword. Enter codeword and confirm to add, then the codeword will be added (FR 4.1).              
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Usecase%20Diagrams/addcodeword.PNG)
 
 
