@@ -30,8 +30,7 @@ var codewords = new Schema({
 var users = new Schema({  
 	email_id : {type : String, required: true},  
 	password : {type : String},  
-	first_name : {type : String},   
-	last_name : {type : String},
+	full_name : {type : String},   
         role : {type : String}   
 });    
 
@@ -40,8 +39,7 @@ var users = new Schema({
  {     
    email_id : 'sneharao0806@gmail.com'    
    password : '[encrypted, hidden]',     
-   first_name : 'Sneha',       
-   last_name : 'Madhavaram',     
+   full_name : 'Sneha Madhavaram',     
    role : 'student'      
 }        
 ]
@@ -65,25 +63,29 @@ var user_log_details = new Schema({
    
 #### Courses:
 var courses = new Schema({   
-     course_name : {type : String, required : true},   
+     course_name : {type : String, required : true}, 
+     email_course : {type : String,required : true}
      start_date : {type : Date},    
      end_date : {type : Date},   
      initial_survey : {type : String},   
      final_survey : {type : String},   
-     course_created_date : {type : Date, default : Date.now},     
-     codewordset_type : {type : String}    
+     course_created_date : {type : Date, default : Date.now}, 
+course_updated_date : {type : Date, default : Date.now},         
+     codewordset_name : {type : String}    
 });
 
 #### Sample document:     
 [     
  {     
-   course_name : 'GDP',      
+   course_name : 'GRADUATED  DIRECTED PROJECT I SUMMER 2019',  
+   email_course :' nathan@nwmissouri.edu',    
    start_date : '2019-06-21T10:15:00',         
    end_date : '2019-10-21T10:15:00',        
    initial_survey : 'click here',        
    final_survey : 'click here',        
-   course_created_date : 2019-06-19T11:15:15',          
-   codewordset_type : 'Large'     
+   course_created_date : '2019-06-19T11:15:15',
+   course_updated_date" : '2019-06-19T11:15:15',          
+   codewordset_name : 'Large_one'     
  }     
 ]            
 
@@ -99,7 +101,7 @@ var coursestudent = new Schema({
 [     
 {          
   email_id : 'sneharao0806@gmail.com',            
-  course_name : 'GDP',                 
+  course_name : 'GRADUATED  DIRECTED PROJECT I SUMMER 2019',                 
   codeword : [encrypted, hidden],                 
   is_displayed : true                 
 }     
