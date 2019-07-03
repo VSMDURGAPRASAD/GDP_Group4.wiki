@@ -69,8 +69,8 @@ var courses = new Schema({
      end_date : {type : Date},   
      initial_survey : {type : String},   
      final_survey : {type : String},   
-     course_created_date : {type : Date, default : Date.now}, 
-course_updated_date : {type : Date, default : Date.now},         
+     course_created_date : {type : Date, default : Date.now},               
+course_updated_date : {type : Date, default : Date.now},             
      codewordset_name : {type : String}    
 });
 
@@ -83,8 +83,8 @@ course_updated_date : {type : Date, default : Date.now},
    end_date : '2019-10-21T10:15:00',        
    initial_survey : 'click here',        
    final_survey : 'click here',        
-   course_created_date : '2019-06-19T11:15:15',
-   course_updated_date" : '2019-06-19T11:15:15',          
+   course_created_date : '2019-06-19T11:15:15',    
+   course_updated_date" : '2019-06-19T11:15:15',               
    codewordset_name : 'Large_one'     
  }     
 ]            
