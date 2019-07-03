@@ -20,7 +20,8 @@
 - [Usability Test Design](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Usability-Test-Design-(Iteration-1))
 
 ### **Development** ####   
-- [Developer Documentation](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Developer-Documentation)   
+- [Developer Documentation](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Developer-Documentation)
+- [Week 1 Iteration Plan](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Week-1-Iteration-Plan)
  
 
 
