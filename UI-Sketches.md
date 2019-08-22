@@ -16,7 +16,20 @@ Mobile Screen Shots:
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/studentdashboard.jpg)  
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/MobileInstructor.jpeg)  
 Web Page Screenshots:            
-
+ 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/1.PNG) 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/2.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/3.PNG) 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/4.PNG) 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/5.PNG) 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/6.PNG) 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/7.PNG) 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/8.PNG) 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/9.PNG) 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/10.PNG) 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/11.PNG) 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/12.PNG) 
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/13.PNG)   
  
 
  ##### moqups link
@@ -42,6 +55,7 @@ https://app.moqups.com/NcPNma6Qh9/view/page/a32fa5cdc
           
 
 Web Page Link: 
-https://www.fluidui.com/editor/live/project/p_rxGuJOIuLnndLuJ1MP9ihFAKe5V82mtN
+https://www.fluidui.com/editor/live/project/p_rxGuJOIuLnndLuJ1MP9ihFAKe5V82mtN  
+
 
 Note: The UI sketches are designed using fluidui and while creating the project the options web page was selected but the resolution was set to 960*640 the only option available while selecting. 
