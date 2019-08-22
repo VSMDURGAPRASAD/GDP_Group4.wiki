@@ -29,7 +29,22 @@ Web Page Screenshots:
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/10.PNG) 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/11.PNG) 
 ![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/12.PNG) 
-![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/13.PNG)   
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/13.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/14.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/15.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/16.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/17.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/18.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/19.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/20.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/21.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/22.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/23.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/24.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/25.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/26.PNG)
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/Updated%20Images/27.PNG)   
+   
  
 
  ##### moqups link
