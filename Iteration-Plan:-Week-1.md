@@ -6,13 +6,13 @@
 
 #### Current Plan :  
 
- We will  setup   Dev-Environment for Front-End and Back-End of the application .In the previous plan we have not added the soft and hard rule but we added those rules in this Iteration Plan .Client has asked to have a hard rules in a specified format .  
+ We will  setup  the Dev-Environment for the  application .In this plan we have added the soft and hard rule . Client has suggested some minor changes in the UI sketches.    
 
 
 | Student                     |  Task                                 | Verification                           |
 |-----------------------------|----------------------------------------|---------------------------------------| 
-| Sneha            |    Setup the NodeJs Application Backend Modules     | Checking whether Node.js server is success or not |
+| Sneha            |    Setup the NodeJs Application Backend Modules and Finalize the UI sketches       | Checking whether Node.js server is success and UI sketches  |
 | Swathi           | Setup the MongoDb database Environment              | Checking whether database is working properly and storing the items  |
-Mallikarjun       |  Creates the route for login page                    | Checking whether router is working properly |
-VsmDurgaPrasad    | Creates the UI(Frontend) for the Login Page  and Signup Page | Checks the all items are available in the page |
-| Vamshi Krishna   | Creates the controller for  Login and Signup  | Checks wheter controller is working properly  |             
+Mallikarjun       |  Creates the route for login page  and working on remaining project Artifacts .                  | Checking whether router is working properly |
+VsmDurgaPrasad    | Creates the UI(Frontend) for the Login Page  and Signup Page | Checks the Functionality of Login and Signup page are working. |
+| Vamshi Krishna   | Creates the controller for  Login and Signup and updates the all necessary artifacts required for the project   | Checks whether controller is working properly  and Checks the maintenance of application |             
