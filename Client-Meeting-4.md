@@ -10,12 +10,12 @@ Regarding client acceptance for the project.
 * No need a page for forgot the password.            
 * When the user clicks on the forgot password the validation of provided email and the procedure should be a background process and just an email with the reset link need to be sent to the email.              
 * The content in few pages are wide.                               
-* 
-* Place the full name of the course like 'Machine learning fall 2019 section 1' instead of 'ML'.
-* Instructor should see the current courses and ratio of students acknowledged codewords without an extra click.  
-* Start dates and end dates should be included while course creation.
-* No checkbox for students while adding or deleting by the instructor. The instructor has to enter just the full name and can do whatever the action he/she wanted to.  
-* Allow instructor to create a codeword set.
+* Instead of using colors for differentiating the links use wordings like link unavailable or link available.              
+* The circular representation of the ratio of students acknowledged worked great.                       
+* Instructor can add a student with the name and email Id.  
+* Add an analyze option beside the codewords that generates a report on the number of codewords, soft rules violation and hard rules are automatically deleted.    
+* No need for a popup for hard rules and soft rules.                                  
+* Few discussion on hard rules and soft rules.             
 #### Q1. Can admin create codeword sets?      
 **Ans:** Maybe.
 #### Q2. What should the admin dashboard mainly contain?
