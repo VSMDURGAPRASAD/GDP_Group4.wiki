@@ -2,7 +2,7 @@
 **Date:** 08/23/2019  
 **Start Time:** 12:00 PM   
 **End Time:** 12:30 PM  
-**Attendees:** Mallikarjuna Bodepudi, Swathi Challagundla, Sneha Madhavaram, Vamshi Krishna Nuka, Sai Manikanta Durga Prasad Vinukonda, and Dr. Charles Hoot Jr(client).             
+**Attendees:** Mallikarjuna Bodepudi, Sneha Madhavaram, Vamshi Krishna Nuka, Sai Manikanta Durga Prasad Vinukonda, and Dr. Charles Hoot Jr(client).             
 **Agenda:**  
 Client Meeting-4:  
 
