@@ -5,12 +5,12 @@
 2. Login page, and signup page.      
 
 #### Reasons :
-We have met the client for acceptance letter but client had recommended a few changes and pattern for the functional requirements.                    
-We were lagging a little bit in implementation of the login page and signup page which we will be completing it before the next iteration.            
+- We have met the client for acceptance letter but the client had recommended a few changes and pattern for the functional requirements.                    
+- We were lagging a little bit in implementation of the login page and signup page which we will be completing it before the next iteration.            
  
 #### Current Plan :  
 
-The plan for this week is to complete the tasks that are mentioned in the iteration plan 1 at least 
+The plan for this week is to complete the tasks that are mentioned in the iteration plan 1 at least a part of it functioning. 
 
 
 | Student                     |  Task                                 | Verification                           |
