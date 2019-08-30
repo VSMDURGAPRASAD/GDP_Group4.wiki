@@ -15,8 +15,9 @@ The plan for this week is to complete the tasks that are mentioned in the iterat
 
 | Student                     |  Task                                 | Verification                           |
 |-----------------------------|----------------------------------------|---------------------------------------| 
-| Sneha            |    Setup the NodeJs Application Backend Modules and Finalize the UI sketches       | Checking whether Node.js server is success and UI sketches  |
-| Swathi           | Setup the MongoDb database Environment              | Checking whether database is working properly and storing the items  |
-Mallikarjun       |  Creates the route for login page  and working on remaining project Artifacts .                  | Checking whether router is working properly |
-VsmDurgaPrasad    | Creates the UI(Frontend) for the Login Page  and Signup Page | Checks the Functionality of Login and Signup page are working. |
-| Vamshi Krishna   | Creates the controller for  Login and Signup and updates the all necessary artifacts required for the project   | Checks whether controller is working properly  and Checks the maintenance of application |             
+|Sneha, Swati, Mallikarjun, VsmDurgaPrasad, Vamshi Nuka|  Meeting with client to get acceptance signature.  | Getting the signed functional requirements.|
+| Sneha            | Setup the NodeJs Application Backend Modules. | Checking whether Node.js server is a success by running locally.  |
+| Swathi           |  Setup the MongoDb database Environment. | Check for successful connection and able to send and receive the data using postman.  |
+Mallikarjun       |   Creates the route for the login page and Signup page. | Check for the routing and credentials match by verification.  |
+VsmDurgaPrasad    |  Creates the UI(Frontend) for the Login Page and Signup Page. | Checks the Functionality of Login and Signup page are working by demonstrating. |
+| Vamshi Krishna   |  Creates the controller for Login and Signup and updates the all necessary artifacts required for the project.   | Checks the ability to send and receive data using postman. |             
