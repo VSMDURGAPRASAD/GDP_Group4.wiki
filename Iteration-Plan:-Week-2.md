@@ -15,9 +15,9 @@ The plan for this week is to complete the tasks that are mentioned in the iterat
 
 | Student                     |  Task                                 | Verification                           |
 |-----------------------------|----------------------------------------|---------------------------------------| 
-|Sneha, Swati, Mallikarjun, VsmDurgaPrasad, Vamshi Nuka|  Meeting with client to get acceptance signature.  | Getting the signed functional requirements.|
+|Sneha, Swathi, Mallikarjuna, VsmDurgaPrasad, Vamshi Nuka|  Meeting with client to get acceptance signature.  | Getting the signed functional requirements.|
 | Sneha            | Setup the NodeJs Application Backend Modules. | Checking whether Node.js server is a success by running locally.  |
 | Swathi           |  Setup the MongoDb database Environment. | Check for successful connection and able to send and receive the data using postman.  |
-Mallikarjun       |   Creates the route for the login page and Signup page. | Check for the routing and credentials match by verification.  |
+Mallikarjuna       |   Creates the route for the login page and Signup page. | Check for the routing and credentials match by verification.  |
 VsmDurgaPrasad    | Creates the UI for Login and Signup Page  | Checks the Functionality of Login and Signup page are working by demonstrating. |
 | Vamshi Krishna   |  Creates the controller for Login and Signup and updates the all necessary artifacts required for the project.   | Checks the ability to send and receive data using postman. |             
