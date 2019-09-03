@@ -63,5 +63,7 @@ A  functional requirement defines a function of a system or its component. Funct
 |**6.**   |**Codeword functional requirements**                              |                     |                   |
 |  6.1    |The system SHALL NOT allow the codewords which are similar to each other.|       21       |                   |
 |  6.2    |The system SHALL NOT allow the codewords which consist of a combination of both lower case and upper case letters.           | 21| |    
+| 7     | Functional Requirements for Soft rules|      |     |        
+
 |  7    |**Additional Functional Requirements**   |     |     |        |   
 |  7.1  |The system SHALL allow persistent database maintainability |    18   |       |        | 
