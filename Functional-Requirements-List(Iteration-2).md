@@ -70,5 +70,6 @@ A  functional requirement defines a function of a system or its component. Funct
 | 8.1|The system SHALL allow a minimum length of the codeword must be 3 letters and a maximum of 15 letters.| | |
 | 8.2 |The system SHALL NOT allow spaces in the codewords.|  |  |
 | 8.3 | The system SHALL NOT  allow the same codeword twice in the codeword set.|  |  |
-|  9   |**Additional Functional Requirements**   |     |     |        |   
+| 8.4 | The system SHALL allow Codewords with length 5 and above are accepted.|  |   |
+|**9.**   |**Additional Functional Requirements**   |     |     |        |   
 |  9.1  |The system SHALL allow persistent database maintainability |    18   |       |        | 
