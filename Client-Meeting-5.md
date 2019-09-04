@@ -17,5 +17,13 @@ Regarding client acceptance for the project.
 * Admin codeword set is visible to everyone and instructor codeword set is visible to the instructor only until the codeword set was published.
 * Addition of course management and codeword set management under instructor functional requirements.
 
+#### Soft rules:
+Rules which appears as warnings when the instructor or admin try to do something are considered as soft rules. 
+
+* A code word with two same letters.
+* The code words that sound like the same word.
+
+
+
 
 
