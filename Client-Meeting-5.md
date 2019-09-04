@@ -6,4 +6,12 @@
 **Agenda:**  
 Client Meeting-5:  
 
-Regarding client acceptance for the project.         
+Regarding client acceptance for the project.     
+
+#### Client modifications on Functional Requirments:               
+* use the term user instead of student and instructor in login and sign up.
+* The system SHALL log out the user when inactive for a long time.
+* The dashboard of a student who has instructor privileges should display both instructor and student page view.
+* The student should have the option to save the code word.
+
+
