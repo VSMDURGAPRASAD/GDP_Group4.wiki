@@ -22,6 +22,10 @@ Rules which appears as warnings when the instructor or admin try to do something
 
 * A code word with two same letters.
 * The code words that sound like the same word.
+* Rules which appears as warnings when the instructor or admin try to do something are considered as soft rules. 
+* Two codewords having 3 characters in common should throw a warning.
+* Codewords having only 3 or 4 characters in total should throw a warning.
+
 
 #### Hard rules:
 
