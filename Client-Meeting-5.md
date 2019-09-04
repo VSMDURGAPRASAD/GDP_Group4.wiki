@@ -13,5 +13,9 @@ Regarding client acceptance for the project.
 * The system SHALL log out the user when inactive for a long time.
 * The dashboard of a student who has instructor privileges should display both instructor and student page view.
 * The student should have the option to save the code word.
+* The instructor dashboard should on iPhone 6s.
+* Admin codeword set is visible to everyone and instructor codeword set is visible to the instructor only until the codeword set was published.
+* Addition of course management and codeword set management under instructor functional requirements.
+
 
 
