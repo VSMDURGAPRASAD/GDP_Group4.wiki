@@ -23,7 +23,13 @@ Rules which appears as warnings when the instructor or admin try to do something
 * A code word with two same letters.
 * The code words that sound like the same word.
 
+#### Hard rules:
 
+Rules that must be followed are considered as hard rules. Some of the examples of hard rules are as follows:
+* When unique codewords are not assigned to a student randomly.
+* The minimum length of the codeword must be 3 letters and maximum 20 letters.
+* Spaces are not allowed in the codewords.
+* You cannot have the same codeword twice in the codeword set.
 
 
 
