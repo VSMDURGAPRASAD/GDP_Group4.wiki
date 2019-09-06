@@ -14,5 +14,5 @@
 |-----------------------------|----------------------------------------|---------------------------------------| 
 |Sneha, Swathi, Mallikarjuna, DurgaPrasad, Vamshi Krishna Nuka |  Meeting with client to get acceptance signature and to get a review on the frontend functionality.  | Getting the client signature in a functional requirements document.|
 | Mallikarjuna | Add bootstrap to login and signup pages| Check whether those pages are responsive or not   |           
-| Vamshi Krishna Nuka |<ul><li> Establishing a database connection using MongoDB.</li><li>Create a schema to interact with the MongoDB.</li></ul>  | 
+| Vamshi Krishna Nuka |<ul><li> Establishing a database connection using MongoDB.</li><li>Create a schema to interact with the MongoDB.</li></ul>  | <ul><li> Demonstration of databse connection and inserting, updating, and retreiving data from Mongodb. </li></ul>|
        
