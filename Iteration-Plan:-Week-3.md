@@ -1,11 +1,16 @@
-Iteration Plan: Week 3
+# Iteration Plan: Week 3
 
 #### Tasks did not get completed from the previous plan : 
 1. The contract needs to be signed by the Client.   
-2. We have to add Bootstrap to log in and sign up functionality for making those pages responsive.    
+2. We have to add Bootstrap to log in and sign up pages for making those pages responsive.    
 
 #### Reasons:
-1. We met the client for acceptance letter but the client recommended a few changes and for a more detailed view of functional requirements.
-2. The client suggested adding more soft rules to the functional requirements.
+* We met the client for acceptance letter but the client recommended a few changes and for a more detailed view of functional requirements.
+* The client suggested adding more soft rules to the functional requirements.
 
 #### List of individual tasks:
+| Student                     |  Task                                 | Verification                           |
+|-----------------------------|----------------------------------------|---------------------------------------| 
+|Sneha, Swathi, Mallikarjuna, DurgaPrasad, Vamshi |  Meeting with client to get acceptance signature and to get a review on the frontend functionality.  | Getting the client signature in a functional requirements document.|
+| Mallikarjuna | Add bootstrap to login and signup pages| Check whether those pages are responsive or not|
+       
