@@ -16,5 +16,10 @@
 | Mallikarjuna |<ul><li>  Add bootstrap to login and signup pages.</ul></li> | <ul><li> Check whether those pages are responsive or not.</ul></li>   |           
 | Vamshi Krishna Nuka |<ul><li> Establishing a database connection using MongoDB.</li><li>Create a schema to interact with the MongoDB.</li></ul>  | <ul><li> Demonstration of database connection and inserting, updating, and retrieving data from MongoDB. </li></ul>|
 | Swathi, Sneha |<ul><li> Create a layout for instructor dashboard.</ul></li> | <ul><li> Check whether the layout is displayed correctly or not in the frontend.</ul></li>   |
-| Durga Prasad, Mallikarjuna |<ul><li>  Create a codeword set by an instructor </ul></li> | <ul><li> Check whether the intructor can create a codeword set or not.</ul></li>   |
+| Durga Prasad, Mallikarjuna |<ul><li>  Add instructor codeword set functionalities. </ul></li> | <ul><li> Check whether the intructor can view all codeword set functionalities.</ul></li>   |
+| Durga Prasad, Swathi |<ul><li>  Create a layout for student dashboard. </ul></li> | <ul><li> Check whether the layout is displayed correctly or not.</ul></li> |
+
+
+
+
        
