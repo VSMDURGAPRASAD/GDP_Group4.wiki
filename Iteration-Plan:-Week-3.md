@@ -12,8 +12,9 @@
 #### List of individual tasks:
 | Student                     |  Task                                 | Verification                           |
 |-----------------------------|----------------------------------------|---------------------------------------| 
-|Sneha, Swathi, Mallikarjuna, DurgaPrasad, Vamshi Krishna Nuka |  Meeting with client to get acceptance signature and to get a review on the frontend functionality.  | Getting the client signature in a functional requirements document.|
-| Mallikarjuna | Add bootstrap to login and signup pages| Check whether those pages are responsive or not   |  
-|VSMDurgaPrasad | Adding a Instructor Dashboard Functionality UI |Checking whether Functionality is working |           
-| Vamshi Krishna Nuka |<ul><li> Establishing a database connection using MongoDB.</li><li>Create a schema to interact with the MongoDB.</li></ul>  | <ul><li> Demonstration of databse connection and inserting, updating, and retreiving data from Mongodb. </li></ul>|
+|Sneha, Swathi, Mallikarjuna, DurgaPrasad, Vamshi Krishna Nuka |<ul><li> Meeting with client to get acceptance signature and to get a review on the frontend functionality.</ul></li> | <ul><li> Getting the client signature in a functional requirements document.</ul></li> |
+| Mallikarjuna |<ul><li>  Add bootstrap to login and signup pages.</ul></li> | <ul><li> Check whether those pages are responsive or not.</ul></li>   |           
+| Vamshi Krishna Nuka |<ul><li> Establishing a database connection using MongoDB.</li><li>Create a schema to interact with the MongoDB.</li></ul>  | <ul><li> Demonstration of database connection and inserting, updating, and retrieving data from MongoDB. </li></ul>|
+| Swathi, Sneha |<ul><li> Create a layout for instructor dashboard.</ul></li> | <ul><li> Check whether the layout is displayed correctly or not in the frontend.</ul></li>   |
+| Durga Prasad, Mallikarjuna |<ul><li>  Create a codeword set by an instructor </ul></li> | <ul><li> Check whether the intructor can create a codeword set or not.</ul></li>   |
        
