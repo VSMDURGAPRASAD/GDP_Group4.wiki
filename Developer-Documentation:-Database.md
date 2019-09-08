@@ -13,13 +13,20 @@
 - Follow this tutorial on how to install MongoDB.  --->https://www.youtube.com/watch?v=FwMwO8pXfq0
 - After installation with a complete and single server, we have two folders created in our local C:\Program Files.
 - Open the path C:\Program Files\MongoDB\Server\4.2\bin.
-- Check for mongo.exe and mongod.exe for confirmation of successful installation.
-- pic
-- Now to start the MongoDB just open command prompt and change directory to C:\Program Files\MongoDB\Server\4.2\bin and type mongod and enter to start the database.
+- Check for mongo.exe and mongod.exe for confirmation of successful installation.              
+
+![Screenshots](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Misc/Screenshot%20(115).png)
+- Now to start the MongoDB just open command prompt and change directory to "C:\Program Files\MongoDB\Server\4.2\bin" and type mongod and enter to start the database.
 - We have an error while running the MongoDB for the first time.
-- pic
+
+![Sreenshots](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Misc/Screenshot%20(117).png)
 - Create a C:\data\db to resolve this error.
 - In command prompt type cd C:\ and md data\db to create this folder.
-- pic
+
+![Screenshots](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Misc/Screenshot%20(118).png)
 - Now run the mongod command which will give no error.
-- 
+- Now open another command prompt and go to the "C:\Program Files\MongoDB\Server\4.2\bin" and execute mongo.
+-  This will open the mongo shell.
+-  Now your database setup is ready for all CURD operations.
+
+![Screenshots](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Misc/Screenshot%20(122).png)
