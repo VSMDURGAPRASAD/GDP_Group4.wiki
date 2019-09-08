@@ -30,3 +30,8 @@
 -  Now your database setup is ready for all CURD operations.
 
 ![Screenshots](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Misc/Screenshot%20(122).png)
+
+
+#### Configuration instructions:
+
+#### Seed Data Loading:
