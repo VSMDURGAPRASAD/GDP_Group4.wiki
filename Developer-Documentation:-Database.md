@@ -8,3 +8,6 @@
 - It will redirect you to https://www.mongodb.com/
 - On the top right you will find Try Free click it.
 - Now you will find three options cloud, server, and tools.
+- Select server option and you will find version, OS, and package select the appropriate options.
+- Skip this process using this link https://fastdl.mongodb.org/win32/mongodb-win32-x86_64-2012plus-4.2.0-signed.msi.
+- 
