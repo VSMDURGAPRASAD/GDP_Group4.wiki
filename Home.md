@@ -30,5 +30,5 @@
 - [Iteration Plan: Week 3](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Iteration-Plan:-Week-3)
 
 #### Documentation ####
-- []
+- [Developer Documentation: Database](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Developer-Documentation:-Database)
  
