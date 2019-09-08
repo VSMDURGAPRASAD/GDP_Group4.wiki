@@ -34,4 +34,18 @@
 
 #### Configuration instructions:
 
+- For local MongoDB setup, goto the database.js file in the config folder and give your database name as "mongodb://localhost/GDP-4". Now your database is ready and can be checked in mongo shell.
+
+![Screenshots](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Misc/Screenshot%20(123).png)
+
+![Screenshots](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Misc/Screenshot%20(124).png)
+
 #### Seed Data Loading:
+
+- In models write a schema.
+- In data create json file.
+- Now connect the json file and schema in database.js.
+
+![Screenshots](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/Misc/Screenshot%20(125).png)
+
+
