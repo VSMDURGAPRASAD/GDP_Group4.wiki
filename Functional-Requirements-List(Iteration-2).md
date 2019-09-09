@@ -62,15 +62,18 @@ A  functional requirement defines a function of a system or its component. Funct
 |  5.7    |The system SHALL allow the students to log out.  |       17              |                   |   
 |**6.**   |**Codeword functional requirements**                              |                     |                   |
 |  6.1    |The system SHALL NOT allow the codewords which are similar to each other.|       21       |                   |
-|  6.2    |The system SHALL NOT allow the codewords which consist of a combination of both lower case and upper case letters.           | 21| |    
+|  6.2    |The system SHALL NOT allow the codewords which consist of a combination of both lower case and upper case letters.           | 21| | 
+   
 |**7.**     | **Functional Requirements for Soft rules**|      |     | 
 | 7.1 | The system SHALL allow throwing a warning for the codewords having 3 characters in common.|  |  |
 | 7.2 | The system SHALL allow throwing a warning for the codewords having only 3 or 4 characters in total|  | |
 |**8.**|  **Functional Requirements for Hard rules**|      |     | 
-| 8.1|The system SHALL allow a minimum length of the codeword must be 3 letters and a maximum of 15 letters.| | |
+| 8.1|The system SHALL allow a minimum length of 3 letters and a maximum of 15 letters in a codeword set.| | |
 | 8.2 |The system SHALL NOT allow spaces in the codewords.|  |  |
-| 8.3 | The system SHALL NOT  allow the same codeword twice in the codeword set.|  |  |
+| 8.3 | The system SHALL NOT  allow the same codeword twice in a codeword set.|  |  |
 | 8.4 | The system SHALL allow Codewords with length 5 and above are accepted.|  |   |
-| 8.5 | The system SHALL NOT  allow No digits in the codeword.|   |  |
+| 8.5 | The system SHALL NOT  allow digits in the codeword.|   |  |
+| 8.6 | The system SHALL NOT allow special characters in a codeword.|   |   |
+| 8.7 | The system SHALL NOT allow camelcase of words as a codeword.|   |  | 
 |**9.**   |**Additional Functional Requirements**   |     |     |        |   
 |  9.1  |The system SHALL allow persistent database maintainability |    18   |       |        | 
