@@ -10,3 +10,5 @@ The detailed setup instructions are mentioned in https://github.com/VSMDURGAPRAS
 
 ## Dashboard trying to accomplish:
 The first dashboard our team would like to try to accomplish/have worked is "Instructor" dashboard.
+
+## Reasons for these resources:
