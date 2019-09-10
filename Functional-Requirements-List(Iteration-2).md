@@ -36,6 +36,10 @@ A  functional requirement defines a function of a system or its component. Funct
 |  3.9   |The system SHALL allow the admin to add another admin                |    22     |         |      |  
 |  3.10   |The system SHALL allow the admin to log out successfully.           |    17    |       |        |    |   | 
 |**4.**   |**Instructor functional requirements**   |   |  |
+|         |**Instructor Dashboard view**|  |  |
+|         | The system SHALL allow the instructor to navigate to courses dashboard or code word set dashboard|   |   |   |
+|         | The system SHALL display the instructor's "all,current and completed courses" in the courses dashboard|  |  |
+
 |  4.1    | The system SHALL allow the instructor to add a course in the dashboard.|   6  |              |     
 |  4.2    | The system SHALL allow the instructor to delete a course in the dashboard.|   7              | 
 |  4.3    | The system SHALL allow the instructor to add the students.|   8 |           |
