@@ -1,1 +1,0 @@
-The database we are planning to use for storing the information required for our project is MongoDB.
