@@ -38,9 +38,8 @@ A  functional requirement defines a function of a system or its component. Funct
 |**4.**   |**Instructor functional requirements**   |   |  |
 |         |**Instructor Dashboard view**|  |  |
 |         | The system SHALL allow the instructor to navigate to courses dashboard or code word set dashboard|   |   |   |
-|         | The system SHALL display the instructor's "all,current and completed courses" in the courses dashboard|  |  |
-
-|  4.1    | The system SHALL allow the instructor to add a course in the dashboard.|   6  |              |     
+|         | The system SHALL display the instructor's "all,current and completed courses" in the courses dashboard|  |  |  
+|         | The system SHALL allow the instructor to add a course in the dashboard.|   6  |              |     
 |  4.2    | The system SHALL allow the instructor to delete a course in the dashboard.|   7              | 
 |  4.3    | The system SHALL allow the instructor to add the students.|   8 |           |
 |  4.4    | The system SHALL allow the instructor to delete the students.|9| |
@@ -66,8 +65,7 @@ A  functional requirement defines a function of a system or its component. Funct
 |  5.7    |The system SHALL allow the students to log out.  |       17              |                   |   
 |**6.**   |**Codeword functional requirements**                              |                     |                   |
 |  6.1    |The system SHALL NOT allow the codewords which are similar to each other.|       21       |                   |
-|  6.2    |The system SHALL NOT allow the codewords which consist of a combination of both lower case and upper case letters.           | 21| | 
-   
+|  6.2    |The system SHALL NOT allow the codewords which consist of a combination of both lower case and upper case letters.           | 21| |
 |**7.**     | **Functional Requirements for Soft rules**|      |     | 
 | 7.1 | The system SHALL allow throwing a warning for the codewords having 3 characters in common.|  |  |
 | 7.2 | The system SHALL allow throwing a warning for the codewords having only 3 or 4 characters in total|  | |
