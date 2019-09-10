@@ -12,3 +12,8 @@ The detailed setup instructions are mentioned in https://github.com/VSMDURGAPRAS
 The first dashboard our team would like to try to accomplish/have worked is "Instructor" dashboard.
 
 ## Reasons for choosing these resources:
+* Everyone in our team is familiar with node.js.
+* Node.js is easy to learn and explore.
+* There is no need to choose another technology for backend or frontend as node.js acts a full-stack javascript platform.
+* Using Mongodb we can store the data in the form of JSON.
+* JSON is easy, readable and understandable.
