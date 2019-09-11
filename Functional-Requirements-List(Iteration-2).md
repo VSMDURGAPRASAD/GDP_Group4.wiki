@@ -12,7 +12,9 @@ A  functional requirement defines a function of a system or its component. Funct
 |  1.6    |The system SHALL allow the user to sign in with the registered credentials.|    1,2       |                   
 |  1.7    |The system SHALL NOT display the typed passwords       |          18          |                  |
 |  1.8    |The system SHALL ask the user for correct credentials if they were wrong.|1      |                   |
-|  1.9    |The system SHALL provide an option to reset the ppassword.|2             |                   |
+|  1.9    |The system SHALL provide an option to reset the password.|2             |                   |
+| 1.9.1|  The system SHALL send a link to the registered email for resetting the password| | |
+| 1.9.2|  The system SHALL ask the user for the new password and update the database| | |
 |**2.**   |**Login functional requirements for users**                       |                      |                   | 
 | 2.1     |The system SHALL allow the student to log in.                  |              3      |                   | 
 | 2.2     |The system SHALL allow the instructor to login.                    |     3            |                   |
