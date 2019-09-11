@@ -44,13 +44,13 @@ A  functional requirement defines a function of a system or its component. Funct
 |  4.5   | The system SHALL display initial and final survey link or no link( if it's not available)of the course.|   8 |           |
 |  4.6   | The system SHALL display the start date and end date of the course.|9| |
 |  4.7   | The system SHALL be responsive on user dashboards in I Phone 6s      |   10              |
-|    | The system SHALL allow the instructor to edit a code Word set.       |   10              |                   
-|  4.7    | The system SHALL allow the instructor to give the course name while course creation.  | 6   | 
-|  4.8   | The system SHALL allow the instructor to provide initial and final survey links for the course.|6|  |  
-|  4.9   | The system SHALL allow the instructor to provide start and end dates for the course.|6|  | 
-|  4.10   | The system SHALL allow the instructor to provide the list of students for the course.|6|  |                 
-|  4.11   | The system SHALL allow the instructor to view the courses.| 6   | 
-|  4.12   | The system SHALL allow instructor viewing students who have received codewords.| 5   |
+|    | ** Course Management **      |   10              |                   
+|  4.8    | The system SHALL provide an option to edit and delete the course .  | 6   | 
+|  4.9   | The system SHALL allow the instructor to create a course using "add course".|6|  |  
+|  4.10   | The system SHALL ask the instructor to provide the unique course(mandatory).|6|  | 
+|  4.11   | The system MAY ask the instructor to provide the start and end dates, initial and final survey links,upload student list assign a codeword set(all of these are optional and can be updated later using edit option)|6|  |                 
+|  4.12   | The system SHALL allow the instructor to manage the courses using edit option.| 6   | 
+|  4.13   | The system SHALL allow instructor viewing students who have received codewords.| 5   |
 |  4.13   | The system SHALL allow viewing enrolled students.| 8   |
 |4.14    |The system SHALL allow adding a code word to codeword set. |10||
 |4.15      |The system SHALL allow deleting a code word from codeword set. |11||
