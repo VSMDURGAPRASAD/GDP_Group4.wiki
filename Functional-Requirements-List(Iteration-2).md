@@ -42,9 +42,9 @@ A  functional requirement defines a function of a system or its component. Funct
 |    4.3     | The system SHALL display a display a detailed course name.|   6  |              |     
 |   4.4  | The system SHALL display the ratio of students who had seen their allotted code words.|   7              | 
 |  4.5   | The system SHALL display initial and final survey link or no link( if it's not available)of the course.|   8 |           |
-|     | The system SHALL allow the instructor to delete the students.|9| |
-|  4   | The system SHALL allow the instructor to create a code Word set.       |   10              |
-|  4.6    | The system SHALL allow the instructor to edit a code Word set.       |   10              |                   
+|  4.6   | The system SHALL display the start date and end date of the course.|9| |
+|  4.7   | The system SHALL be responsive on user dashboards in I Phone 6s      |   10              |
+|    | The system SHALL allow the instructor to edit a code Word set.       |   10              |                   
 |  4.7    | The system SHALL allow the instructor to give the course name while course creation.  | 6   | 
 |  4.8   | The system SHALL allow the instructor to provide initial and final survey links for the course.|6|  |  
 |  4.9   | The system SHALL allow the instructor to provide start and end dates for the course.|6|  | 
