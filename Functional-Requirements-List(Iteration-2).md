@@ -37,13 +37,13 @@ A  functional requirement defines a function of a system or its component. Funct
 |  3.10   |The system SHALL allow the admin to log out successfully.           |    17    |       |        |    |   | 
 |**4.**   |**Instructor functional requirements**   |   |  |
 |         |**Instructor Dashboard view**|  |  |
-|         | The system SHALL allow the instructor to navigate to courses dashboard or code word set dashboard|   |   |   |
-|         | The system SHALL display the instructor's "all,current and completed courses" in the courses dashboard|  |  |  
-|         | The system SHALL allow the instructor to add a course in the dashboard.|   6  |              |     
-|  4.2    | The system SHALL allow the instructor to delete a course in the dashboard.|   7              | 
-|  4.3    | The system SHALL allow the instructor to add the students.|   8 |           |
-|  4.4    | The system SHALL allow the instructor to delete the students.|9| |
-|  4.5    | The system SHALL allow the instructor to create a code Word set.       |   10              |
+|   4.1      | The system SHALL allow the instructor to navigate to courses dashboard or code word set dashboard|   |   |   |
+|   4.2      | The system SHALL display the instructor's "all,current and completed courses" in the courses dashboard|  |  |  
+|    4.3     | The system SHALL display a display a detailed course name.|   6  |              |     
+|   4.4  | The system SHALL display the ratio of students who had seen their allotted code words.|   7              | 
+|  4.5   | The system SHALL display initial and final survey link or no link( if it's not available)of the course.|   8 |           |
+|     | The system SHALL allow the instructor to delete the students.|9| |
+|  4   | The system SHALL allow the instructor to create a code Word set.       |   10              |
 |  4.6    | The system SHALL allow the instructor to edit a code Word set.       |   10              |                   
 |  4.7    | The system SHALL allow the instructor to give the course name while course creation.  | 6   | 
 |  4.8   | The system SHALL allow the instructor to provide initial and final survey links for the course.|6|  |  
