@@ -5,8 +5,8 @@ A  functional requirement defines a function of a system or its component. Funct
 | ------- |-------------------------------------------------------------------| ---------------------|-------------------| 
 |**1.**   |**Funtional requirements for User Managment**                 |                      |                   |
 |  1.1    |The system SHALL allow the user to register successfully with email id, full name, and password                  |           1          |                  |
-|  1.2    |The system SHALL allow instructors to sign up.                   |  2                   |                  |
-|  1.3    |The system SHALL NOT allow duplicate email signups which are already used to signup.|  1,2    |                 |
+|  1.2    |The system SHALL send a verification email to the user while registration.                   |  2                   |                  |
+|  1.3    |The system SHALL store the credentials into the database in an encrypted format|  1,2    |                 |
 |  1.4    |The system SHALL allow students to enter Email Id and password|  1    |                 |   |
 |  1.5    |The system SHALL allow instructors to enter Email Id and password|   2   |                 |   
 |  1.6    |The system SHALL send the verification link to the email address which is provided while sign up.|    1,2       |                   
