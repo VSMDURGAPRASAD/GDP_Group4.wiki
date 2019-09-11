@@ -6,5 +6,21 @@
 **Agenda:** 
 To finalize the functional requirements document.           
 **Client Review:**
-The client went through the functional requirements and signed the document. 
+The client went through the functional requirements and signed the document.          
+**Images of functional requirements document:**              
+Page 1:
+      
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/page1.jpeg)            
+                            
+Page 2:            
+                      
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/page2.jpeg)                 
+                                
+Page 3:               
+
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/page3.jpeg)                 
+                                           
+Page 4:   
+                          
+![](https://github.com/VSMDURGAPRASAD/GDP_Group4/blob/master/UI%20Sketches/page4.jpeg)              
 
