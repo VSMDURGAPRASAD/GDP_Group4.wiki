@@ -34,7 +34,8 @@ A  functional requirement defines a function of a system or its component. Funct
 |3.7 |The system SHALL allow admin adding a code word to codeword set. |10|    |
 |3.9 |The system SHALL allow the student to take the survey when available and directs them to a survey page. |11|    |  
 |  3.10   |The system SHALL allow the student to request the instructor privileges using the “request for instructor access” button.|    22     |         |   
-|  3.12   |The system SHALL allow the admin to log out successfully.           |    17    |       |        |    |   | 
+|  3.11   |The system SHALL send an acknowledgement email to the student after pressing the “request for instructor access” button.|    17    |       |  
+| 3.12  |The system SHALL send a notification to admin when student presses “request for instructor access” button.| 17 ||
 |**4.**   |**Instructor functional requirements**   |   |  |
 |         |**Instructor Dashboard view**|  |  |
 |   4.1      | The system SHALL allow the instructor to navigate to courses dashboard or code word set dashboard|   |   |   |
