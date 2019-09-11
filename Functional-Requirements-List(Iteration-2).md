@@ -44,18 +44,14 @@ A  functional requirement defines a function of a system or its component. Funct
 |  4.5   | The system SHALL display initial and final survey link or no link( if it's not available)of the course.|   8 |           |
 |  4.6   | The system SHALL display the start date and end date of the course.|9| |
 |  4.7   | The system SHALL be responsive on user dashboards in I Phone 6s      |   10              |
-|    | ** Course Management **      |   10              |                   
+|    | **Course Management**      |   10              |                   
 |  4.8    | The system SHALL provide an option to edit and delete the course .  | 6   | 
 |  4.9   | The system SHALL allow the instructor to create a course using "add course".|6|  |  
 |  4.10   | The system SHALL ask the instructor to provide the unique course(mandatory).|6|  | 
 |  4.11   | The system MAY ask the instructor to provide the start and end dates, initial and final survey links,upload student list assign a codeword set(all of these are optional and can be updated later using edit option)|6|  |                 
 |  4.12   | The system SHALL allow the instructor to manage the courses using edit option.| 6   | 
 |  4.13   | The system SHALL allow instructor to update initial and final links for the survey,also change the start and end dates, update the codeword set and freeze it as well as adding students to the class| 5   |
-|  4.14   | The system SHALL allow the instructor to add students to class either using name and mail id of each student one at a time or else a file upload containing the student details that are needed to be added.
- .| 8   |
-|   |The system SHALL allow adding a code word to codeword set. |10||
-|4.15      |The system SHALL allow deleting a code word from codeword set. |11||
-|  4.16   | The system SHALL allow the instructor to Logout upon instructor Request.|     17       |                   |
+|  4.14   | The system SHALL allow the instructor to add students to class either using name and mail id of each student one at a time or else a file upload containing the student details that are needed to be added.| 8   |   |
 |**5.**   |**Student functional requirements**       |                           |                      |  
 |  5.1    |The system SHALL show the students a list of enrolled courses. |        19           |                  |
 |  5.2    |The system SHALL allow the students to check previously enrolled courses and their corresponding codeword.|19||
