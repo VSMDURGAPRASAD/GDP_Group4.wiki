@@ -3,7 +3,7 @@ A  functional requirement defines a function of a system or its component. Funct
 
 |  Sl.No  |                   Requirement                                     |      Use Case        |      Priority       |
 | ------- |-------------------------------------------------------------------| ---------------------|-------------------| 
-|**1.**   |**Funtional requirements for User Managment**                 |                      |                   |
+|**1.**   |**Funtional requirements for User Management**                 |                      |                   |
 |  1.1    |The system SHALL allow the user to register successfully with email id, full name, and password                  |           1          |                  |
 |  1.2    |The system SHALL send a verification email to the user while registration.                   |  2                   |                  |
 |  1.3    |The system SHALL store the credentials into the database in an encrypted format|  1,2    |                 |
@@ -15,6 +15,9 @@ A  functional requirement defines a function of a system or its component. Funct
 |  1.9    |The system SHALL provide an option to reset the password.|2             |                   |
 | 1.9.1|  The system SHALL send a link to the registered email for resetting the password| | |
 | 1.9.2|  The system SHALL ask the user for the new password and update the database| | |
+| 1.9.3|  The system SHALL help the user in setting up the password with instruction and level of password | | |
+| 1.9.4|  The system SHALL direct the user to the respective dashboard based on the  roles after successful sign in| | |
+| 1.9.5|  The system SHALL allow the to logout successfully when requested| | |
 |**2.**   |**Login functional requirements for users**                       |                      |                   | 
 | 2.1     |The system SHALL allow the student to log in.                  |              3      |                   | 
 | 2.2     |The system SHALL allow the instructor to login.                    |     3            |                   |
