@@ -17,7 +17,7 @@
 - [Client Meeting-3](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Client-Meeting-3)   
 - [Client Meeting-4](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Client-Meeting-4)     
 - [Client Meeting-5](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Client-Meeting-5) 
-- [Client Meeting-6](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Client-Meeting---6)
+- [Client Meeting-6](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Client-Meeting-6)
 - [Client Meeting-7](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Client-Meeting--7)    
 #### **Usability Testing** ####
 - [Usability Testing ](https://github.com/VSMDURGAPRASAD/GDP_Group4/wiki/Usability-Testing)    
