@@ -63,16 +63,15 @@ A  functional requirement defines a function of a system or its component. Funct
 |  5.2    |The system SHALL allow the student to navigate to all, current, and completed courses.
 |19||
 |  5.3    |The system SHALL display the student detailed course name, codeword reveal button, and links to the survey if they are available.|      5       |             |
-|  5.4    |The system SHALL display the allotted codeword to the student when the codeword button is pressed.
-  |  5  |  
-|  5.5    |The system SHALL vanish the codeword button once pressed and display the codeword.
-|        12             |                 |      
-|  5.6    |The system SHALL send an acknowledgment to the Instructor when the codeword button is pressed.
-|20|  |   
-|  5.7    |The system SHALL provide an option to copy the code word.
-  |       17              |                   |   
-|  5.8    |The system SHALL allow the student to take the survey when available and directs them to a survey page.
-  |       17              |                   |   
+|  5.4    |The system SHALL display the allotted codeword to the student when the codeword button is pressed.  |  5  |  
+|  5.5    |The system SHALL vanish the codeword button once pressed and display the codeword.|        12             |                 |      
+|  5.6    |The system SHALL send an acknowledgment to the Instructor when the codeword button is pressed.|20|  |   
+|  5.7    |The system SHALL provide an option to copy the code word. |       17              |                   |   
+|  5.8    |The system SHALL allow the student to take the survey when available and directs them to a survey page.| 17|                   |   
+|  5.9    |The system SHALL allow the student to request the instructor privileges using the “request for instructor access” button.| 17|                   | 
+|5.10|The system SHALL send an acknowledgment email to the student after pressing the “request for instructor access” button. |17|     |    
+|  5.11|The system SHALL send an acknowledgment email to the student after pressing the “request for instructor access” button.| 17|      |     
+|  5.12|The system SHALL send a notification to admin when student presses “request for instructor access” button.| 17| |
 |**6.**   |**Codeword functional requirements**                              |                     |                   |
 |  6.1    |The system SHALL NOT allow the codewords which are similar to each other.|       21       |                   |
 |  6.2    |The system SHALL NOT allow the codewords which consist of a combination of both lower case and upper case letters.           | 21| |
