@@ -79,9 +79,10 @@ A  functional requirement defines a function of a system or its component. Funct
 | 7.2 | The system SHALL consider two words are similar if they have at least 2 similar letters.|  | |
 | 7.3 | The system SHALL consider a word as a violation of the soft rule if its length is 15.|  | |
 |**8.**|  **Functional Requirements for Hard rules**|      |     | 
-| 8.1|The system SHALL allow a minimum length of 3 letters and a maximum of 15 letters in a codeword set.| | |
-| 8.2 |The system SHALL NOT allow spaces in the codewords.|  |  |
-| 8.3 | The system SHALL NOT  allow the same codeword twice in a codeword set.|  |  |
+| 8.1|The system SHALL NOT allow the codewords of length less than 3 or more than 20.
+| | |
+| 8.2 |The system SHALL NOT allow spaces in between the codewords.|  |  |
+| 8.3 |The system SHALL NOT allow duplicates in the same set.|  |  |
 | 8.4 | The system SHALL allow Codewords with length 5 and above are accepted.|  |   |
 | 8.5 | The system SHALL NOT  allow digits in the codeword.|   |  |
 | 8.6 | The system SHALL NOT allow special characters in a codeword.|   |   |
