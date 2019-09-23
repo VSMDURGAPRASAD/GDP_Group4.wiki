@@ -60,8 +60,7 @@ A  functional requirement defines a function of a system or its component. Funct
 |  4.14   | The system SHALL allow the instructor to add students to class either using name and mail id of each student one at a time or else a file upload containing the student details that are needed to be added.| 8   |   |
 |**5.**   |**Student functional requirements**       |                           |                      |  
 |  5.1    |The system SHALL show the student dashboard to the student after a successful login. |        19           |                  |
-|  5.2    |The system SHALL allow the student to navigate to all, current, and completed courses.
-|19||
+|  5.2    |The system SHALL allow the student to navigate to all, current, and completed courses.|19||
 |  5.3    |The system SHALL display the student detailed course name, codeword reveal button, and links to the survey if they are available.|      5       |             |
 |  5.4    |The system SHALL display the allotted codeword to the student when the codeword button is pressed.  |  5  |  
 |  5.5    |The system SHALL vanish the codeword button once pressed and display the codeword.|        12             |                 |      
@@ -72,12 +71,13 @@ A  functional requirement defines a function of a system or its component. Funct
 |5.10|The system SHALL send an acknowledgment email to the student after pressing the “request for instructor access” button. |17|     |    
 |  5.11|The system SHALL send an acknowledgment email to the student after pressing the “request for instructor access” button.| 17|      |     
 |  5.12|The system SHALL send a notification to admin when student presses “request for instructor access” button.| 17| |
-|**6.**   |**Codeword functional requirements**                              |                     |                   |
+|**6.**   |**Codeword functional requirements**| |                   |
 |  6.1    |The system SHALL NOT allow the codewords which are similar to each other.|       21       |                   |
 |  6.2    |The system SHALL NOT allow the codewords which consist of a combination of both lower case and upper case letters.           | 21| |
 |**7.**     | **Functional Requirements for Soft rules**|      |     | 
-| 7.1 | The system SHALL allow throwing a warning for the codewords having 3 characters in common.|  |  |
-| 7.2 | The system SHALL allow throwing a warning for the codewords having only 3 or 4 characters in total|  | |
+| 7.1 | The system SHALL consider a word as a violation of the soft rule if its length is 4.|  |  |
+| 7.2 | The system SHALL consider two words are similar if they have at least 2 similar letters.|  | |
+| 7.3 | The system SHALL consider a word as a violation of the soft rule if its length is 15.|  | |
 |**8.**|  **Functional Requirements for Hard rules**|      |     | 
 | 8.1|The system SHALL allow a minimum length of 3 letters and a maximum of 15 letters in a codeword set.| | |
 | 8.2 |The system SHALL NOT allow spaces in the codewords.|  |  |
