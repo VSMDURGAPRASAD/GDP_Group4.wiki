@@ -67,8 +67,12 @@ A  functional requirement defines a function of a system or its component. Funct
   |  5  |  
 |  5.5    |The system SHALL vanish the codeword button once pressed and display the codeword.
 |        12             |                 |      
-|  5.6    |The system SHALL allow the students to click on the survey links at the beginning and end of the course|20|  |   
-|  5.7    |The system SHALL allow the students to log out.  |       17              |                   |   
+|  5.6    |The system SHALL send an acknowledgment to the Instructor when the codeword button is pressed.
+|20|  |   
+|  5.7    |The system SHALL provide an option to copy the code word.
+  |       17              |                   |   
+|  5.8    |The system SHALL allow the student to take the survey when available and directs them to a survey page.
+  |       17              |                   |   
 |**6.**   |**Codeword functional requirements**                              |                     |                   |
 |  6.1    |The system SHALL NOT allow the codewords which are similar to each other.|       21       |                   |
 |  6.2    |The system SHALL NOT allow the codewords which consist of a combination of both lower case and upper case letters.           | 21| |
