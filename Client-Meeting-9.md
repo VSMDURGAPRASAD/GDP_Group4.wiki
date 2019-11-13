@@ -7,8 +7,13 @@
 Regarding the review of the project.           
 **Client Review:**
 * Increase the font size.          
-* Email validation has to be done for login.         
+* Email validation and verification has to be done for login and registration.               
 * Pop-up for instructor access is not required.          
-* In the admin dashboard, accept and decline buttons for instructor access is not working (It worked previously).      
-* Add course button in instructor dashboard is not working (It worked previously).        
+* In the admin dashboard, accept and decline buttons for instructor access is not working (It worked previously). 
+* While deleting instructors, it is better to show their names.     
+* Add course button in instructor dashboard is not working (It worked previously).   
+* While course creation, which student list and codeword set are assigned should be clearly shown.          
+* There is no difference between cancel and return to list buttons while course creation.           
+
+   
 
