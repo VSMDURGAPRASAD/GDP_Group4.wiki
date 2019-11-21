@@ -1,7 +1,7 @@
 ## Client Meeting - November 20        
 **Date:** 11/20/2019  
-**Start Time:** 02:30 PM   
-**End Time:** 02:45 PM  
+**Start Time:** 12:30 PM   
+**End Time:** 12:45 PM  
 **Attendees:** Mallikarjuna Bodepudi, Sai Manikanta Durga Prasad Vinukonda, Vamsi Krishna Nuka, Sneha Madhavaram, Swathi Challagundla and Dr. Charles Hoot Jr(client).  
 **Agenda:** 
 Regarding the review of the project.           
