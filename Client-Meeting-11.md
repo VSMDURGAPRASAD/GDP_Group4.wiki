@@ -8,7 +8,7 @@ Regarding the review of the project.
 **Client Review:**   
 * Forgot password is working.         
 * Change the subject in the email which we got after registration.
-* Client was happy by seeing only one request in the admin dashboard even if he sends the request multiple times from the same account.      
+* Client was happy by seeing only one request in the admin dashboard even if he sends the request for instructor access multiple times from the same account.      
 * Client doesn't want to force him to pick the end date while course creation in the instructor dashboard.              
 * After clicking once on the "Distribute codewords" button in the course card in the instructor dashboard, the client wants to see the text as "Distributed".          
 * Client wants an option to edit students.          
